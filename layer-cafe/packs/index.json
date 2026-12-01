@@ -52,6 +52,19 @@
       "file": "pack-8.json",
       "first": 551,
       "made": "2026-11-27"
+    },
+    {
+      "k": 9,
+      "name": "Ice Box",
+      "day": 84,
+      "date": "2026-12-11",
+      "size": 100,
+      "kind": "frozen",
+      "manual": true,
+      "core": 3,
+      "file": "pack-9.json",
+      "first": 651,
+      "made": "2026-12-01"
     }
   ],
   "launch": "2026-10-23"
