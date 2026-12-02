@@ -193,6 +193,19 @@
         "style": "h-santa",
         "beans": 10
       }
+    },
+    {
+      "h": "037441214a989764dbba201461dd320cccd2d490cb37e5e6fa32ef1dc70bf975",
+      "from": "2026-12-02",
+      "to": "2027-03-31",
+      "reward": {
+        "beans": 100,
+        "style": [
+          "h-beanie",
+          "w-beanie",
+          "t-muse"
+        ]
+      }
     }
   ]
 }
