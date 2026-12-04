@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>What 5,000 players taught me in Layer Café's first month · After Zero</title>
-<meta name="description" content="A solo dev's honest devlog from the first month of Layer Café on Google Play: where players quit, the button that lost a fifth of them, and what changed because of player feedback.">
+<title>One month of Layer Café: what you taught me · After Zero</title>
+<meta name="description" content="A thank-you devlog from the solo dev of Layer Café: the mistakes of the first month and what players helped fix.">
 <meta property="og:type" content="article">
-<meta property="og:title" content="What 5,000 players taught me in Layer Café's first month">
-<meta property="og:description" content="Where players quit, the button that lost a fifth of them, and what changed because of their feedback.">
+<meta property="og:title" content="One month of Layer Café: what you taught me">
+<meta property="og:description" content="The mistakes of the first month, and what players helped fix.">
 <meta property="og:image" content="https://afterzerogames.github.io/blog/img/before-after-cafe.jpg">
 <link rel="canonical" href="https://afterzerogames.github.io/blog/one-month-5000-players.html">
 <link rel="icon" href="../favicon.png">
@@ -24,7 +24,7 @@
   .note { border-left: 4px solid var(--accent); padding: 4px 0 4px 16px; margin: 20px 0; font-style: italic; color: var(--body); }
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","headline":"What 5,000 players taught me in Layer Café's first month","datePublished":"2026-12-04","image":"https://afterzerogames.github.io/blog/img/before-after-cafe.jpg","author":{"@type":"Organization","name":"After Zero Studio"},"publisher":{"@type":"Organization","name":"After Zero Studio","logo":{"@type":"ImageObject","url":"https://afterzerogames.github.io/img/afterzero-256.png"}}}
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"One month of Layer Café: what you taught me","datePublished":"2026-12-04","image":"https://afterzerogames.github.io/blog/img/before-after-cafe.jpg","author":{"@type":"Organization","name":"After Zero Studio"},"publisher":{"@type":"Organization","name":"After Zero Studio","logo":{"@type":"ImageObject","url":"https://afterzerogames.github.io/img/afterzero-256.png"}}}
 </script>
 </head>
 <body>
@@ -32,24 +32,20 @@
   <a class="top" href="../"><img src="../img/afterzero-256.png" alt="">After Zero</a>
   <article>
     <div class="date">December 4, 2026 · Devlog · <a href="./">All posts</a></div>
-    <h1>What 5,000 players taught me in Layer Café's first month</h1>
+    <h1>One month of Layer Café: what you taught me</h1>
 
-    <p>Layer Café went live on Google Play on November 6. It's a small puzzle game about pouring drinks: heavy drinks sink, light ones float, and every order has to come out in exactly the right layers.</p>
-    <p>I make it alone, in Romania, in the evenings after my day job. It's my first game. Before launch I thought the hard part was building it. A month later I know the hard part is understanding why people stop playing.</p>
-    <p>This is what the first month looked like, with the real numbers.</p>
+    <p>Layer Café went live on Google Play on November 6. A month later, more than 5,000 of you have poured drinks in it. I still find that hard to believe.</p>
+    <p>I make the game alone, in Romania, in the evenings after my day job. It's my first game, and this month I made a lot of mistakes. Most of them got fixed because one of you noticed, wrote a review, or simply played in a way I didn't expect. So this post is a thank you, and an honest list of what I got wrong.</p>
 
     <div class="stats">
-      <div><b>5,000+</b><span>downloads</span></div>
+      <div><b>5,000+</b><span>players</span></div>
       <div><b>4.8★</b><span>on Google Play</span></div>
       <div><b>9</b><span>languages</span></div>
     </div>
 
-    <h2>The first week hurt</h2>
-    <p>Only about 7 in 100 players came back the day after they installed. Around 4 in 10 uninstalled. Most people played for three minutes, cleared about six levels, and left.</p>
-    <p>My first guess was that the game wasn't fun. The data said something less dramatic and more fixable: people were leaving in the first minutes, before they ever saw what the game turns into.</p>
-
-    <h2>Where people leave</h2>
-    <p>Out of every 100 people who opened the game in November, this is how many cleared each level:</p>
+    <h2>I made the first minutes too hard</h2>
+    <p>When I looked at the numbers after the first week, I saw that many people stopped in the first few minutes. That wasn't on them. It was on me: the first levels didn't explain enough, and they didn't show what the game becomes later.</p>
+    <p>Out of every 100 people who opened the game in November, this is how many got through each of the first levels:</p>
     <div class="funnel" role="img" aria-label="Out of 100 players: 63 cleared level 1, 59 level 2, 53 level 3, 47 level 4, 42 level 5, 33 level 6, 23 level 10">
       <div class="row"><span>Opened</span><div class="bar" style="width:100%"></div><b>100</b></div>
       <div class="row"><span>Level 1</span><div class="bar" style="width:63%"></div><b>63</b></div>
@@ -59,50 +55,42 @@
       <div class="row"><span>Level 5</span><div class="bar" style="width:42%"></div><b>42</b></div>
       <div class="row"><span>Level 6</span><div class="bar" style="width:33%"></div><b>33</b></div>
       <div class="row"><span>Level 10</span><div class="bar" style="width:23%"></div><b>23</b></div>
-      <small>Firebase, 28 days of November. After level 10 only 3–5 % leave per level.</small>
+      <small>November, all players together, no names or personal data.</small>
     </div>
-    <p>Almost 4 in 10 never finished level 1, the easiest level in the game. Some of them were confused, so now a finger shows the first pour right away and the game explains why a drink sinks. Others came from ads and never really meant to play. You can't fix that one with code.</p>
+    <p>So I changed the start. Now a finger shows you the first pour, the game explains why a drink sinks or floats, and the first 20 levels forgive every wrong pour: the glass shakes, the layer comes back, and you keep going. At launch, one wrong pour failed the whole level. That was too strict for someone who'd been playing for one minute.</p>
+    <p>The game also starts in your phone's language now. At launch, players in Mexico, Turkey and Brazil had to start in English, which wasn't fair to them.</p>
 
-    <h2>The button that lost a fifth of my players</h2>
-    <p>This one still makes me laugh a little. Between level 5 and level 6, 22 % of players left. I was sure level 6 was too hard, because it's where the carafe appears. So I made a proper tutorial for the carafe.</p>
-    <p>It helped a bit, but not enough. Then I looked at the win screen of level 5. The big button didn't say "Next level". It said "Upgrade the café" and took you out of the levels, to the café screen. People tapped the big button, landed on a screen full of things they didn't understand yet, and closed the game.</p>
-    <p>Now "Next level" stays the big button until level 10. One button.</p>
+    <h2>The wrong button</h2>
+    <p>Between level 5 and level 6, a lot of players stopped. I was sure level 6 was too hard, because that's where the carafe appears, so I made a better carafe tutorial. It helped a little.</p>
+    <p>Then I noticed my real mistake. After level 5, the big button on the win screen didn't say "Next level". It said "Upgrade the café" and took you out of the levels, into a screen full of things nobody had explained yet. Of course people got lost. Now "Next level" is the big button until level 10.</p>
 
-    <h2>Mistakes shouldn't end the fun</h2>
-    <p>At launch, one wrong pour failed the whole level. That's "fair" in a puzzle sense, but for a new player it felt like being scolded. Now a wrong drink makes the glass shake, the layer comes back for free and a small tip explains what happened. The first 20 levels forgive every mistake. Later levels give you a few spills before it counts.</p>
-    <p>I also learned that players in Mexico, Turkey and Brazil were starting the game in English. Now it opens in your phone's language.</p>
+    <h2>Your reviews changed the game</h2>
+    <p>One review said: stuck at level 89. The player was right. Levels 89 and 150 were much longer than the levels around them. I shortened both, and now every new level is checked against its neighbours before it comes out, so a wall like that shouldn't happen again.</p>
+    <p>Another review said the pouring sound was loud and jarring. It was, and I'd stopped hearing it. It's now a real recording of tea being poured, much softer.</p>
+    <p>I also found bugs I'm sorry you had to live with: taps that got lost when you played with two thumbs, an "Ad break" that sometimes showed no ad, and moments where you could get stuck if an ad didn't load. All fixed. If an ad isn't there, you can always continue for free.</p>
 
-    <h2>One review can change a week</h2>
-    <p>For a small game, every review is loud. A 3-star review said: stuck at level 89. I checked, and the player was right. Level 89 and level 150 were much longer than the levels around them. I shortened both, and I wrote a check that compares every new level with its neighbours, so a wall like that can't slip out again.</p>
-    <p>A 5-star review said the pouring sound was loud and jarring. It was a synthesized sound I'd made myself. I replaced it with a real recording of tea being poured, much quieter. Later a player told me the new sound is one of her favourite things in the game.</p>
-
-    <h2>A player who wrote me a whole list</h2>
-    <p>A player called lilbeanie wrote me detailed, honest feedback on Instagram. Almost all of it is in the game now:</p>
+    <h2>Thank you, lilbeanie</h2>
+    <p>One player, lilbeanie, sent me a long, kind and very honest message on Instagram. Almost everything in it is now in the game:</p>
     <ul>
-      <li><b>Replay a level</b> right from the win screen when you missed the third star (before, you had to dig through the level map).</li>
-      <li><b>Hints that lead to 3 stars.</b> She found that using only hints on level 189 took 12 pours when 3 stars needed 11. I checked every level: 58 had the same problem. Fixed.</li>
-      <li><b>Café pets you can actually pet</b>, with little outfits.</li>
-      <li><b>A Send feedback button</b> in Settings, so the next person doesn't have to find me on Instagram.</li>
+      <li><b>Replay a level</b> right from the win screen when you missed the third star.</li>
+      <li><b>Hints that really lead to 3 stars.</b> She noticed that on level 189 hints alone took one pour too many. I checked all levels and found 58 like that. All fixed.</li>
+      <li><b>Café pets you can pet</b>, with little outfits.</li>
+      <li><b>A Send feedback button</b> in Settings, so you can reach me without hunting for my Instagram.</li>
     </ul>
-    <p>She also told me to stop making ads that look like a different game and just show the real one. Fair point. The clips now show the real game, played at a real pace. She's in the game's Special Thanks page.</p>
+    <p>She also told me that ads showing a different game than the real one push players away. She was right, so my videos now show the real game, played at a normal pace. You'll find her name in the game's Special Thanks page.</p>
 
     <h2>Then and now</h2>
-    <p>The game itself changed a lot in a month. On the left, an early version: a flat café and a simple win screen. On the right, today: a café you build up city by city, customers who queue at the window, and drinks that pour like real ones.</p>
+    <p>Here's how much the game changed in one month, mostly because of your feedback. On the left, an early version. On the right, today.</p>
     <img src="img/before-after-cafe.jpg" alt="Layer Café home screen: an early flat version next to today's café in Paris" loading="lazy">
     <img src="img/before-after-play.jpg" alt="Layer Café play screen: an early version next to today's look" loading="lazy">
 
-    <h2>Smaller things I learned</h2>
-    <ul>
-      <li><b>Downloads aren't players.</b> Google Play counted many more installs than the number of people who actually opened the game. Now I watch who reaches level 5, not the download count.</li>
-      <li><b>Don't update too often.</b> I once shipped two updates in 24 hours. Players who just want to relax don't want to update every day. Now it's about one update a week, with everything bundled.</li>
-      <li><b>Test on real fingers.</b> Some taps were lost when people played with two thumbs. I'd only ever tested with one.</li>
-      <li><b>Fix the stuck cases first.</b> If a button needs an ad and no ad is available, the player must still be able to continue. Being stuck is worse than any bug.</li>
-    </ul>
+    <h2>One more thing I learned</h2>
+    <p>Updating the game twice in one day, which I did once, is annoying when you just want to sit down and relax with it. From now on I bundle changes into about one update a week.</p>
 
     <h2>What's next</h2>
-    <p>The first minutes are still the most important thing I work on. New levels come every Friday, and this month there's a Winter Pass and a Christmas gift code every day until December 24 on Instagram, Facebook, Threads and Bluesky (@afterzerogames) and TikTok (@afterzero.games).</p>
-    <p>This week an old man started visiting the café in the game. His name is Grandpa, and he isn't there by accident. The reason this game is a café at all is a story about my own grandfather. I'll tell it in the next post.</p>
-    <p class="note">If you play Layer Café and something annoys you, tell me: Settings › Send feedback, or <a href="mailto:afterzero.contact@gmail.com">afterzero.contact@gmail.com</a>. I read everything.</p>
+    <p>New levels come every Friday. Until December 24 there's a gift code every day on Instagram, Facebook, Threads and Bluesky (@afterzerogames) and TikTok (@afterzero.games), and the Winter Pass runs until January 5.</p>
+    <p>You may have met Grandpa this week, the old man who visits your café. He isn't there by accident. The reason this game is a café at all is a story about my own grandfather, and I'll tell it in the next post.</p>
+    <p class="note">If something in the game annoys you, confuses you, or you just have an idea, tell me: Settings › Send feedback, or <a href="mailto:afterzero.contact@gmail.com">afterzero.contact@gmail.com</a>. I read every message. Thank you for playing.</p>
 
     <div class="cta">
       <img src="../img/layer-cafe-icon.png" alt="Layer Café icon">
