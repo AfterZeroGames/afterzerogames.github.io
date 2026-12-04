@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>After Zero · cozy puzzle games</title>
-<meta name="description" content="After Zero makes cozy puzzle games for Android. What comes after reset.">
+<title>After Zero · Layer Café and cozy puzzle games for Android</title>
+<meta name="description" content="After Zero makes cozy puzzle games for Android. Play Layer Café, a free drink-layering puzzle: pour, layer and serve. No timers.">
 <meta property="og:title" content="After Zero">
 <meta property="og:description" content="Cozy puzzle games. What comes after reset.">
 <meta property="og:image" content="https://afterzerogames.github.io/img/afterzero.png">
@@ -45,6 +45,9 @@
   footer { padding: 56px 0 64px; color: var(--muted); font-size: 15px; text-align: center; }
   @media (max-width: 760px) { .game { grid-template-columns: 1fr; padding: 22px; } header { padding-top: 48px; } }
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"Layer Café: Drink Sort Puzzle","operatingSystem":"Android","applicationCategory":"GameApplication","genre":"Puzzle","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"After Zero Studio","url":"https://afterzerogames.github.io/"},"installUrl":"https://play.google.com/store/apps/details?id=com.afterzero.layercafe","image":"https://afterzerogames.github.io/img/layer-cafe-icon.png"}
+</script>
 </head>
 <body>
 <div class="wrap">
@@ -68,7 +71,7 @@
         <div><h3>Layer <span>Café</span></h3><div class="kind">Drink puzzle · Android</div></div>
       </div>
       <p>Pour, layer and serve. Heavy drinks sink, light ones float, and every order has to come out in exactly the right layers. Short levels, no timers, and a little café that grows with every drink you serve.</p>
-      <a class="pill soon" id="lc-cta" href="https://play.google.com/store/apps/details?id=com.afterzero.layercafe&amp;utm_source=afterzero_site">Coming soon to Google Play</a>
+      <a class="pill" id="lc-cta" href="https://play.google.com/store/apps/details?id=com.afterzero.layercafe&amp;utm_source=afterzero_site">Get it free on Google Play</a>
       <div class="links"><a href="layer-cafe/privacy.html">Privacy policy</a></div>
     </div>
     <div class="shots">
@@ -81,10 +84,10 @@
   <footer>After Zero · <a href="mailto:afterzero.contact@gmail.com">afterzero.contact@gmail.com</a></footer>
 </div>
 <script>
-  // the marketing bot flips this to "live" the day a game appears on Google Play
+  // the page defaults to "live" (so search engines see the Play button); games.json can still mark a game "soon"
   fetch('games.json', { cache: 'no-store' }).then(r => r.json()).then(g => {
     const lc = g['layer-cafe']; const a = document.getElementById('lc-cta');
-    if (lc && lc.status === 'live') { a.textContent = 'Get it free on Google Play'; a.classList.remove('soon'); }
+    if (lc && lc.status === 'soon') { a.textContent = 'Coming soon to Google Play'; a.classList.add('soon'); }
   }).catch(() => {});
 </script>
 </body>
