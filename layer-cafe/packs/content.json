@@ -1972,6 +1972,109 @@
     "ink": "#221a17",
     "muted": "#6e5c55"
    }
+  },
+  {
+   "id": "mexico",
+   "n": "Café Capas",
+   "city": "Mexico City",
+   "open": 9800000,
+   "mult": 260,
+   "fr": 10,
+   "view": "shapes",
+   "shapes": [
+    [
+     "T",
+     0,
+     0.6,
+     0.6,
+     "#9fb1c6"
+    ],
+    [
+     "F",
+     0,
+     0.12,
+     0.3,
+     "#d9a77f"
+    ],
+    [
+     "T",
+     0.02,
+     0.06,
+     0.5,
+     "#c48d63"
+    ],
+    [
+     "T",
+     0.07,
+     0.11,
+     0.5,
+     "#c48d63"
+    ],
+    [
+     "F",
+     0.55,
+     0.97,
+     0.16,
+     "#b98457"
+    ],
+    [
+     "F",
+     0.6,
+     0.92,
+     0.25,
+     "#c28d5f"
+    ],
+    [
+     "F",
+     0.65,
+     0.87,
+     0.33,
+     "#b98457"
+    ],
+    [
+     "F",
+     0.7,
+     0.82,
+     0.4,
+     "#c28d5f"
+    ],
+    [
+     "F",
+     0.74,
+     0.78,
+     0.46,
+     "#a8734a"
+    ]
+   ],
+   "sky": [
+    "#86c0e6",
+    "#f7e2c2"
+   ],
+   "floor": "tiles",
+   "chairS": "classic",
+   "lampS": "bulb",
+   "plantS": "snake",
+   "art": "sun",
+   "wainsS": "azulejo",
+   "rug": "kilim",
+   "wallA": "#f2c7a0",
+   "wallB": "#e8b88c",
+   "wains": "#1f6f78",
+   "floorA": "#c0613a",
+   "floorB": "#b05530",
+   "slab": "#6b3b22",
+   "counter": "#1f6f78",
+   "top": "#f3e8d6",
+   "accent": "#d6336c",
+   "chair": "#e0a422",
+   "play": {
+    "wall": "#f6dcc0",
+    "line": "#fbe9d6",
+    "top": "#1f6f78",
+    "front": "#164f56",
+    "ink": "#2a1c14",
+    "muted": "#7d5f4c"
+   }
   }
  ]
 }
