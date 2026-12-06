@@ -224,6 +224,16 @@
       "reward": {
         "noads": 168
       }
+    },
+    {
+      "h": "e9bdae2ca3cf26d49adc0536faf4c8a568ece43ab6e2b6e6e2e07c99f51041f1",
+      "from": "2026-12-06",
+      "to": "2026-12-12",
+      "reward": {
+        "level": 5,
+        "chest": 2,
+        "beans": 20
+      }
     }
   ]
 }
