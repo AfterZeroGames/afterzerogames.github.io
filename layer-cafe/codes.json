@@ -260,6 +260,14 @@
       "reward": {
         "noads": 168
       }
+    },
+    {
+      "h": "99ad22e6d10cccb0b2f2f7d673a4b24ec8dd5bc244c6d935f889de0b0e73a3c1",
+      "from": "2026-12-14",
+      "to": "2027-02-11",
+      "reward": {
+        "noads": 168
+      }
     }
   ]
 }
