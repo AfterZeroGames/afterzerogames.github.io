@@ -2074,7 +2074,215 @@
     "front": "#164f56",
     "ink": "#2a1c14",
     "muted": "#7d5f4c"
-   }
+   },
+   "plant2": "cactus",
+   "papel": true
+  },
+  {
+   "id": "seoul",
+   "n": "Cheung Café",
+   "city": "Seoul",
+   "open": 23000000,
+   "mult": 570,
+   "fr": 12,
+   "view": "shapes",
+   "shapes": [
+    [
+     "T",
+     0,
+     0.75,
+     0.5,
+     "#93a6a0"
+    ],
+    [
+     "F",
+     0.33,
+     0.355,
+     0.88,
+     "#e8eaee"
+    ],
+    [
+     "E",
+     0.3425,
+     0.74,
+     0.06,
+     0.09,
+     "#f2f3f6"
+    ],
+    [
+     "F",
+     0.338,
+     0.35,
+     0.97,
+     "#d0d3d9"
+    ],
+    [
+     "F",
+     0.5,
+     0.6,
+     0.45,
+     "#b7bcc6"
+    ],
+    [
+     "F",
+     0.62,
+     0.72,
+     0.6,
+     "#a9afba"
+    ],
+    [
+     "F",
+     0.74,
+     0.84,
+     0.4,
+     "#c2c6cf"
+    ],
+    [
+     "F",
+     0.86,
+     0.98,
+     0.55,
+     "#b0b5bf"
+    ],
+    [
+     "F",
+     0,
+     1,
+     0.12,
+     "#8f969f"
+    ]
+   ],
+   "sky": [
+    "#9cb8da",
+    "#f3dfe6"
+   ],
+   "floor": "concrete",
+   "chairS": "stool",
+   "lampS": "cone",
+   "plantS": "bonsai",
+   "art": "wave",
+   "wainsS": "shoji",
+   "wallA": "#efece8",
+   "wallB": "#e2ded8",
+   "wains": "#2c2f3a",
+   "floorA": "#a9a39b",
+   "floorB": "#a19b93",
+   "slab": "#3a3a42",
+   "counter": "#2c2f3a",
+   "top": "#f4f1ec",
+   "accent": "#ff4f8b",
+   "chair": "#c9b29a",
+   "play": {
+    "wall": "#eceae7",
+    "line": "#f5f3f0",
+    "top": "#2c2f3a",
+    "front": "#1d1f27",
+    "ink": "#1e1f26",
+    "muted": "#6a6c78"
+   },
+   "lamp2": "hanji",
+   "eave": true
+  },
+  {
+   "id": "marrakech",
+   "n": "Dar Tabaqat",
+   "city": "Marrakech",
+   "open": 54000000,
+   "mult": 1250,
+   "fr": 14,
+   "view": "shapes",
+   "shapes": [
+    [
+     "F",
+     0,
+     1,
+     0.22,
+     "#d98b6a"
+    ],
+    [
+     "F",
+     0.18,
+     0.3,
+     0.78,
+     "#c9785a"
+    ],
+    [
+     "F",
+     0.2,
+     0.28,
+     0.86,
+     "#c9785a"
+    ],
+    [
+     "E",
+     0.24,
+     0.86,
+     0.02,
+     0.05,
+     "#d9b44a"
+    ],
+    [
+     "E",
+     0.5,
+     0.22,
+     0.08,
+     0.1,
+     "#e6a07e"
+    ],
+    [
+     "E",
+     0.66,
+     0.22,
+     0.08,
+     0.1,
+     "#e6a07e"
+    ],
+    [
+     "T",
+     0.82,
+     1,
+     0.42,
+     "#4f7a52"
+    ],
+    [
+     "F",
+     0.86,
+     0.88,
+     0.38,
+     "#7a5a3a"
+    ]
+   ],
+   "sky": [
+    "#7fb4e8",
+    "#fbe0c8"
+   ],
+   "floor": "tiles",
+   "chairS": "pouf",
+   "lampS": "mosaic",
+   "plantS": "palm",
+   "art": "tulip",
+   "wainsS": "iznik",
+   "wallA": "#eaa58a",
+   "wallB": "#dd967a",
+   "wains": "#1d4f9c",
+   "floorA": "#efe0c8",
+   "floorB": "#3a6fb0",
+   "slab": "#7a4a2c",
+   "counter": "#1d4f9c",
+   "top": "#f4e6d8",
+   "accent": "#e0b030",
+   "chair": "#1d4f9c",
+   "play": {
+    "wall": "#f3d2c2",
+    "line": "#f9e2d6",
+    "top": "#1d4f9c",
+    "front": "#153a73",
+    "ink": "#2b1a14",
+    "muted": "#80604f"
+   },
+   "lamp2": "brass",
+   "wains2": "zellige",
+   "arch": true
   }
  ]
 }
