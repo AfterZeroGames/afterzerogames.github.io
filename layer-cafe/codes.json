@@ -276,6 +276,17 @@
       "reward": {
         "noads": 168
       }
+    },
+    {
+      "h": "bae5c7e0234c8ef0226ae2770ea4046963a098ca744cad89f8b88daa62f9405d",
+      "from": "2026-12-16",
+      "to": "2027-01-30",
+      "reward": {
+        "style": [
+          "t-founder",
+          "p-bunny"
+        ]
+      }
     }
   ]
 }
