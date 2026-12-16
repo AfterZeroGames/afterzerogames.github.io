@@ -2,6 +2,45 @@
   "_note": "News shown in Layer Café (Settings › News), newest first. Made by the marketing repo (add-news / add-code).",
   "items": [
     {
+      "date": "2026-12-16",
+      "title": "Help shape Layer Café ☕ (+ a gift)",
+      "text": "Tell me honestly what you love and what bugs you: a 3-minute survey, good or bad answers are equally welcome. Everyone who answers gets an exclusive gift you can't get anywhere else: the Founder title + a Café bunny. Open Settings › Send feedback.",
+      "tr": {
+        "ro": {
+          "title": "Ajută-mă să fac Layer Café mai bun ☕ (+ un cadou)",
+          "text": "Spune-mi sincer ce îți place și ce te deranjează: un chestionar de 3 minute, răspunsurile bune și cele rele sunt la fel de binevenite. Toți cei care răspund primesc un cadou exclusiv, care nu se poate obține altfel: titlul Fondator + un Iepuraș de cafenea. Deschide Setări › Trimite feedback."
+        },
+        "es": {
+          "title": "Ayúdame a mejorar Layer Café ☕ (+ un regalo)",
+          "text": "Dime con sinceridad qué te encanta y qué te molesta: una encuesta de 3 minutos, las respuestas buenas y malas son igual de bienvenidas. Todos los que respondan reciben un regalo exclusivo que no se consigue de otra forma: el título Fundador + un Conejito del café. Abre Ajustes › Enviar comentarios."
+        },
+        "pt": {
+          "title": "Ajude a melhorar o Layer Café ☕ (+ um presente)",
+          "text": "Conte com sinceridade o que você adora e o que te incomoda: uma pesquisa de 3 minutos, respostas boas ou ruins são igualmente bem-vindas. Todos que responderem ganham um presente exclusivo que não dá para conseguir de outro jeito: o título Fundador + um Coelhinho do café. Abra Configurações › Enviar feedback."
+        },
+        "de": {
+          "title": "Hilf mit, Layer Café besser zu machen ☕ (+ Geschenk)",
+          "text": "Sag mir ehrlich, was dir gefällt und was dich stört: eine Umfrage von 3 Minuten, gute und schlechte Antworten sind gleich willkommen. Alle, die antworten, bekommen ein exklusives Geschenk, das es sonst nirgends gibt: den Titel Gründer + ein Café-Häschen. Öffne Einstellungen › Feedback senden."
+        },
+        "fr": {
+          "title": "Aidez-moi à améliorer Layer Café ☕ (+ un cadeau)",
+          "text": "Dites-moi franchement ce que vous aimez et ce qui vous gêne : un questionnaire de 3 minutes, les bonnes comme les mauvaises réponses sont les bienvenues. Tous ceux qui répondent reçoivent un cadeau exclusif, impossible à obtenir autrement : le titre Fondateur + un Lapin du café. Ouvrez Paramètres › Envoyer un avis."
+        },
+        "it": {
+          "title": "Aiutami a migliorare Layer Café ☕ (+ un regalo)",
+          "text": "Dimmi sinceramente cosa ti piace e cosa ti dà fastidio: un sondaggio di 3 minuti, le risposte belle e brutte sono ugualmente benvenute. Chi risponde riceve un regalo esclusivo che non si può ottenere in altro modo: il titolo Fondatore + un Coniglietto del bar. Apri Impostazioni › Invia un feedback."
+        },
+        "tr": {
+          "title": "Layer Café'yi birlikte geliştirelim ☕ (+ hediye)",
+          "text": "Neyi sevdiğini ve neyin seni rahatsız ettiğini dürüstçe söyle: 3 dakikalık bir anket, iyi ya da kötü her cevap aynı derecede değerli. Cevap veren herkes başka hiçbir yolla alınamayan özel bir hediye kazanır: Kurucu unvanı + bir Kafe tavşanı. Ayarlar › Geri bildirim gönder."
+        },
+        "pl": {
+          "title": "Pomóż ulepszyć Layer Café ☕ (+ prezent)",
+          "text": "Powiedz szczerze, co ci się podoba, a co przeszkadza: ankieta na 3 minuty, dobre i złe odpowiedzi są tak samo mile widziane. Każdy, kto odpowie, dostaje wyjątkowy prezent, którego nie da się zdobyć inaczej: tytuł Założyciel + Kawiarniany króliczek. Otwórz Ustawienia › Wyślij opinię."
+        }
+      }
+    },
+    {
       "date": "2026-12-15",
       "upd": 6,
       "title": "The big December update is here ☕",
