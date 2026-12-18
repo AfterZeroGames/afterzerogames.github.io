@@ -2284,5 +2284,907 @@
    "wains2": "zellige",
    "arch": true
   }
+ ],
+ "episodes": [
+  {
+   "id": "e40",
+   "at": 760,
+   "n": {
+    "en": "A lesson dressed as a story",
+    "ro": "O lecție îmbrăcată în poveste",
+    "es": "Una lección vestida de cuento",
+    "pt": "Uma lição vestida de história",
+    "de": "Eine Lehre im Kleid einer Geschichte",
+    "fr": "Une leçon habillée en histoire",
+    "it": "Una lezione vestita da favola",
+    "tr": "Masala giydirilmiş bir ders",
+    "pl": "Lekcja ubrana w bajkę"
+   },
+   "q": {
+    "en": "Whose hand does Grandpa shake in the street?",
+    "ro": "Cui îi strânge mâna bunicul pe stradă?",
+    "es": "¿A quién le da la mano el abuelo en la calle?",
+    "pt": "De quem o avô aperta a mão na rua?",
+    "de": "Wem schüttelt Opa auf der Straße die Hand?",
+    "fr": "À qui grand-père serre-t-il la main dans la rue ?",
+    "it": "A chi stringe la mano il nonno per strada?",
+    "tr": "Dedem sokakta kimin elini sıkıyor?",
+    "pl": "Komu dziadek ściska dłoń na ulicy?"
+   },
+   "vid": 1,
+   "dur": 49.04,
+   "cl": [
+    [
+     0.12,
+     2.65
+    ],
+    [
+     3.32,
+     2.41
+    ],
+    [
+     6.28,
+     5.85
+    ],
+    [
+     12.68,
+     5.93
+    ],
+    [
+     19.16,
+     3.81
+    ],
+    [
+     23.52,
+     3.97
+    ],
+    [
+     28.04,
+     2.97
+    ],
+    [
+     31.56,
+     8.25
+    ],
+    [
+     40.36,
+     1.81
+    ],
+    [
+     42.72,
+     3.49
+    ]
+   ],
+   "cap": {
+    "en": [
+     "After lunch, their flat had one rule: the nap.",
+     "I never wanted to sleep. Not once.",
+     "So he would lie down beside me, look up at the ceiling and begin: \"Once upon a time, there was an old man…\"",
+     "An old man who lived alone, in a house at the edge of a village. And one day, a black kitten appeared on his fence.",
+     "The old man carried it to the gate. The kitten was back on the porch before he was.",
+     "He carried it over the hill. The kitten was waiting at home, washing its paw.",
+     "\"And then?\" Grandpa closed his eyes. \"And then, tomorrow.\"",
+     "Years later I understood: every story about the old man and his cat hid a lesson. About patience. About forgiveness. About friends you never leave behind.",
+     "When I asked him, he just shrugged.",
+     "\"A child won't listen to a lesson. You have to dress it in a beautiful story.\""
+    ],
+    "ro": [
+     "După masa de prânz, la ei acasă era o singură regulă: somnul.",
+     "Eu nu voiam să dorm. Niciodată.",
+     "Așa că el se întindea lângă mine, se uita la tavan și începea: „A fost odată un Moș…”",
+     "Un Moș care stătea singur, într-o casă de la marginea satului. Și într-o zi, pe gard, a apărut un pisoi negru.",
+     "Moșul l-a dus la poartă. Pisoiul era înapoi pe prispă înaintea lui.",
+     "L-a dus peste deal. Pisoiul îl aștepta acasă, spălându-se pe lăbuță.",
+     "„Și apoi?” Bunicul închidea ochii. „Apoi, mâine.”",
+     "Ani mai târziu am înțeles: în fiecare poveste cu Moșul și Cotoșul era ascunsă o lecție. Despre răbdare. Despre iertare. Despre prieteni pe care nu-i lași.",
+     "Când l-am întrebat, a ridicat din umeri.",
+     "„Un copil nu ascultă o lecție. Trebuie s-o îmbraci într-o poveste frumoasă.”"
+    ],
+    "es": [
+     "Después del almuerzo, en su casa había una sola regla: la siesta.",
+     "Yo no quería dormir. Nunca.",
+     "Así que él se tumbaba a mi lado, miraba al techo y empezaba: «Había una vez un viejo…».",
+     "Un viejo que vivía solo, en una casa al borde de la aldea. Y un día, en la cerca, apareció un gatito negro.",
+     "El viejo lo llevó hasta la puerta. El gatito volvió al porche antes que él.",
+     "Lo llevó al otro lado de la colina. El gatito lo esperaba en casa, lavándose la patita.",
+     "«¿Y después?». El abuelo cerraba los ojos. «Después, mañana».",
+     "Años más tarde lo entendí: en cada cuento del viejo y su gato había una lección escondida. Sobre la paciencia. Sobre el perdón. Sobre los amigos que nunca dejas atrás.",
+     "Cuando se lo pregunté, solo se encogió de hombros.",
+     "«Un niño no escucha una lección. Tienes que vestirla con un cuento bonito»."
+    ],
+    "pt": [
+     "Depois do almoço, na casa deles havia uma só regra: a soneca.",
+     "Eu não queria dormir. Nunca.",
+     "Então ele se deitava do meu lado, olhava para o teto e começava: \"Era uma vez um velhinho…\"",
+     "Um velhinho que morava sozinho, numa casa na beira da aldeia. E um dia, na cerca, apareceu um gatinho preto.",
+     "O velhinho levou o gatinho até o portão. O gatinho voltou para a varanda antes dele.",
+     "Levou-o para o outro lado do morro. O gatinho o esperava em casa, lavando a patinha.",
+     "\"E depois?\" O avô fechava os olhos. \"Depois, amanhã.\"",
+     "Anos mais tarde eu entendi: cada história do velhinho e do gato escondia uma lição. Sobre paciência. Sobre perdão. Sobre os amigos que a gente nunca deixa para trás.",
+     "Quando eu perguntei, ele só deu de ombros.",
+     "\"Criança não escuta lição. Você tem que vesti-la com uma história bonita.\""
+    ],
+    "de": [
+     "Nach dem Mittagessen gab es bei ihnen nur eine Regel: den Mittagsschlaf.",
+     "Ich wollte nie schlafen. Kein einziges Mal.",
+     "Also legte er sich neben mich, schaute an die Decke und begann: „Es war einmal ein alter Mann…\"",
+     "Ein alter Mann, der allein lebte, in einem Haus am Rand des Dorfes. Und eines Tages saß auf seinem Zaun ein schwarzes Kätzchen.",
+     "Der alte Mann trug es zum Tor. Das Kätzchen war vor ihm wieder auf der Veranda.",
+     "Er trug es über den Hügel. Das Kätzchen wartete zu Hause und putzte sich die Pfote.",
+     "„Und dann?\" Opa schloss die Augen. „Und dann: morgen.\"",
+     "Jahre später verstand ich: In jeder Geschichte vom alten Mann und seiner Katze steckte eine Lehre. Über Geduld. Über Vergebung. Über Freunde, die man nie zurücklässt.",
+     "Als ich ihn danach fragte, zuckte er nur mit den Schultern.",
+     "„Ein Kind hört keiner Lehre zu. Du musst sie in eine schöne Geschichte kleiden.\""
+    ],
+    "fr": [
+     "Après le déjeuner, chez eux, il n'y avait qu'une règle : la sieste.",
+     "Moi, je ne voulais jamais dormir. Jamais.",
+     "Alors il s'allongeait à côté de moi, regardait le plafond et commençait : « Il était une fois un vieil homme… »",
+     "Un vieil homme qui vivait seul, dans une maison au bord du village. Et un jour, sur sa clôture, est apparu un chaton noir.",
+     "Le vieil homme l'a porté jusqu'au portail. Le chaton était de retour sur le perron avant lui.",
+     "Il l'a porté de l'autre côté de la colline. Le chaton l'attendait à la maison, en se léchant la patte.",
+     "« Et après ? » Grand-père fermait les yeux. « Après, demain. »",
+     "Des années plus tard, j'ai compris : chaque histoire du vieil homme et de son chat cachait une leçon. Sur la patience. Sur le pardon. Sur les amis qu'on n'abandonne jamais.",
+     "Quand je le lui ai demandé, il a juste haussé les épaules.",
+     "« Un enfant n'écoute pas une leçon. Il faut l'habiller d'une belle histoire. »"
+    ],
+    "it": [
+     "Dopo pranzo, a casa loro c'era una sola regola: il riposino.",
+     "Io non volevo dormire. Mai.",
+     "Così lui si sdraiava accanto a me, guardava il soffitto e cominciava: «C'era una volta un vecchietto…»",
+     "Un vecchietto che viveva da solo, in una casa ai margini del villaggio. E un giorno, sul suo steccato, comparve un gattino nero.",
+     "Il vecchietto lo portò fino al cancello. Il gattino era di nuovo sotto il portico prima di lui.",
+     "Lo portò oltre la collina. Il gattino lo aspettava a casa, lavandosi la zampina.",
+     "«E poi?» Il nonno chiudeva gli occhi. «E poi, domani.»",
+     "Anni dopo capii: in ogni storia del vecchietto e del suo gatto era nascosta una lezione. Sulla pazienza. Sul perdono. Sugli amici che non si lasciano mai indietro.",
+     "Quando glielo chiesi, alzò soltanto le spalle.",
+     "«Un bambino non ascolta una lezione. Devi vestirla con una bella storia.»"
+    ],
+    "tr": [
+     "Öğle yemeğinden sonra evlerinde tek bir kural vardı: öğle uykusu.",
+     "Ben uyumak istemezdim. Hiç.",
+     "O da yanıma uzanır, tavana bakar ve başlardı: \"Bir varmış, bir yokmuş, yaşlı bir adam varmış…\"",
+     "Köyün kenarındaki bir evde tek başına yaşayan yaşlı bir adam. Ve bir gün çitinin üstünde siyah bir kedi yavrusu belirmiş.",
+     "Yaşlı adam onu kapıya kadar taşımış. Yavru, ondan önce verandaya dönmüş.",
+     "Onu tepenin ardına götürmüş. Yavru evde onu bekliyormuş, patisini yalayarak.",
+     "\"Sonra?\" Dedem gözlerini kapardı. \"Sonrası, yarın.\"",
+     "Yıllar sonra anladım: yaşlı adamla kedisinin her hikâyesinde gizli bir ders vardı. Sabır üstüne. Affetmek üstüne. Asla geride bırakmadığın dostlar üstüne.",
+     "Ona sorduğumda sadece omuz silkti.",
+     "\"Bir çocuk dersi dinlemez. Onu güzel bir hikâyeye giydirmen gerekir.\""
+    ],
+    "pl": [
+     "Po obiedzie u nich w domu obowiązywała jedna zasada: drzemka.",
+     "Ja nie chciałem spać. Nigdy.",
+     "Więc kładł się obok mnie, patrzył w sufit i zaczynał: „Był sobie raz pewien staruszek…\"",
+     "Staruszek, który mieszkał sam, w chacie na skraju wsi. I pewnego dnia na jego płocie pojawił się czarny kotek.",
+     "Staruszek zaniósł go do furtki. Kotek wrócił na ganek przed nim.",
+     "Zaniósł go za wzgórze. Kotek czekał w domu, myjąc łapkę.",
+     "„A potem?\" Dziadek zamykał oczy. „A potem jutro.\"",
+     "Wiele lat później zrozumiałem: w każdej historii o staruszku i jego kocie ukryta była lekcja. O cierpliwości. O przebaczaniu. O przyjaciołach, których nigdy się nie zostawia.",
+     "Kiedy go o to zapytałem, tylko wzruszył ramionami.",
+     "„Dziecko nie posłucha lekcji. Trzeba ją ubrać w piękną bajkę.\""
+    ]
+   }
+  },
+  {
+   "id": "e41",
+   "at": 780,
+   "n": {
+    "en": "A man among people",
+    "ro": "Om cu oamenii",
+    "es": "Un hombre entre la gente",
+    "pt": "Um homem entre as pessoas",
+    "de": "Ein Mensch unter Menschen",
+    "fr": "Un homme parmi les hommes",
+    "it": "Un uomo tra la gente",
+    "tr": "İnsanlar arasında bir insan",
+    "pl": "Człowiek wśród ludzi"
+   },
+   "q": {
+    "en": "Who do we really come from?",
+    "ro": "Din cine ne tragem, de fapt?",
+    "es": "¿De quién venimos de verdad?",
+    "pt": "De quem nós viemos de verdade?",
+    "de": "Von wem stammen wir wirklich ab?",
+    "fr": "De qui descendons-nous vraiment ?",
+    "it": "Da chi discendiamo davvero?",
+    "tr": "Biz aslında kimden geliyoruz?",
+    "pl": "Od kogo naprawdę pochodzimy?"
+   },
+   "vid": 1,
+   "dur": 40.16,
+   "cl": [
+    [
+     0.12,
+     3.37
+    ],
+    [
+     4.04,
+     1.53
+    ],
+    [
+     6.12,
+     3.45
+    ],
+    [
+     10.12,
+     3.25
+    ],
+    [
+     13.92,
+     3.69
+    ],
+    [
+     18.16,
+     2.93
+    ],
+    [
+     21.64,
+     4.05
+    ],
+    [
+     26.24,
+     2.53
+    ],
+    [
+     29.32,
+     3.01
+    ],
+    [
+     32.88,
+     4.45
+    ]
+   ],
+   "cap": {
+    "en": [
+     "Walking down the street with Grandpa took three times longer than it should have.",
+     "He stopped at every step.",
+     "To the doorman of the building: \"Good morning! How is your back today?\"",
+     "To the woman at the bakery, who already knew how many loaves he wanted.",
+     "To the street sweeper on the corner, whose hand he shook, glove and all.",
+     "One day I went with him to a big office, to see a director.",
+     "He greeted him exactly the same way. Not a bow lower, not a nod higher.",
+     "On the way home, I asked him why he talked to everyone.",
+     "\"Because they are all people. And I want to stay one.\"",
+     "\"Wherever you end up in life, however high or however low, never forget to be human.\""
+    ],
+    "ro": [
+     "Să mergi cu bunicul pe stradă dura de trei ori mai mult decât trebuia.",
+     "Se oprea la fiecare pas.",
+     "La portarul blocului: „Bună dimineața! Cum vă mai e spatele?”",
+     "La vânzătoarea de la pâine, care știa deja câte franzele ia.",
+     "La măturătorul de pe colț, căruia îi strângea mâna, cu mănușă cu tot.",
+     "Într-o zi l-am însoțit la un birou mare, la un director.",
+     "L-a salutat exact la fel. Nici mai plecat, nici mai de sus.",
+     "Pe drum spre casă l-am întrebat de ce vorbește cu toată lumea.",
+     "„Pentru că toți sunt oameni. Și eu vreau să rămân unul.”",
+     "„Oriunde ajungi în viață, cât de sus sau cât de jos, nu uita să fii om.”"
+    ],
+    "es": [
+     "Caminar por la calle con el abuelo llevaba tres veces más de lo necesario.",
+     "Se paraba a cada paso.",
+     "Con el portero del edificio: «¡Buenos días! ¿Qué tal la espalda hoy?».",
+     "Con la señora de la panadería, que ya sabía cuántas barras quería.",
+     "Con el barrendero de la esquina, al que le daba la mano, con guante y todo.",
+     "Un día fui con él a una oficina grande, a ver a un director.",
+     "Lo saludó exactamente igual. Ni una reverencia más baja, ni un gesto más alto.",
+     "De vuelta a casa, le pregunté por qué hablaba con todo el mundo.",
+     "«Porque todos son personas. Y yo quiero seguir siéndolo».",
+     "«Llegues donde llegues en la vida, muy alto o muy bajo, nunca olvides ser humano»."
+    ],
+    "pt": [
+     "Andar pela rua com o avô demorava três vezes mais do que devia.",
+     "Ele parava a cada passo.",
+     "Com o porteiro do prédio: \"Bom dia! Como está a coluna hoje?\"",
+     "Com a moça da padaria, que já sabia quantos pães ele queria.",
+     "Com o gari da esquina, cuja mão ele apertava, de luva e tudo.",
+     "Um dia fui com ele a um escritório grande, falar com um diretor.",
+     "Ele o cumprimentou exatamente do mesmo jeito. Nem uma reverência mais baixa, nem um aceno mais alto.",
+     "No caminho de volta, perguntei por que ele falava com todo mundo.",
+     "\"Porque todos são gente. E eu quero continuar sendo.\"",
+     "\"Aonde quer que você chegue na vida, lá em cima ou lá embaixo, nunca se esqueça de ser humano.\""
+    ],
+    "de": [
+     "Mit Opa die Straße entlangzugehen, dauerte dreimal so lange wie nötig.",
+     "Er blieb bei jedem Schritt stehen.",
+     "Beim Hausmeister: „Guten Morgen! Wie geht es dem Rücken heute?\"",
+     "Bei der Frau in der Bäckerei, die schon wusste, wie viele Brote er wollte.",
+     "Beim Straßenkehrer an der Ecke, dem er die Hand schüttelte, mitsamt Handschuh.",
+     "Eines Tages ging ich mit ihm in ein großes Büro, zu einem Direktor.",
+     "Er begrüßte ihn genau gleich. Keine Verbeugung tiefer, kein Nicken höher.",
+     "Auf dem Heimweg fragte ich ihn, warum er mit allen redete.",
+     "„Weil sie alle Menschen sind. Und ich will einer bleiben.\"",
+     "„Wohin du es im Leben auch schaffst, ganz nach oben oder ganz nach unten: Vergiss nie, ein Mensch zu sein.\""
+    ],
+    "fr": [
+     "Marcher dans la rue avec grand-père prenait trois fois plus de temps que prévu.",
+     "Il s'arrêtait à chaque pas.",
+     "Au gardien de l'immeuble : « Bonjour ! Comment va votre dos aujourd'hui ? »",
+     "À la dame de la boulangerie, qui savait déjà combien de pains il voulait.",
+     "Au balayeur du coin, à qui il serrait la main, gant compris.",
+     "Un jour, je suis allé avec lui dans un grand bureau, voir un directeur.",
+     "Il l'a salué exactement de la même façon. Pas une courbette plus basse, pas un signe de tête plus haut.",
+     "Sur le chemin du retour, je lui ai demandé pourquoi il parlait à tout le monde.",
+     "« Parce que ce sont tous des êtres humains. Et je veux en rester un. »",
+     "« Où que tu arrives dans la vie, tout en haut ou tout en bas, n'oublie jamais d'être humain. »"
+    ],
+    "it": [
+     "Camminare per strada con il nonno richiedeva il triplo del tempo necessario.",
+     "Si fermava a ogni passo.",
+     "Con il portiere del palazzo: «Buongiorno! Come va la schiena oggi?»",
+     "Con la signora del forno, che sapeva già quante pagnotte voleva.",
+     "Con lo spazzino all'angolo, a cui stringeva la mano, guanto compreso.",
+     "Un giorno andai con lui in un grande ufficio, da un direttore.",
+     "Lo salutò esattamente allo stesso modo. Nessun inchino più basso, nessun cenno più alto.",
+     "Tornando a casa, gli chiesi perché parlasse con tutti.",
+     "«Perché sono tutti persone. E io voglio restarlo.»",
+     "«Ovunque arriverai nella vita, in alto o in basso, non dimenticare mai di essere umano.»"
+    ],
+    "tr": [
+     "Dedemle sokakta yürümek, olması gerekenden üç kat uzun sürerdi.",
+     "Her adımda dururdu.",
+     "Apartmanın kapıcısına: \"Günaydın! Belin bugün nasıl?\"",
+     "Kaç ekmek istediğini zaten bilen fırıncı kadına.",
+     "Köşedeki çöpçüye; eldiveniyle birlikte elini sıkardı.",
+     "Bir gün onunla büyük bir ofise, bir müdürü görmeye gittim.",
+     "Onu da tıpatıp aynı şekilde selamladı. Ne daha alçak bir reverans, ne daha yüksek bir baş selamı.",
+     "Eve dönerken ona neden herkesle konuştuğunu sordum.",
+     "\"Çünkü hepsi insan. Ben de insan kalmak istiyorum.\"",
+     "\"Hayatta nereye varırsan var, ister en yukarı ister en aşağı, insan olmayı asla unutma.\""
+    ],
+    "pl": [
+     "Spacer z dziadkiem po ulicy trwał trzy razy dłużej, niż powinien.",
+     "Zatrzymywał się na każdym kroku.",
+     "Przy dozorcy w bloku: „Dzień dobry! Jak tam dziś plecy?\"",
+     "Przy pani z piekarni, która już wiedziała, ile bochenków chce.",
+     "Przy zamiataczu na rogu, któremu ściskał dłoń, razem z rękawicą.",
+     "Pewnego dnia poszedłem z nim do dużego biura, do dyrektora.",
+     "Przywitał go dokładnie tak samo. Ani ukłonu niżej, ani skinienia wyżej.",
+     "W drodze do domu zapytałem, dlaczego rozmawia z każdym.",
+     "„Bo wszyscy są ludźmi. A ja chcę nim pozostać.\"",
+     "„Gdziekolwiek dojdziesz w życiu, wysoko czy nisko, nigdy nie zapominaj być człowiekiem.\""
+    ]
+   }
+  },
+  {
+   "id": "e42",
+   "at": 800,
+   "n": {
+    "en": "The ancestors",
+    "ro": "Strămoșii",
+    "es": "Los antepasados",
+    "pt": "Os antepassados",
+    "de": "Die Vorfahren",
+    "fr": "Les ancêtres",
+    "it": "Gli antenati",
+    "tr": "Atalar",
+    "pl": "Przodkowie"
+   },
+   "q": {
+    "en": "What does Grandpa do when you break something?",
+    "ro": "Ce face bunicul când spargi ceva?",
+    "es": "¿Qué hace el abuelo cuando rompes algo?",
+    "pt": "O que o avô faz quando você quebra alguma coisa?",
+    "de": "Was macht Opa, wenn du etwas kaputt machst?",
+    "fr": "Que fait grand-père quand on casse quelque chose ?",
+    "it": "Cosa fa il nonno quando rompi qualcosa?",
+    "tr": "Bir şey kırdığında dedem ne yapar?",
+    "pl": "Co robi dziadek, kiedy coś stłuczesz?"
+   },
+   "vid": 1,
+   "dur": 44.68,
+   "cl": [
+    [
+     0.12,
+     3.61
+    ],
+    [
+     4.28,
+     4.77
+    ],
+    [
+     9.6,
+     4.33
+    ],
+    [
+     14.48,
+     3.69
+    ],
+    [
+     18.72,
+     2.77
+    ],
+    [
+     22.04,
+     1.93
+    ],
+    [
+     24.52,
+     3.73
+    ],
+    [
+     28.8,
+     4.37
+    ],
+    [
+     33.72,
+     2.89
+    ],
+    [
+     37.16,
+     4.69
+    ]
+   ],
+   "cap": {
+    "en": [
+     "On Sundays, Grandpa took out an old cardboard box full of photographs.",
+     "Serious faces, moustaches, long dresses. People even he had never met.",
+     "\"In the family, people used to say,\" he told me, lowering his voice, \"that we come from Brâncoveanu.\"",
+     "A prince who ruled three hundred years ago. With palaces and churches.",
+     "I sat up very straight. I had a prince's blood.",
+     "\"And from a Swiss man,\" he added.",
+     "A traveller headed who knows where, who stopped in Cluj and never left.",
+     "\"Why didn't he leave?\" \"He probably fell in love. That is what happens to the men in our family.\"",
+     "I don't know how much of it is true. I never found a single paper.",
+     "But I know what was left: a prince's stubbornness, and a traveller's habit of staying where he is loved."
+    ],
+    "ro": [
+     "Duminica, bunicul scotea o cutie veche de carton, plină de fotografii.",
+     "Fețe serioase, mustăți, rochii lungi. Oameni pe care nu-i cunoscuse nici el.",
+     "„În familie se spunea”, zicea el, coborând vocea, „că ne tragem din Brâncoveanu.”",
+     "Un domnitor de acum trei sute de ani. Cu palate și biserici.",
+     "Eu m-am îndreptat pe scaun. Aveam sânge de domnitor.",
+     "„Și dintr-un elvețian”, a adăugat el.",
+     "Un călător pornit cine știe încotro, care s-a oprit la Cluj și n-a mai plecat.",
+     "„De ce n-a mai plecat?” „Probabil s-a îndrăgostit. Așa pățesc bărbații din familia noastră.”",
+     "Nu știu cât e adevărat. N-am găsit niciodată vreun act.",
+     "Dar știu ce a rămas: încăpățânarea unui prinț și obiceiul unui călător de a rămâne acolo unde e iubit."
+    ],
+    "es": [
+     "Los domingos, el abuelo sacaba una vieja caja de cartón llena de fotografías.",
+     "Caras serias, bigotes, vestidos largos. Gente que ni él había conocido.",
+     "«En la familia se decía», me contó bajando la voz, «que venimos de Brâncoveanu».",
+     "Un príncipe que reinó hace trescientos años. Con palacios e iglesias.",
+     "Me senté muy derecho. Tenía sangre de príncipe.",
+     "«Y de un suizo», añadió.",
+     "Un viajero que iba quién sabe adónde, que se detuvo en Cluj y nunca se fue.",
+     "«¿Por qué no se fue?». «Seguramente se enamoró. Es lo que les pasa a los hombres de nuestra familia».",
+     "No sé cuánto hay de verdad. Nunca encontré un solo papel.",
+     "Pero sé lo que quedó: la terquedad de un príncipe y la costumbre de un viajero de quedarse donde lo quieren."
+    ],
+    "pt": [
+     "Aos domingos, o avô tirava uma velha caixa de papelão cheia de fotografias.",
+     "Rostos sérios, bigodes, vestidos longos. Gente que nem ele tinha conhecido.",
+     "\"Na família diziam\", ele me contou baixando a voz, \"que nós viemos de Brâncoveanu.\"",
+     "Um príncipe que reinou há trezentos anos. Com palácios e igrejas.",
+     "Eu me sentei bem reto. Eu tinha sangue de príncipe.",
+     "\"E de um suíço\", ele acrescentou.",
+     "Um viajante indo sabe-se lá para onde, que parou em Cluj e nunca mais foi embora.",
+     "\"Por que ele não foi embora?\" \"Provavelmente se apaixonou. É o que acontece com os homens da nossa família.\"",
+     "Não sei quanto disso é verdade. Nunca encontrei um único papel.",
+     "Mas sei o que ficou: a teimosia de um príncipe e o costume de um viajante de ficar onde é amado."
+    ],
+    "de": [
+     "Sonntags holte Opa eine alte Pappschachtel voller Fotos hervor.",
+     "Ernste Gesichter, Schnurrbärte, lange Kleider. Menschen, die nicht einmal er gekannt hatte.",
+     "„In der Familie hieß es\", sagte er mit gesenkter Stimme, „dass wir von Brâncoveanu abstammen.\"",
+     "Ein Fürst, der vor dreihundert Jahren regierte. Mit Palästen und Kirchen.",
+     "Ich setzte mich ganz gerade hin. Ich hatte Fürstenblut.",
+     "„Und von einem Schweizer\", fügte er hinzu.",
+     "Ein Reisender, unterwegs wer weiß wohin, der in Cluj anhielt und nie wieder ging.",
+     "„Warum ist er nicht weitergezogen?\" „Wahrscheinlich hat er sich verliebt. Das passiert den Männern in unserer Familie.\"",
+     "Ich weiß nicht, wie viel davon wahr ist. Ich habe nie ein einziges Papier gefunden.",
+     "Aber ich weiß, was geblieben ist: der Dickkopf eines Fürsten und die Gewohnheit eines Reisenden, dort zu bleiben, wo man ihn liebt."
+    ],
+    "fr": [
+     "Le dimanche, grand-père sortait une vieille boîte en carton pleine de photos.",
+     "Des visages sérieux, des moustaches, des robes longues. Des gens que même lui n'avait jamais connus.",
+     "« Dans la famille, on disait », m'a-t-il confié en baissant la voix, « que nous descendons de Brâncoveanu. »",
+     "Un prince qui a régné il y a trois cents ans. Avec des palais et des églises.",
+     "Je me suis redressé bien droit. J'avais du sang de prince.",
+     "« Et d'un Suisse », a-t-il ajouté.",
+     "Un voyageur en route vers on ne sait où, qui s'est arrêté à Cluj et n'en est jamais reparti.",
+     "« Pourquoi il n'est pas reparti ? » « Il est sûrement tombé amoureux. C'est ce qui arrive aux hommes de notre famille. »",
+     "Je ne sais pas quelle part en est vraie. Je n'ai jamais trouvé un seul papier.",
+     "Mais je sais ce qui est resté : l'entêtement d'un prince, et l'habitude d'un voyageur de rester là où on l'aime."
+    ],
+    "it": [
+     "La domenica, il nonno tirava fuori una vecchia scatola di cartone piena di fotografie.",
+     "Volti seri, baffi, abiti lunghi. Persone che nemmeno lui aveva conosciuto.",
+     "«In famiglia si diceva», mi raccontò abbassando la voce, «che discendiamo da Brâncoveanu.»",
+     "Un principe che regnò trecento anni fa. Con palazzi e chiese.",
+     "Mi misi seduto dritto dritto. Avevo sangue di principe.",
+     "«E da uno svizzero», aggiunse.",
+     "Un viaggiatore diretto chissà dove, che si fermò a Cluj e non ripartì più.",
+     "«Perché non è ripartito?» «Probabilmente si è innamorato. È quello che succede agli uomini della nostra famiglia.»",
+     "Non so quanto ci sia di vero. Non ho mai trovato un solo documento.",
+     "Ma so cosa è rimasto: la testardaggine di un principe e l'abitudine di un viaggiatore di restare dove è amato."
+    ],
+    "tr": [
+     "Pazar günleri dedem, fotoğraflarla dolu eski bir karton kutu çıkarırdı.",
+     "Ciddi yüzler, bıyıklar, uzun elbiseler. Onun bile hiç tanımadığı insanlar.",
+     "\"Ailede derlerdi ki,\" dedi sesini alçaltarak, \"biz Brâncoveanu'nun soyundanmışız.\"",
+     "Üç yüz yıl önce hüküm sürmüş bir prens. Sarayları ve kiliseleriyle.",
+     "Dimdik oturdum. Damarlarımda prens kanı vardı.",
+     "\"Bir de bir İsviçreliden,\" diye ekledi.",
+     "Kim bilir nereye giden, Cluj'da durup bir daha hiç ayrılmayan bir yolcu.",
+     "\"Neden gitmemiş?\" \"Herhalde âşık olmuştur. Bizim ailenin erkeklerinin başına gelen budur.\"",
+     "Bunun ne kadarının doğru olduğunu bilmiyorum. Tek bir belge bile bulamadım.",
+     "Ama geriye ne kaldığını biliyorum: bir prensin inadı ve bir yolcunun sevildiği yerde kalma alışkanlığı."
+    ],
+    "pl": [
+     "W niedziele dziadek wyciągał stare kartonowe pudło pełne fotografii.",
+     "Poważne twarze, wąsy, długie suknie. Ludzie, których nawet on nie znał.",
+     "„W rodzinie mówiło się\", powiedział ściszonym głosem, „że pochodzimy od Brâncoveanu.\"",
+     "Księcia, który panował trzysta lat temu. Z pałacami i cerkwiami.",
+     "Usiadłem bardzo prosto. Miałem książęcą krew.",
+     "„I od pewnego Szwajcara\", dodał.",
+     "Podróżnika zmierzającego nie wiadomo dokąd, który zatrzymał się w Kluż i już nigdy nie wyjechał.",
+     "„Dlaczego nie wyjechał?\" „Pewnie się zakochał. Tak to bywa z mężczyznami w naszej rodzinie.\"",
+     "Nie wiem, ile w tym prawdy. Nigdy nie znalazłem ani jednego papieru.",
+     "Ale wiem, co zostało: upór księcia i zwyczaj podróżnika, by zostawać tam, gdzie się go kocha."
+    ]
+   }
+  },
+  {
+   "id": "e43",
+   "at": 820,
+   "n": {
+    "en": "Never a scolding",
+    "ro": "Niciodată o ceartă",
+    "es": "Nunca un regaño",
+    "pt": "Nunca uma bronca",
+    "de": "Niemals geschimpft",
+    "fr": "Jamais une gronderie",
+    "it": "Mai una sgridata",
+    "tr": "Asla bir azar",
+    "pl": "Nigdy ani jednej bury"
+   },
+   "q": {
+    "en": "What does Grandpa eat for breakfast?",
+    "ro": "Ce mănâncă bunicul la micul dejun?",
+    "es": "¿Qué desayuna el abuelo?",
+    "pt": "O que o avô come no café da manhã?",
+    "de": "Was isst Opa zum Frühstück?",
+    "fr": "Que mange grand-père au petit déjeuner ?",
+    "it": "Cosa mangia il nonno a colazione?",
+    "tr": "Dedem kahvaltıda ne yer?",
+    "pl": "Co dziadek je na śniadanie?"
+   },
+   "vid": 1,
+   "dur": 45.04,
+   "cl": [
+    [
+     0.12,
+     3.37
+    ],
+    [
+     4.04,
+     3.25
+    ],
+    [
+     7.84,
+     3.61
+    ],
+    [
+     12.0,
+     4.45
+    ],
+    [
+     17.0,
+     2.17
+    ],
+    [
+     19.72,
+     3.93
+    ],
+    [
+     24.2,
+     3.61
+    ],
+    [
+     28.36,
+     4.53
+    ],
+    [
+     33.44,
+     4.13
+    ],
+    [
+     38.12,
+     3.89
+    ]
+   ],
+   "cap": {
+    "en": [
+     "I was eight years old, with a ball, in the living room. I knew the rule.",
+     "Grandma's vase had stood on that table for as long as I could remember.",
+     "One kick. A sound you never forget. Pieces everywhere.",
+     "I heard his footsteps in the hall and shut my eyes. I waited for the shouting to begin.",
+     "He came in with the broom and the dustpan.",
+     "He swept up the pieces without a word. Then he sat down on the carpet, next to me.",
+     "\"Were you scared?\" I nodded. \"So was I, when I broke my first window.\"",
+     "We talked for an hour. About balls, about windows, and about what you do when you get something wrong.",
+     "He never scolded me. Not then, not ever. He sat down and talked with me.",
+     "And precisely because he didn't scold me, I never played football in the living room again."
+    ],
+    "ro": [
+     "Aveam opt ani și o minge, în sufragerie. Știam regula.",
+     "Vaza bunicii stătea pe masă de când mă știam.",
+     "Un șut. Un sunet pe care nu-l uiți. Cioburi peste tot.",
+     "I-am auzit pașii pe hol și am închis ochii. Așteptam să înceapă cearta.",
+     "A venit cu mătura și cu fărașul.",
+     "A strâns cioburile fără un cuvânt. Apoi s-a așezat pe covor, lângă mine.",
+     "„Te-ai speriat?” Am dat din cap. „Și eu, când am spart prima mea fereastră.”",
+     "Am stat de vorbă o oră. Despre mingi, despre ferestre și despre ce faci când greșești.",
+     "Nu m-a certat niciodată. Nici atunci, nici altă dată. Stătea de vorbă cu mine.",
+     "Și tocmai pentru că nu m-a certat, n-am mai jucat niciodată fotbal în sufragerie."
+    ],
+    "es": [
+     "Tenía ocho años y una pelota, en el salón. Conocía la regla.",
+     "El jarrón de la abuela estaba en esa mesa desde que yo tenía memoria.",
+     "Una patada. Un sonido que no se olvida. Trozos por todas partes.",
+     "Oí sus pasos en el pasillo y cerré los ojos. Esperé a que empezaran los gritos.",
+     "Entró con la escoba y el recogedor.",
+     "Barrió los trozos sin decir una palabra. Luego se sentó en la alfombra, a mi lado.",
+     "«¿Te asustaste?». Asentí. «Yo también, cuando rompí mi primera ventana».",
+     "Hablamos una hora. De pelotas, de ventanas y de qué haces cuando te equivocas.",
+     "Nunca me regañó. Ni entonces, ni nunca. Se sentaba y hablaba conmigo.",
+     "Y precisamente porque no me regañó, nunca más jugué al fútbol en el salón."
+    ],
+    "pt": [
+     "Eu tinha oito anos e uma bola, na sala. Eu conhecia a regra.",
+     "O vaso da avó estava naquela mesa desde que eu me entendia por gente.",
+     "Um chute. Um som que você nunca esquece. Pedaços por todo lado.",
+     "Ouvi os passos dele no corredor e fechei os olhos. Esperei os gritos começarem.",
+     "Ele entrou com a vassoura e a pá.",
+     "Varreu os pedaços sem dizer nada. Depois sentou no tapete, do meu lado.",
+     "\"Ficou com medo?\" Fiz que sim. \"Eu também, quando quebrei minha primeira janela.\"",
+     "Conversamos uma hora. Sobre bolas, sobre janelas, e sobre o que fazer quando a gente erra.",
+     "Ele nunca me deu bronca. Nem naquela vez, nem nunca. Ele sentava e conversava comigo.",
+     "E justamente porque ele não me deu bronca, nunca mais joguei bola na sala."
+    ],
+    "de": [
+     "Ich war acht Jahre alt, mit einem Ball, im Wohnzimmer. Ich kannte die Regel.",
+     "Omas Vase stand auf diesem Tisch, solange ich denken konnte.",
+     "Ein Tritt. Ein Geräusch, das man nie vergisst. Scherben überall.",
+     "Ich hörte seine Schritte im Flur und kniff die Augen zu. Ich wartete darauf, dass das Schimpfen begann.",
+     "Er kam mit Besen und Kehrschaufel herein.",
+     "Er fegte die Scherben auf, ohne ein Wort. Dann setzte er sich neben mich auf den Teppich.",
+     "„Hattest du Angst?\" Ich nickte. „Ich auch, als ich mein erstes Fenster kaputt gemacht habe.\"",
+     "Wir redeten eine Stunde lang. Über Bälle, über Fenster und darüber, was man tut, wenn man etwas falsch gemacht hat.",
+     "Er hat nie mit mir geschimpft. Damals nicht, und auch sonst nie. Er setzte sich hin und redete mit mir.",
+     "Und gerade weil er nicht geschimpft hat, habe ich nie wieder im Wohnzimmer Fußball gespielt."
+    ],
+    "fr": [
+     "J'avais huit ans, un ballon, dans le salon. Je connaissais la règle.",
+     "Le vase de grand-mère était sur cette table depuis toujours.",
+     "Un coup de pied. Un bruit qu'on n'oublie jamais. Des morceaux partout.",
+     "J'ai entendu ses pas dans le couloir et j'ai fermé les yeux. J'attendais que les cris commencent.",
+     "Il est entré avec le balai et la pelle.",
+     "Il a balayé les morceaux sans un mot. Puis il s'est assis sur le tapis, à côté de moi.",
+     "« Tu as eu peur ? » J'ai fait oui de la tête. « Moi aussi, quand j'ai cassé ma première fenêtre. »",
+     "On a parlé pendant une heure. De ballons, de fenêtres, et de ce qu'on fait quand on se trompe.",
+     "Il ne m'a jamais grondé. Ni ce jour-là, ni jamais. Il s'asseyait et il parlait avec moi.",
+     "Et justement parce qu'il ne m'a pas grondé, je n'ai plus jamais joué au foot dans le salon."
+    ],
+    "it": [
+     "Avevo otto anni, un pallone, in soggiorno. Conoscevo la regola.",
+     "Il vaso della nonna stava su quel tavolo da sempre.",
+     "Un calcio. Un suono che non si dimentica. Pezzi dappertutto.",
+     "Sentii i suoi passi nel corridoio e chiusi gli occhi. Aspettavo che cominciassero le urla.",
+     "Entrò con la scopa e la paletta.",
+     "Raccolse i pezzi senza dire una parola. Poi si sedette sul tappeto, accanto a me.",
+     "«Ti sei spaventato?» Annuii. «Anch'io, quando ho rotto la mia prima finestra.»",
+     "Parlammo per un'ora. Di palloni, di finestre e di cosa si fa quando si sbaglia.",
+     "Non mi ha mai sgridato. Né quella volta, né mai. Si sedeva e parlava con me.",
+     "E proprio perché non mi sgridò, non ho mai più giocato a pallone in soggiorno."
+    ],
+    "tr": [
+     "Sekiz yaşındaydım, oturma odasında bir topla. Kuralı biliyordum.",
+     "Büyükannemin vazosu, hatırladığım kadarıyla hep o masanın üstündeydi.",
+     "Bir tekme. Asla unutmadığın bir ses. Her yerde parçalar.",
+     "Koridorda ayak seslerini duydum ve gözlerimi kapadım. Bağırışların başlamasını bekledim.",
+     "Elinde süpürge ve faraşla içeri girdi.",
+     "Parçaları tek kelime etmeden süpürdü. Sonra halıya, yanıma oturdu.",
+     "\"Korktun mu?\" Başımı salladım. \"Ben de korkmuştum, ilk camımı kırdığımda.\"",
+     "Bir saat konuştuk. Toplar, camlar ve bir şeyi yanlış yaptığında ne yapacağın üstüne.",
+     "Beni hiç azarlamadı. Ne o gün, ne başka bir gün. Oturur, benimle konuşurdu.",
+     "Ve tam da beni azarlamadığı için, oturma odasında bir daha asla top oynamadım."
+    ],
+    "pl": [
+     "Miałem osiem lat i piłkę, w salonie. Znałem zasadę.",
+     "Wazon babci stał na tym stole, odkąd pamiętałem.",
+     "Jeden kopniak. Dźwięk, którego się nie zapomina. Wszędzie skorupy.",
+     "Usłyszałem jego kroki w korytarzu i zamknąłem oczy. Czekałem, aż zacznie się krzyk.",
+     "Wszedł z miotłą i szufelką.",
+     "Zmiótł skorupy bez słowa. Potem usiadł na dywanie, obok mnie.",
+     "„Przestraszyłeś się?\" Kiwnąłem głową. „Ja też, kiedy wybiłem swoją pierwszą szybę.\"",
+     "Rozmawialiśmy godzinę. O piłkach, o szybach i o tym, co robić, kiedy coś pójdzie nie tak.",
+     "Nigdy na mnie nie nakrzyczał. Ani wtedy, ani nigdy. Siadał i ze mną rozmawiał.",
+     "I właśnie dlatego, że nie nakrzyczał, już nigdy nie grałem w piłkę w salonie."
+    ]
+   }
+  },
+  {
+   "id": "e44",
+   "at": 840,
+   "n": {
+    "en": "The morning bread",
+    "ro": "Pâinea de dimineață",
+    "es": "El pan de la mañana",
+    "pt": "O pão da manhã",
+    "de": "Das Brot am Morgen",
+    "fr": "Le pain du matin",
+    "it": "Il pane del mattino",
+    "tr": "Sabah ekmeği",
+    "pl": "Poranny chleb"
+   },
+   "q": {
+    "en": "Can anyone make it sing again?",
+    "ro": "Poate cineva să-l facă să cânte din nou?",
+    "es": "¿Podrá alguien hacerlo cantar de nuevo?",
+    "pt": "Alguém consegue fazê-lo cantar de novo?",
+    "de": "Kann ihn jemand wieder zum Singen bringen?",
+    "fr": "Quelqu'un peut-il le faire chanter à nouveau ?",
+    "it": "Qualcuno riuscirà a farlo cantare di nuovo?",
+    "tr": "Onu yeniden biri şarkı söyletebilir mi?",
+    "pl": "Czy ktoś sprawi, że znów zaśpiewa?"
+   },
+   "vid": 1,
+   "dur": 44.64,
+   "cl": [
+    [
+     0.12,
+     6.17
+    ],
+    [
+     6.84,
+     4.77
+    ],
+    [
+     12.16,
+     1.85
+    ],
+    [
+     14.56,
+     2.57
+    ],
+    [
+     17.68,
+     2.85
+    ],
+    [
+     21.08,
+     2.13
+    ],
+    [
+     23.76,
+     4.25
+    ],
+    [
+     28.56,
+     1.45
+    ],
+    [
+     30.56,
+     6.17
+    ],
+    [
+     37.28,
+     4.13
+    ]
+   ],
+   "cap": {
+    "en": [
+     "At their place, the morning began with the radio. The news, then music, then Grandpa whistling over the music.",
+     "On the table: her coffee, an egg, cheese, tomatoes. And a whole loaf of bread.",
+     "A whole one. For one man.",
+     "\"Grandpa, you can't eat the whole loaf!\" \"Watch me.\"",
+     "Grandma rolled her eyes and cut him another slice of cheese.",
+     "He had a rule, and he said it like a law:",
+     "\"In the morning, eat well. At lunch, share with a friend. In the evening, give it to your enemy.\"",
+     "I thought it was about food.",
+     "Later I understood it was about everything: start the day strong, share what you have, and carry nothing heavy into the night.",
+     "On the shelf beside the radio stood the old gramophone. Silent for years."
+    ],
+    "ro": [
+     "La ei, dimineața începea cu radioul. Știrile, apoi muzica, apoi bunicul fluierând peste muzică.",
+     "Pe masă: cafeaua ei, un ou, brânză, roșii. Și o pâine întreagă.",
+     "Una întreagă. Pentru un singur om.",
+     "„Bunicule, nu poți să mănânci toată pâinea!” „Urmărește-mă.”",
+     "Bunica dădea ochii peste cap și îi mai tăia o felie de brânză.",
+     "Avea o regulă, pe care o spunea ca pe o lege:",
+     "„Dimineața mănânci bine. La prânz împarți cu prietenul. Seara îi dai dușmanului.”",
+     "Eu credeam că e despre mâncare.",
+     "Mai târziu am înțeles că e despre tot: începi ziua cu putere, împarți ce ai și nu iei nimic greu cu tine în noapte.",
+     "Pe raft, lângă radio, stătea patefonul vechi. Tăcut de ani de zile."
+    ],
+    "es": [
+     "En su casa, la mañana empezaba con la radio. Las noticias, luego música, luego el abuelo silbando encima de la música.",
+     "En la mesa: el café de ella, un huevo, queso, tomates. Y una hogaza de pan entera.",
+     "Entera. Para un solo hombre.",
+     "«¡Abuelo, no puedes comerte la hogaza entera!». «Mírame».",
+     "La abuela puso los ojos en blanco y le cortó otra loncha de queso.",
+     "Tenía una regla, y la decía como una ley:",
+     "«Por la mañana, come bien. Al mediodía, comparte con un amigo. Por la noche, dáselo a tu enemigo».",
+     "Yo creía que hablaba de comida.",
+     "Más tarde entendí que hablaba de todo: empieza el día fuerte, comparte lo que tienes y no lleves nada pesado a la noche.",
+     "En el estante, junto a la radio, estaba el viejo gramófono. Callado desde hacía años."
+    ],
+    "pt": [
+     "Na casa deles, a manhã começava com o rádio. As notícias, depois música, depois o avô assobiando por cima da música.",
+     "Na mesa: o café dela, um ovo, queijo, tomates. E um pão inteiro.",
+     "Inteiro. Para um homem só.",
+     "\"Vô, você não consegue comer o pão inteiro!\" \"Olha só.\"",
+     "A avó revirou os olhos e cortou mais uma fatia de queijo para ele.",
+     "Ele tinha uma regra, e dizia como se fosse uma lei:",
+     "\"De manhã, coma bem. No almoço, divida com um amigo. À noite, dê ao seu inimigo.\"",
+     "Eu achava que era sobre comida.",
+     "Mais tarde entendi que era sobre tudo: comece o dia forte, divida o que você tem, e não leve nada pesado para a noite.",
+     "Na prateleira, ao lado do rádio, ficava o velho gramofone. Calado havia anos."
+    ],
+    "de": [
+     "Bei ihnen begann der Morgen mit dem Radio. Die Nachrichten, dann Musik, dann Opa, der über die Musik pfiff.",
+     "Auf dem Tisch: ihr Kaffee, ein Ei, Käse, Tomaten. Und ein ganzer Laib Brot.",
+     "Ein ganzer. Für einen einzigen Mann.",
+     "„Opa, du kannst doch nicht das ganze Brot essen!\" „Pass auf.\"",
+     "Oma verdrehte die Augen und schnitt ihm noch eine Scheibe Käse ab.",
+     "Er hatte eine Regel und sagte sie wie ein Gesetz:",
+     "„Morgens iss gut. Mittags teile mit einem Freund. Abends gib es deinem Feind.\"",
+     "Ich dachte, es ginge ums Essen.",
+     "Später verstand ich, dass es um alles ging: Beginne den Tag stark, teile, was du hast, und trag nichts Schweres in die Nacht.",
+     "Im Regal neben dem Radio stand das alte Grammofon. Seit Jahren still."
+    ],
+    "fr": [
+     "Chez eux, le matin commençait avec la radio. Les infos, puis la musique, puis grand-père qui sifflait par-dessus la musique.",
+     "Sur la table : son café à elle, un œuf, du fromage, des tomates. Et une miche de pain entière.",
+     "Entière. Pour un seul homme.",
+     "« Grand-père, tu ne peux pas manger toute la miche ! » « Regarde-moi bien. »",
+     "Grand-mère a levé les yeux au ciel et lui a coupé une autre tranche de fromage.",
+     "Il avait une règle, et il la disait comme une loi :",
+     "« Le matin, mange bien. À midi, partage avec un ami. Le soir, donne-le à ton ennemi. »",
+     "Je croyais que ça parlait de nourriture.",
+     "Plus tard, j'ai compris que ça parlait de tout : commence la journée fort, partage ce que tu as, et n'emporte rien de lourd dans la nuit.",
+     "Sur l'étagère, à côté de la radio, il y avait le vieux gramophone. Silencieux depuis des années."
+    ],
+    "it": [
+     "A casa loro, il mattino cominciava con la radio. Il notiziario, poi la musica, poi il nonno che fischiettava sopra la musica.",
+     "Sul tavolo: il caffè di lei, un uovo, formaggio, pomodori. E una pagnotta intera.",
+     "Intera. Per un uomo solo.",
+     "«Nonno, non puoi mangiare tutta la pagnotta!» «Guarda.»",
+     "La nonna alzò gli occhi al cielo e gli tagliò un'altra fetta di formaggio.",
+     "Aveva una regola, e la diceva come una legge:",
+     "«La mattina mangia bene. A pranzo dividi con un amico. La sera dallo al tuo nemico.»",
+     "Pensavo che parlasse di cibo.",
+     "Più tardi capii che parlava di tutto: comincia la giornata forte, dividi quello che hai, e non portare niente di pesante nella notte.",
+     "Sulla mensola, accanto alla radio, c'era il vecchio grammofono. Muto da anni."
+    ],
+    "tr": [
+     "Onların evinde sabah radyoyla başlardı. Haberler, sonra müzik, sonra müziğin üstüne ıslık çalan dedem.",
+     "Masada: onun kahvesi, bir yumurta, peynir, domatesler. Ve koca bir somun ekmek.",
+     "Koca bir somun. Tek bir adam için.",
+     "\"Dede, bütün somunu yiyemezsin!\" \"İzle de gör.\"",
+     "Büyükannem gözlerini devirdi ve ona bir dilim peynir daha kesti.",
+     "Bir kuralı vardı ve onu bir kanun gibi söylerdi:",
+     "\"Sabah iyi ye. Öğlen bir dostunla paylaş. Akşam düşmanına ver.\"",
+     "Yemekten bahsettiğini sanıyordum.",
+     "Sonra her şeyden bahsettiğini anladım: güne güçlü başla, elindekini paylaş ve geceye ağır hiçbir şey taşıma.",
+     "Radyonun yanındaki rafta eski gramofon dururdu. Yıllardır sessiz."
+    ],
+    "pl": [
+     "U nich ranek zaczynał się od radia. Wiadomości, potem muzyka, potem dziadek pogwizdujący do muzyki.",
+     "Na stole: jej kawa, jajko, ser, pomidory. I cały bochenek chleba.",
+     "Cały. Dla jednego mężczyzny.",
+     "„Dziadku, nie zjesz całego bochenka!\" „Patrz.\"",
+     "Babcia przewróciła oczami i ukroiła mu jeszcze plaster sera.",
+     "Miał zasadę i mówił ją jak prawo:",
+     "„Rano jedz dobrze. W południe podziel się z przyjacielem. Wieczorem oddaj wrogowi.\"",
+     "Myślałem, że chodzi o jedzenie.",
+     "Później zrozumiałem, że chodzi o wszystko: zacznij dzień mocno, dziel się tym, co masz, i nie zabieraj niczego ciężkiego w noc.",
+     "Na półce obok radia stał stary gramofon. Milczący od lat."
+    ]
+   }
+  }
  ]
 }
