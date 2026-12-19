@@ -407,6 +407,16 @@
         "chest": 2,
         "style": "h-top"
       }
+    },
+    {
+      "h": "234bfdd8222a73add2bf2b344fe841c1d461df9a6a1bab521283888363f5a374",
+      "from": "2026-12-19",
+      "to": "2027-03-31",
+      "reward": {
+        "beans": 30,
+        "chest": 2,
+        "style": "h-top"
+      }
     }
   ]
 }
