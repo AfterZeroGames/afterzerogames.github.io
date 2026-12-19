@@ -287,6 +287,16 @@
           "p-bunny"
         ]
       }
+    },
+    {
+      "h": "9be2385b7ab1b71e95c96f9b868562c7ccba7d69f0f070e89c5793a4b2e4dbc4",
+      "from": "2026-12-19",
+      "to": "2027-03-31",
+      "reward": {
+        "beans": 30,
+        "chest": 2,
+        "style": "h-top"
+      }
     }
   ]
 }
