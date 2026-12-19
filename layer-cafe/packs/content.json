@@ -1,0 +1,3190 @@
+{
+ "_note": "Downloaded by Layer Café (app 1.0.63+): recipe cards after the first 120 (one every 10 levels from level 559) and cafés after Rio. Checked field by field by src/packs.js (Content).",
+ "recipes": [
+  {
+   "n": "Iced Brown Sugar Oat Shaken Espresso",
+   "cat": "drink",
+   "from": "Modern café classic",
+   "layers": [
+    "caramel",
+    "espresso",
+    "milk"
+   ],
+   "art": "tall ice straw",
+   "ing": [
+    "2 shots espresso",
+    "1 tbsp brown sugar syrup",
+    "Ice",
+    "120 ml oat milk",
+    "A pinch of cinnamon"
+   ],
+   "steps": [
+    "Shake the hot espresso with the syrup, cinnamon and a handful of ice until frothy.",
+    "Strain it into a glass full of ice.",
+    "Top with oat milk and watch it swirl down."
+   ],
+   "fact": "Shaking hot espresso with ice cools it in seconds and gives it a light foam.",
+   "tr": {
+    "ro": {
+     "n": "Espresso shaken cu zahăr brun și ovăz",
+     "from": "Clasic modern de cafenea",
+     "ing": [
+      "2 shoturi de espresso",
+      "1 lingură sirop de zahăr brun",
+      "Gheață",
+      "120 ml lapte de ovăz",
+      "Un vârf de scorțișoară"
+     ],
+     "steps": [
+      "Agită espresso-ul fierbinte cu siropul, scorțișoara și o mână de gheață până face spumă.",
+      "Strecoară-l într-un pahar plin cu gheață.",
+      "Adaugă laptele de ovăz deasupra și privește cum coboară în valuri."
+     ],
+     "fact": "Agitat cu gheață, espresso-ul fierbinte se răcește în câteva secunde și capătă o spumă ușoară."
+    },
+    "es": {
+     "n": "Espresso agitado con azúcar moreno y avena",
+     "from": "Clásico moderno de cafetería",
+     "ing": [
+      "2 cafés espresso",
+      "1 cda de sirope de azúcar moreno",
+      "Hielo",
+      "120 ml de bebida de avena",
+      "Una pizca de canela"
+     ],
+     "steps": [
+      "Agita el espresso caliente con el sirope, la canela y un puñado de hielo hasta que haga espuma.",
+      "Cuélalo en un vaso lleno de hielo.",
+      "Añade la bebida de avena por encima y mira cómo baja en remolinos."
+     ],
+     "fact": "Agitar el espresso caliente con hielo lo enfría en segundos y le da una espuma ligera."
+    },
+    "pt": {
+     "n": "Espresso batido com açúcar mascavo e aveia",
+     "from": "Clássico moderno de cafeteria",
+     "ing": [
+      "2 doses de espresso",
+      "1 colher (sopa) de xarope de açúcar mascavo",
+      "Gelo",
+      "120 ml de bebida de aveia",
+      "Uma pitada de canela"
+     ],
+     "steps": [
+      "Bata o espresso quente com o xarope, a canela e um punhado de gelo até espumar.",
+      "Coe num copo cheio de gelo.",
+      "Complete com a bebida de aveia e veja descer em redemoinhos."
+     ],
+     "fact": "Bater o espresso quente com gelo o esfria em segundos e cria uma espuma leve."
+    },
+    "de": {
+     "n": "Geschüttelter Espresso mit braunem Zucker und Hafer",
+     "from": "Moderner Café-Klassiker",
+     "ing": [
+      "2 Espresso",
+      "1 EL Sirup aus braunem Zucker",
+      "Eis",
+      "120 ml Haferdrink",
+      "Eine Prise Zimt"
+     ],
+     "steps": [
+      "Den heißen Espresso mit Sirup, Zimt und einer Handvoll Eis schütteln, bis er schäumt.",
+      "In ein Glas voller Eis abseihen.",
+      "Mit Haferdrink auffüllen und zusehen, wie er in Wirbeln absinkt."
+     ],
+     "fact": "Mit Eis geschüttelt kühlt heißer Espresso in Sekunden ab und bekommt einen leichten Schaum."
+    },
+    "fr": {
+     "n": "Espresso secoué au sucre brun et à l'avoine",
+     "from": "Classique moderne de café",
+     "ing": [
+      "2 espressos",
+      "1 c. à soupe de sirop de sucre brun",
+      "Glaçons",
+      "120 ml de boisson à l'avoine",
+      "Une pincée de cannelle"
+     ],
+     "steps": [
+      "Secoue l'espresso chaud avec le sirop, la cannelle et une poignée de glaçons jusqu'à ce qu'il mousse.",
+      "Filtre-le dans un verre rempli de glaçons.",
+      "Ajoute la boisson à l'avoine et regarde-la descendre en volutes."
+     ],
+     "fact": "Secoué avec des glaçons, l'espresso chaud refroidit en quelques secondes et prend une mousse légère."
+    },
+    "it": {
+     "n": "Espresso shakerato con zucchero di canna e avena",
+     "from": "Classico moderno da bar",
+     "ing": [
+      "2 espresso",
+      "1 cucchiaio di sciroppo di zucchero di canna",
+      "Ghiaccio",
+      "120 ml di bevanda all'avena",
+      "Un pizzico di cannella"
+     ],
+     "steps": [
+      "Shakera l'espresso caldo con lo sciroppo, la cannella e una manciata di ghiaccio finché fa schiuma.",
+      "Filtralo in un bicchiere pieno di ghiaccio.",
+      "Aggiungi la bevanda all'avena sopra e guardala scendere a spirale."
+     ],
+     "fact": "Shakerato con il ghiaccio, l'espresso caldo si raffredda in pochi secondi e prende una schiuma leggera."
+    },
+    "tr": {
+     "n": "Esmer şekerli yulaflı çalkalanmış espresso",
+     "from": "Modern kafe klasiği",
+     "ing": [
+      "2 shot espresso",
+      "1 yemek kaşığı esmer şeker şurubu",
+      "Buz",
+      "120 ml yulaf sütü",
+      "Bir tutam tarçın"
+     ],
+     "steps": [
+      "Sıcak espressoyu şurup, tarçın ve bir avuç buzla köpürene kadar çalkala.",
+      "Buz dolu bir bardağa süz.",
+      "Üstüne yulaf sütü ekle ve girdaplar halinde inişini izle."
+     ],
+     "fact": "Buzla çalkalanan sıcak espresso saniyeler içinde soğur ve hafif bir köpük kazanır."
+    },
+    "pl": {
+     "n": "Wstrząśnięte espresso z brązowym cukrem i owsem",
+     "from": "Nowoczesna klasyka kawiarni",
+     "ing": [
+      "2 espresso",
+      "1 łyżka syropu z brązowego cukru",
+      "Lód",
+      "120 ml napoju owsianego",
+      "Szczypta cynamonu"
+     ],
+     "steps": [
+      "Wstrząśnij gorące espresso z syropem, cynamonem i garścią lodu, aż się spieni.",
+      "Przecedź do szklanki pełnej lodu.",
+      "Dolej napój owsiany i patrz, jak opada wirami."
+     ],
+     "fact": "Wstrząśnięte z lodem gorące espresso stygnie w kilka sekund i dostaje lekką piankę."
+    }
+   }
+  },
+  {
+   "n": "Mazagran",
+   "cat": "drink",
+   "from": "Algeria and Portugal",
+   "layers": [
+    "soda",
+    "espresso"
+   ],
+   "art": "tall ice lemon",
+   "ing": [
+    "1 shot espresso, cooled",
+    "Juice of ½ lemon",
+    "1–2 tsp sugar",
+    "Ice",
+    "100 ml cold water"
+   ],
+   "steps": [
+    "Stir the sugar into the warm espresso until it dissolves, then let it cool.",
+    "Fill a glass with ice, water and lemon juice.",
+    "Pour the coffee slowly on top and add a lemon slice."
+   ],
+   "fact": "It is named after a fort in Algeria, where French soldiers drank coffee with cold water in the 1840s.",
+   "tr": {
+    "ro": {
+     "n": "Mazagran",
+     "from": "Algeria și Portugalia",
+     "ing": [
+      "1 shot de espresso răcit",
+      "Zeama de la ½ lămâie",
+      "1–2 lingurițe de zahăr",
+      "Gheață",
+      "100 ml apă rece"
+     ],
+     "steps": [
+      "Dizolvă zahărul în espresso-ul cald, apoi lasă-l să se răcească.",
+      "Umple un pahar cu gheață, apă și zeamă de lămâie.",
+      "Toarnă cafeaua încet deasupra și adaugă o felie de lămâie."
+     ],
+     "fact": "Poartă numele unui fort din Algeria, unde soldații francezi beau cafea cu apă rece prin anii 1840."
+    },
+    "es": {
+     "n": "Mazagrán",
+     "from": "Argelia y Portugal",
+     "ing": [
+      "1 espresso frío",
+      "El zumo de ½ limón",
+      "1–2 cdtas de azúcar",
+      "Hielo",
+      "100 ml de agua fría"
+     ],
+     "steps": [
+      "Disuelve el azúcar en el espresso caliente y deja que se enfríe.",
+      "Llena un vaso con hielo, agua y zumo de limón.",
+      "Vierte el café despacio por encima y añade una rodaja de limón."
+     ],
+     "fact": "Debe su nombre a un fuerte de Argelia donde los soldados franceses tomaban café con agua fría hacia 1840."
+    },
+    "pt": {
+     "n": "Mazagran",
+     "from": "Argélia e Portugal",
+     "ing": [
+      "1 espresso frio",
+      "Suco de ½ limão",
+      "1–2 colheres (chá) de açúcar",
+      "Gelo",
+      "100 ml de água gelada"
+     ],
+     "steps": [
+      "Dissolva o açúcar no espresso quente e deixe esfriar.",
+      "Encha um copo com gelo, água e suco de limão.",
+      "Despeje o café devagar por cima e junte uma rodela de limão."
+     ],
+     "fact": "O nome vem de um forte na Argélia, onde soldados franceses tomavam café com água fria por volta de 1840."
+    },
+    "de": {
+     "n": "Mazagran",
+     "from": "Algerien und Portugal",
+     "ing": [
+      "1 Espresso, abgekühlt",
+      "Saft einer ½ Zitrone",
+      "1–2 TL Zucker",
+      "Eis",
+      "100 ml kaltes Wasser"
+     ],
+     "steps": [
+      "Den Zucker im warmen Espresso auflösen und abkühlen lassen.",
+      "Ein Glas mit Eis, Wasser und Zitronensaft füllen.",
+      "Den Kaffee langsam obenauf gießen und eine Zitronenscheibe dazugeben."
+     ],
+     "fact": "Benannt nach einem Fort in Algerien, wo französische Soldaten um 1840 Kaffee mit kaltem Wasser tranken."
+    },
+    "fr": {
+     "n": "Mazagran",
+     "from": "Algérie et Portugal",
+     "ing": [
+      "1 espresso refroidi",
+      "Le jus d'½ citron",
+      "1 à 2 c. à café de sucre",
+      "Glaçons",
+      "100 ml d'eau froide"
+     ],
+     "steps": [
+      "Dissous le sucre dans l'espresso chaud, puis laisse refroidir.",
+      "Remplis un verre de glaçons, d'eau et de jus de citron.",
+      "Verse le café doucement par-dessus et ajoute une rondelle de citron."
+     ],
+     "fact": "Il doit son nom à un fort d'Algérie où des soldats français buvaient du café à l'eau froide vers 1840."
+    },
+    "it": {
+     "n": "Mazagran",
+     "from": "Algeria e Portogallo",
+     "ing": [
+      "1 espresso freddo",
+      "Il succo di ½ limone",
+      "1–2 cucchiaini di zucchero",
+      "Ghiaccio",
+      "100 ml di acqua fredda"
+     ],
+     "steps": [
+      "Sciogli lo zucchero nell'espresso caldo, poi lascialo raffreddare.",
+      "Riempi un bicchiere con ghiaccio, acqua e succo di limone.",
+      "Versa il caffè piano sopra e aggiungi una fetta di limone."
+     ],
+     "fact": "Prende il nome da un forte in Algeria, dove i soldati francesi bevevano caffè con acqua fredda verso il 1840."
+    },
+    "tr": {
+     "n": "Mazagran",
+     "from": "Cezayir ve Portekiz",
+     "ing": [
+      "1 shot soğumuş espresso",
+      "½ limonun suyu",
+      "1–2 tatlı kaşığı şeker",
+      "Buz",
+      "100 ml soğuk su"
+     ],
+     "steps": [
+      "Şekeri sıcak espressoda erit, sonra soğumaya bırak.",
+      "Bir bardağı buz, su ve limon suyuyla doldur.",
+      "Kahveyi üstüne yavaşça dök ve bir dilim limon ekle."
+     ],
+     "fact": "Adını, 1840'larda Fransız askerlerinin soğuk suyla kahve içtiği Cezayir'deki bir kaleden alır."
+    },
+    "pl": {
+     "n": "Mazagran",
+     "from": "Algieria i Portugalia",
+     "ing": [
+      "1 espresso, ostudzone",
+      "Sok z ½ cytryny",
+      "1–2 łyżeczki cukru",
+      "Lód",
+      "100 ml zimnej wody"
+     ],
+     "steps": [
+      "Rozpuść cukier w ciepłym espresso i odstaw do ostygnięcia.",
+      "Napełnij szklankę lodem, wodą i sokiem z cytryny.",
+      "Powoli wlej kawę na wierzch i dodaj plasterek cytryny."
+     ],
+     "fact": "Nazwa pochodzi od fortu w Algierii, gdzie francuscy żołnierze pili około 1840 roku kawę z zimną wodą."
+    }
+   }
+  },
+  {
+   "n": "Bicerin",
+   "cat": "drink",
+   "from": "Turin, Italy",
+   "layers": [
+    "caramel",
+    "espresso",
+    "foam"
+   ],
+   "art": "small cream",
+   "ing": [
+    "40 g dark chocolate",
+    "60 ml milk",
+    "1 shot espresso",
+    "40 ml cream, lightly whipped"
+   ],
+   "steps": [
+    "Melt the chocolate in the warm milk and pour it into a small glass.",
+    "Pour the espresso gently over the back of a spoon.",
+    "Spoon the cream on top and drink it without stirring."
+   ],
+   "fact": "Bicerin means “small glass” in the Piedmont dialect; it has been served in the same Turin café since 1763.",
+   "tr": {
+    "ro": {
+     "n": "Bicerin",
+     "from": "Torino, Italia",
+     "ing": [
+      "40 g ciocolată neagră",
+      "60 ml lapte",
+      "1 shot de espresso",
+      "40 ml frișcă bătută ușor"
+     ],
+     "steps": [
+      "Topește ciocolata în laptele cald și toarn-o într-un pahar mic.",
+      "Toarnă espresso-ul încet peste dosul unei linguri.",
+      "Pune frișca deasupra și bea fără să amesteci."
+     ],
+     "fact": "Bicerin înseamnă „păhărel” în dialectul din Piemont; se servește în aceeași cafenea din Torino din 1763."
+    },
+    "es": {
+     "n": "Bicerin",
+     "from": "Turín, Italia",
+     "ing": [
+      "40 g de chocolate negro",
+      "60 ml de leche",
+      "1 espresso",
+      "40 ml de nata ligeramente montada"
+     ],
+     "steps": [
+      "Derrite el chocolate en la leche caliente y sírvelo en un vaso pequeño.",
+      "Vierte el espresso con cuidado sobre el dorso de una cuchara.",
+      "Pon la nata encima y bébelo sin remover."
+     ],
+     "fact": "Bicerin significa “vasito” en dialecto piamontés; se sirve en el mismo café de Turín desde 1763."
+    },
+    "pt": {
+     "n": "Bicerin",
+     "from": "Turim, Itália",
+     "ing": [
+      "40 g de chocolate amargo",
+      "60 ml de leite",
+      "1 espresso",
+      "40 ml de creme de leite levemente batido"
+     ],
+     "steps": [
+      "Derreta o chocolate no leite morno e despeje num copo pequeno.",
+      "Despeje o espresso devagar sobre as costas de uma colher.",
+      "Coloque o creme por cima e beba sem mexer."
+     ],
+     "fact": "Bicerin quer dizer “copinho” no dialeto do Piemonte; é servido no mesmo café de Turim desde 1763."
+    },
+    "de": {
+     "n": "Bicerin",
+     "from": "Turin, Italien",
+     "ing": [
+      "40 g Zartbitterschokolade",
+      "60 ml Milch",
+      "1 Espresso",
+      "40 ml leicht geschlagene Sahne"
+     ],
+     "steps": [
+      "Die Schokolade in der warmen Milch schmelzen und in ein kleines Glas gießen.",
+      "Den Espresso vorsichtig über einen Löffelrücken gießen.",
+      "Die Sahne obenauf geben und ohne Umrühren trinken."
+     ],
+     "fact": "Bicerin heißt im piemontesischen Dialekt „Gläschen“; seit 1763 wird er im selben Café in Turin serviert."
+    },
+    "fr": {
+     "n": "Bicerin",
+     "from": "Turin, Italie",
+     "ing": [
+      "40 g de chocolat noir",
+      "60 ml de lait",
+      "1 espresso",
+      "40 ml de crème légèrement fouettée"
+     ],
+     "steps": [
+      "Fais fondre le chocolat dans le lait chaud et verse-le dans un petit verre.",
+      "Verse l'espresso doucement sur le dos d'une cuillère.",
+      "Ajoute la crème par-dessus et bois sans mélanger."
+     ],
+     "fact": "Bicerin veut dire « petit verre » en piémontais ; on le sert dans le même café de Turin depuis 1763."
+    },
+    "it": {
+     "n": "Bicerin",
+     "from": "Torino, Italia",
+     "ing": [
+      "40 g di cioccolato fondente",
+      "60 ml di latte",
+      "1 espresso",
+      "40 ml di panna montata leggermente"
+     ],
+     "steps": [
+      "Sciogli il cioccolato nel latte caldo e versalo in un bicchierino.",
+      "Versa l'espresso piano sul dorso di un cucchiaio.",
+      "Metti la panna sopra e bevilo senza mescolare."
+     ],
+     "fact": "Bicerin significa “bicchierino” in piemontese; si serve nello stesso caffè di Torino dal 1763."
+    },
+    "tr": {
+     "n": "Bicerin",
+     "from": "Torino, İtalya",
+     "ing": [
+      "40 g bitter çikolata",
+      "60 ml süt",
+      "1 shot espresso",
+      "40 ml hafif çırpılmış krema"
+     ],
+     "steps": [
+      "Çikolatayı ılık sütte erit ve küçük bir bardağa dök.",
+      "Espressoyu bir kaşığın sırtından yavaşça dök.",
+      "Kremayı üstüne koy ve karıştırmadan iç."
+     ],
+     "fact": "Bicerin, Piemonte lehçesinde “küçük bardak” demektir; 1763'ten beri Torino'daki aynı kafede servis edilir."
+    },
+    "pl": {
+     "n": "Bicerin",
+     "from": "Turyn, Włochy",
+     "ing": [
+      "40 g gorzkiej czekolady",
+      "60 ml mleka",
+      "1 espresso",
+      "40 ml lekko ubitej śmietanki"
+     ],
+     "steps": [
+      "Rozpuść czekoladę w ciepłym mleku i wlej do małej szklanki.",
+      "Delikatnie wlej espresso po grzbiecie łyżki.",
+      "Nałóż śmietankę na wierzch i pij bez mieszania."
+     ],
+     "fact": "Bicerin w dialekcie piemonckim znaczy „szklaneczka”; od 1763 roku podaje go ta sama kawiarnia w Turynie."
+    }
+   }
+  },
+  {
+   "n": "Salted Caramel Latte",
+   "cat": "drink",
+   "from": "Modern café classic",
+   "layers": [
+    "caramel",
+    "milk",
+    "espresso",
+    "foam"
+   ],
+   "art": "mug drizzle salt",
+   "ing": [
+    "20 ml caramel sauce",
+    "A pinch of sea salt",
+    "1 shot espresso",
+    "200 ml milk, steamed"
+   ],
+   "steps": [
+    "Stir the caramel and salt into the bottom of a mug.",
+    "Pour in the steamed milk, holding back the foam.",
+    "Add the espresso slowly, top with foam and a drizzle of caramel."
+   ],
+   "fact": "A little salt makes caramel taste sweeter and rounder: it calms the bitter notes of the burnt sugar.",
+   "tr": {
+    "ro": {
+     "n": "Latte cu caramel sărat",
+     "from": "Clasic modern de cafenea",
+     "ing": [
+      "20 ml sos de caramel",
+      "Un vârf de sare de mare",
+      "1 shot de espresso",
+      "200 ml lapte spumat"
+     ],
+     "steps": [
+      "Amestecă caramelul și sarea pe fundul unei căni.",
+      "Toarnă laptele spumat, ținând spuma pe loc cu o lingură.",
+      "Adaugă încet espresso-ul, apoi spumă și un fir de caramel."
+     ],
+     "fact": "Puțină sare face caramelul mai dulce și mai rotund: îmblânzește gustul amar al zahărului ars."
+    },
+    "es": {
+     "n": "Latte de caramelo salado",
+     "from": "Clásico moderno de cafetería",
+     "ing": [
+      "20 ml de salsa de caramelo",
+      "Una pizca de sal marina",
+      "1 espresso",
+      "200 ml de leche vaporizada"
+     ],
+     "steps": [
+      "Mezcla el caramelo y la sal en el fondo de una taza.",
+      "Vierte la leche vaporizada reteniendo la espuma.",
+      "Añade el espresso despacio, corona con espuma y un hilo de caramelo."
+     ],
+     "fact": "Un poco de sal hace que el caramelo sepa más dulce y redondo: suaviza el amargor del azúcar tostado."
+    },
+    "pt": {
+     "n": "Latte de caramelo salgado",
+     "from": "Clássico moderno de cafeteria",
+     "ing": [
+      "20 ml de calda de caramelo",
+      "Uma pitada de sal marinho",
+      "1 espresso",
+      "200 ml de leite vaporizado"
+     ],
+     "steps": [
+      "Misture o caramelo e o sal no fundo de uma caneca.",
+      "Despeje o leite vaporizado, segurando a espuma.",
+      "Junte o espresso devagar e finalize com espuma e um fio de caramelo."
+     ],
+     "fact": "Um pouco de sal deixa o caramelo mais doce e redondo: suaviza o amargo do açúcar queimado."
+    },
+    "de": {
+     "n": "Salted Caramel Latte",
+     "from": "Moderner Café-Klassiker",
+     "ing": [
+      "20 ml Karamellsoße",
+      "Eine Prise Meersalz",
+      "1 Espresso",
+      "200 ml aufgeschäumte Milch"
+     ],
+     "steps": [
+      "Karamell und Salz am Boden einer Tasse verrühren.",
+      "Die heiße Milch eingießen und dabei den Schaum zurückhalten.",
+      "Den Espresso langsam dazugeben, mit Schaum und etwas Karamell krönen."
+     ],
+     "fact": "Ein wenig Salz lässt Karamell süßer und runder schmecken: Es mildert die Bitternoten des gebrannten Zuckers."
+    },
+    "fr": {
+     "n": "Latte au caramel salé",
+     "from": "Classique moderne de café",
+     "ing": [
+      "20 ml de sauce caramel",
+      "Une pincée de sel de mer",
+      "1 espresso",
+      "200 ml de lait moussé"
+     ],
+     "steps": [
+      "Mélange le caramel et le sel au fond d'une tasse.",
+      "Verse le lait chaud en retenant la mousse.",
+      "Ajoute l'espresso doucement, puis la mousse et un filet de caramel."
+     ],
+     "fact": "Une pointe de sel rend le caramel plus doux et plus rond : elle adoucit l'amertume du sucre brûlé."
+    },
+    "it": {
+     "n": "Latte al caramello salato",
+     "from": "Classico moderno da bar",
+     "ing": [
+      "20 ml di salsa al caramello",
+      "Un pizzico di sale marino",
+      "1 espresso",
+      "200 ml di latte montato"
+     ],
+     "steps": [
+      "Mescola caramello e sale sul fondo di una tazza.",
+      "Versa il latte caldo trattenendo la schiuma.",
+      "Aggiungi l'espresso piano, poi la schiuma e un filo di caramello."
+     ],
+     "fact": "Un po' di sale rende il caramello più dolce e rotondo: smorza le note amare dello zucchero bruciato."
+    },
+    "tr": {
+     "n": "Tuzlu karamelli latte",
+     "from": "Modern kafe klasiği",
+     "ing": [
+      "20 ml karamel sos",
+      "Bir tutam deniz tuzu",
+      "1 shot espresso",
+      "200 ml buharla ısıtılmış süt"
+     ],
+     "steps": [
+      "Karamel ve tuzu bir kupanın dibinde karıştır.",
+      "Köpüğü tutarak sıcak sütü dök.",
+      "Espressoyu yavaşça ekle, üstüne köpük ve biraz karamel gezdir."
+     ],
+     "fact": "Biraz tuz karameli daha tatlı ve yumuşak yapar: yanmış şekerin acılığını bastırır."
+    },
+    "pl": {
+     "n": "Latte ze słonym karmelem",
+     "from": "Nowoczesna klasyka kawiarni",
+     "ing": [
+      "20 ml sosu karmelowego",
+      "Szczypta soli morskiej",
+      "1 espresso",
+      "200 ml spienionego mleka"
+     ],
+     "steps": [
+      "Wymieszaj karmel z solą na dnie kubka.",
+      "Wlej gorące mleko, przytrzymując piankę.",
+      "Powoli dodaj espresso, na koniec piankę i strużkę karmelu."
+     ],
+     "fact": "Odrobina soli sprawia, że karmel smakuje słodziej i pełniej: łagodzi gorycz przypalonego cukru."
+    }
+   }
+  },
+  {
+   "n": "Cherry Limeade",
+   "cat": "mocktail",
+   "from": "American soda fountain",
+   "layers": [
+    "cherry",
+    "soda"
+   ],
+   "art": "tall ice lime cherry straw",
+   "ing": [
+    "20 ml cherry syrup or grenadine",
+    "Juice of 1 lime",
+    "200 ml lemon-lime soda",
+    "Ice",
+    "Cherries and lime to garnish"
+   ],
+   "steps": [
+    "Squeeze the lime into a glass full of ice.",
+    "Top up with the soda.",
+    "Pour the syrup slowly down the side so it settles at the bottom, then garnish."
+   ],
+   "fact": "Cherry limeade became famous at American drive-in diners, where it was mixed fresh at the window.",
+   "tr": {
+    "ro": {
+     "n": "Limonadă de lime cu cireșe",
+     "from": "Bar de sucuri american",
+     "ing": [
+      "20 ml sirop de cireșe sau grenadină",
+      "Zeama de la 1 lime",
+      "200 ml suc acidulat de lămâie-lime",
+      "Gheață",
+      "Cireșe și lime pentru decor"
+     ],
+     "steps": [
+      "Stoarce lime-ul într-un pahar plin cu gheață.",
+      "Completează cu sucul acidulat.",
+      "Toarnă siropul încet pe marginea paharului, să se așeze la fund, apoi decorează."
+     ],
+     "fact": "Băutura a devenit celebră în restaurantele americane drive-in, unde se amesteca proaspătă la fereastră."
+    },
+    "es": {
+     "n": "Limonada de lima con cereza",
+     "from": "Fuente de soda estadounidense",
+     "ing": [
+      "20 ml de sirope de cereza o granadina",
+      "El zumo de 1 lima",
+      "200 ml de refresco de lima-limón",
+      "Hielo",
+      "Cerezas y lima para decorar"
+     ],
+     "steps": [
+      "Exprime la lima en un vaso lleno de hielo.",
+      "Completa con el refresco.",
+      "Vierte el sirope despacio por el borde para que se quede abajo y decora."
+     ],
+     "fact": "Se hizo famosa en los restaurantes con servicio al coche de EE. UU., donde se preparaba al momento."
+    },
+    "pt": {
+     "n": "Limonada de limão com cereja",
+     "from": "Lanchonete americana",
+     "ing": [
+      "20 ml de xarope de cereja ou groselha",
+      "Suco de 1 limão",
+      "200 ml de refrigerante de limão",
+      "Gelo",
+      "Cerejas e limão para decorar"
+     ],
+     "steps": [
+      "Esprema o limão num copo cheio de gelo.",
+      "Complete com o refrigerante.",
+      "Despeje o xarope devagar pela lateral para que fique no fundo e decore."
+     ],
+     "fact": "Ficou famosa nos drive-ins americanos, onde era misturada na hora, na janela do carro."
+    },
+    "de": {
+     "n": "Kirsch-Limettenlimonade",
+     "from": "Amerikanische Soda-Bar",
+     "ing": [
+      "20 ml Kirschsirup oder Grenadine",
+      "Saft von 1 Limette",
+      "200 ml Zitronenlimonade",
+      "Eis",
+      "Kirschen und Limette zum Garnieren"
+     ],
+     "steps": [
+      "Die Limette in ein Glas voller Eis auspressen.",
+      "Mit der Limonade auffüllen.",
+      "Den Sirup langsam am Rand hinunterlaufen lassen, damit er unten bleibt, dann garnieren."
+     ],
+     "fact": "Berühmt wurde sie in amerikanischen Drive-in-Diners, wo sie frisch am Fenster gemischt wurde."
+    },
+    "fr": {
+     "n": "Limonade citron vert-cerise",
+     "from": "Bar à sodas américain",
+     "ing": [
+      "20 ml de sirop de cerise ou de grenadine",
+      "Le jus d'1 citron vert",
+      "200 ml de limonade citron-citron vert",
+      "Glaçons",
+      "Cerises et citron vert pour décorer"
+     ],
+     "steps": [
+      "Presse le citron vert dans un verre rempli de glaçons.",
+      "Complète avec la limonade.",
+      "Verse le sirop doucement le long du verre pour qu'il reste au fond, puis décore."
+     ],
+     "fact": "Elle est devenue célèbre dans les drive-in américains, où on la préparait minute au guichet."
+    },
+    "it": {
+     "n": "Limonata al lime e ciliegia",
+     "from": "Soda fountain americana",
+     "ing": [
+      "20 ml di sciroppo di ciliegia o granatina",
+      "Il succo di 1 lime",
+      "200 ml di gassosa al limone",
+      "Ghiaccio",
+      "Ciliegie e lime per guarnire"
+     ],
+     "steps": [
+      "Spremi il lime in un bicchiere pieno di ghiaccio.",
+      "Completa con la gassosa.",
+      "Versa lo sciroppo piano lungo il bordo perché resti sul fondo, poi guarnisci."
+     ],
+     "fact": "È diventata famosa nei drive-in americani, dove la preparavano al momento al finestrino."
+    },
+    "tr": {
+     "n": "Vişneli misket limonatası",
+     "from": "Amerikan soda büfesi",
+     "ing": [
+      "20 ml vişne şurubu ya da nar şurubu",
+      "1 misket limonunun suyu",
+      "200 ml limonlu gazoz",
+      "Buz",
+      "Süs için vişne ve misket limonu"
+     ],
+     "steps": [
+      "Misket limonunu buz dolu bir bardağa sık.",
+      "Gazozla tamamla.",
+      "Şurubu kenardan yavaşça dök ki dibe çöksün, sonra süsle."
+     ],
+     "fact": "Amerika'daki arabalı restoranlarda, pencerede taze karıştırılarak ünlendi."
+    },
+    "pl": {
+     "n": "Wiśniowa lemoniada z limonką",
+     "from": "Amerykański bar z napojami",
+     "ing": [
+      "20 ml syropu wiśniowego lub grenadyny",
+      "Sok z 1 limonki",
+      "200 ml napoju cytrynowo-limonkowego",
+      "Lód",
+      "Wiśnie i limonka do dekoracji"
+     ],
+     "steps": [
+      "Wyciśnij limonkę do szklanki pełnej lodu.",
+      "Dopełnij napojem gazowanym.",
+      "Powoli wlej syrop po ściance, żeby osiadł na dnie, i udekoruj."
+     ],
+     "fact": "Zasłynęła w amerykańskich barach dla zmotoryzowanych, gdzie mieszano ją na świeżo przy okienku."
+    }
+   }
+  },
+  {
+   "n": "Blueberry Lemonade",
+   "cat": "mocktail",
+   "from": "Summer classic",
+   "layers": [
+    "blue",
+    "soda"
+   ],
+   "art": "jar ice lemon berry",
+   "ing": [
+    "80 g blueberries",
+    "2 tbsp sugar",
+    "Juice of 2 lemons",
+    "300 ml cold water",
+    "Ice"
+   ],
+   "steps": [
+    "Simmer the blueberries with the sugar and a splash of water for 5 minutes, then strain.",
+    "Mix the lemon juice with the cold water.",
+    "Pour the blueberry syrup into a glass of ice and top up with the lemonade."
+   ],
+   "fact": "Blueberries get their colour from anthocyanins, the same pigments that turn butterfly pea tea purple.",
+   "tr": {
+    "ro": {
+     "n": "Limonadă cu afine",
+     "from": "Clasic de vară",
+     "ing": [
+      "80 g afine",
+      "2 linguri de zahăr",
+      "Zeama de la 2 lămâi",
+      "300 ml apă rece",
+      "Gheață"
+     ],
+     "steps": [
+      "Fierbe afinele cu zahărul și puțină apă 5 minute, apoi strecoară.",
+      "Amestecă zeama de lămâie cu apa rece.",
+      "Toarnă siropul de afine într-un pahar cu gheață și completează cu limonada."
+     ],
+     "fact": "Afinele își iau culoarea de la antociani, aceiași pigmenți care fac violet ceaiul de butterfly pea."
+    },
+    "es": {
+     "n": "Limonada de arándanos",
+     "from": "Clásico de verano",
+     "ing": [
+      "80 g de arándanos",
+      "2 cdas de azúcar",
+      "El zumo de 2 limones",
+      "300 ml de agua fría",
+      "Hielo"
+     ],
+     "steps": [
+      "Cuece los arándanos con el azúcar y un chorrito de agua 5 minutos y cuélalos.",
+      "Mezcla el zumo de limón con el agua fría.",
+      "Vierte el sirope de arándanos en un vaso con hielo y completa con la limonada."
+     ],
+     "fact": "Los arándanos deben su color a las antocianinas, los mismos pigmentos que vuelven morado el té de flor de guisante."
+    },
+    "pt": {
+     "n": "Limonada de mirtilo",
+     "from": "Clássico de verão",
+     "ing": [
+      "80 g de mirtilos",
+      "2 colheres (sopa) de açúcar",
+      "Suco de 2 limões",
+      "300 ml de água gelada",
+      "Gelo"
+     ],
+     "steps": [
+      "Ferva os mirtilos com o açúcar e um pouco de água por 5 minutos e coe.",
+      "Misture o suco de limão com a água gelada.",
+      "Coloque a calda de mirtilo num copo com gelo e complete com a limonada."
+     ],
+     "fact": "Os mirtilos devem a cor às antocianinas, os mesmos pigmentos que deixam roxo o chá de flor de ervilha-borboleta."
+    },
+    "de": {
+     "n": "Heidelbeer-Limonade",
+     "from": "Sommerklassiker",
+     "ing": [
+      "80 g Heidelbeeren",
+      "2 EL Zucker",
+      "Saft von 2 Zitronen",
+      "300 ml kaltes Wasser",
+      "Eis"
+     ],
+     "steps": [
+      "Heidelbeeren mit Zucker und einem Schluck Wasser 5 Minuten köcheln und abseihen.",
+      "Zitronensaft mit dem kalten Wasser mischen.",
+      "Den Heidelbeersirup in ein Glas mit Eis geben und mit der Limonade auffüllen."
+     ],
+     "fact": "Heidelbeeren verdanken ihre Farbe den Anthocyanen, denselben Farbstoffen, die Schmetterlingserbsentee violett färben."
+    },
+    "fr": {
+     "n": "Limonade aux myrtilles",
+     "from": "Classique de l'été",
+     "ing": [
+      "80 g de myrtilles",
+      "2 c. à soupe de sucre",
+      "Le jus de 2 citrons",
+      "300 ml d'eau froide",
+      "Glaçons"
+     ],
+     "steps": [
+      "Fais mijoter les myrtilles avec le sucre et un peu d'eau 5 minutes, puis filtre.",
+      "Mélange le jus de citron avec l'eau froide.",
+      "Verse le sirop de myrtille sur des glaçons et complète avec la limonade."
+     ],
+     "fact": "Les myrtilles doivent leur couleur aux anthocyanes, les pigments qui rendent violet le thé de pois papillon."
+    },
+    "it": {
+     "n": "Limonata ai mirtilli",
+     "from": "Classico estivo",
+     "ing": [
+      "80 g di mirtilli",
+      "2 cucchiai di zucchero",
+      "Il succo di 2 limoni",
+      "300 ml di acqua fredda",
+      "Ghiaccio"
+     ],
+     "steps": [
+      "Cuoci i mirtilli con lo zucchero e un goccio d'acqua per 5 minuti, poi filtra.",
+      "Mescola il succo di limone con l'acqua fredda.",
+      "Versa lo sciroppo di mirtilli su del ghiaccio e completa con la limonata."
+     ],
+     "fact": "I mirtilli devono il colore agli antociani, gli stessi pigmenti che rendono viola il tè di pisello farfalla."
+    },
+    "tr": {
+     "n": "Yaban mersinli limonata",
+     "from": "Yaz klasiği",
+     "ing": [
+      "80 g yaban mersini",
+      "2 yemek kaşığı şeker",
+      "2 limonun suyu",
+      "300 ml soğuk su",
+      "Buz"
+     ],
+     "steps": [
+      "Yaban mersinlerini şeker ve biraz suyla 5 dakika kaynat, sonra süz.",
+      "Limon suyunu soğuk suyla karıştır.",
+      "Yaban mersini şurubunu buzlu bir bardağa dök ve limonatayla tamamla."
+     ],
+     "fact": "Yaban mersini rengini, kelebek bezelyesi çayını mora çeviren antosiyaninlerden alır."
+    },
+    "pl": {
+     "n": "Lemoniada borówkowa",
+     "from": "Letnia klasyka",
+     "ing": [
+      "80 g borówek",
+      "2 łyżki cukru",
+      "Sok z 2 cytryn",
+      "300 ml zimnej wody",
+      "Lód"
+     ],
+     "steps": [
+      "Gotuj borówki z cukrem i odrobiną wody 5 minut, potem przecedź.",
+      "Wymieszaj sok z cytryny z zimną wodą.",
+      "Wlej syrop borówkowy do szklanki z lodem i dopełnij lemoniadą."
+     ],
+     "fact": "Borówki zawdzięczają kolor antocyjanom, tym samym barwnikom, które barwią na fioletowo herbatę z klitorii."
+    }
+   }
+  },
+  {
+   "n": "Ayran",
+   "cat": "drink",
+   "from": "Turkey",
+   "layers": [
+    "milk",
+    "foam"
+   ],
+   "art": "tall ice mint",
+   "ing": [
+    "150 g plain yogurt",
+    "150 ml cold water",
+    "A pinch of salt",
+    "Ice",
+    "Fresh mint (optional)"
+   ],
+   "steps": [
+    "Whisk the yogurt with the salt until smooth.",
+    "Add the cold water and whisk hard until frothy.",
+    "Pour over ice and top with a mint leaf."
+   ],
+   "fact": "Ayran is so popular in Turkey that it is often called the national drink; the froth on top is a sign of a good one.",
+   "tr": {
+    "ro": {
+     "n": "Ayran",
+     "from": "Turcia",
+     "ing": [
+      "150 g iaurt simplu",
+      "150 ml apă rece",
+      "Un vârf de sare",
+      "Gheață",
+      "Mentă proaspătă (opțional)"
+     ],
+     "steps": [
+      "Bate iaurtul cu sarea până devine fin.",
+      "Adaugă apa rece și bate tare până face spumă.",
+      "Toarnă peste gheață și pune deasupra o frunză de mentă."
+     ],
+     "fact": "Ayranul e atât de iubit în Turcia încât e numit adesea băutura națională; spuma de deasupra arată un ayran bun."
+    },
+    "es": {
+     "n": "Ayran",
+     "from": "Turquía",
+     "ing": [
+      "150 g de yogur natural",
+      "150 ml de agua fría",
+      "Una pizca de sal",
+      "Hielo",
+      "Menta fresca (opcional)"
+     ],
+     "steps": [
+      "Bate el yogur con la sal hasta que quede liso.",
+      "Añade el agua fría y bate con fuerza hasta que haga espuma.",
+      "Sírvelo con hielo y una hoja de menta."
+     ],
+     "fact": "El ayran es tan popular en Turquía que a menudo se le llama la bebida nacional; la espuma es señal de uno bueno."
+    },
+    "pt": {
+     "n": "Ayran",
+     "from": "Turquia",
+     "ing": [
+      "150 g de iogurte natural",
+      "150 ml de água gelada",
+      "Uma pitada de sal",
+      "Gelo",
+      "Hortelã fresca (opcional)"
+     ],
+     "steps": [
+      "Bata o iogurte com o sal até ficar liso.",
+      "Junte a água gelada e bata forte até espumar.",
+      "Sirva com gelo e uma folha de hortelã."
+     ],
+     "fact": "O ayran é tão popular na Turquia que costuma ser chamado de bebida nacional; a espuma é sinal de um bom ayran."
+    },
+    "de": {
+     "n": "Ayran",
+     "from": "Türkei",
+     "ing": [
+      "150 g Naturjoghurt",
+      "150 ml kaltes Wasser",
+      "Eine Prise Salz",
+      "Eis",
+      "Frische Minze (nach Belieben)"
+     ],
+     "steps": [
+      "Den Joghurt mit dem Salz glatt rühren.",
+      "Das kalte Wasser dazugeben und kräftig schaumig schlagen.",
+      "Über Eis gießen und mit einem Minzblatt servieren."
+     ],
+     "fact": "Ayran ist in der Türkei so beliebt, dass er oft Nationalgetränk genannt wird; der Schaum zeigt einen guten Ayran."
+    },
+    "fr": {
+     "n": "Ayran",
+     "from": "Turquie",
+     "ing": [
+      "150 g de yaourt nature",
+      "150 ml d'eau froide",
+      "Une pincée de sel",
+      "Glaçons",
+      "Menthe fraîche (facultatif)"
+     ],
+     "steps": [
+      "Fouette le yaourt avec le sel jusqu'à ce qu'il soit lisse.",
+      "Ajoute l'eau froide et fouette fort jusqu'à ce qu'il mousse.",
+      "Sers sur des glaçons avec une feuille de menthe."
+     ],
+     "fact": "L'ayran est si populaire en Turquie qu'on l'appelle souvent la boisson nationale ; la mousse est le signe d'un bon ayran."
+    },
+    "it": {
+     "n": "Ayran",
+     "from": "Turchia",
+     "ing": [
+      "150 g di yogurt bianco",
+      "150 ml di acqua fredda",
+      "Un pizzico di sale",
+      "Ghiaccio",
+      "Menta fresca (facoltativa)"
+     ],
+     "steps": [
+      "Sbatti lo yogurt con il sale finché è liscio.",
+      "Aggiungi l'acqua fredda e sbatti forte finché fa schiuma.",
+      "Versalo sul ghiaccio con una foglia di menta."
+     ],
+     "fact": "L'ayran è così amato in Turchia che spesso lo chiamano la bevanda nazionale; la schiuma è il segno di un buon ayran."
+    },
+    "tr": {
+     "n": "Ayran",
+     "from": "Türkiye",
+     "ing": [
+      "150 g sade yoğurt",
+      "150 ml soğuk su",
+      "Bir tutam tuz",
+      "Buz",
+      "Taze nane (isteğe bağlı)"
+     ],
+     "steps": [
+      "Yoğurdu tuzla pürüzsüz olana kadar çırp.",
+      "Soğuk suyu ekle ve köpürene kadar kuvvetlice çırp.",
+      "Buzun üstüne dök ve bir nane yaprağıyla servis et."
+     ],
+     "fact": "Ayran Türkiye'de o kadar sevilir ki sık sık milli içecek denir; üstündeki köpük iyi bir ayranın işaretidir."
+    },
+    "pl": {
+     "n": "Ayran",
+     "from": "Turcja",
+     "ing": [
+      "150 g jogurtu naturalnego",
+      "150 ml zimnej wody",
+      "Szczypta soli",
+      "Lód",
+      "Świeża mięta (opcjonalnie)"
+     ],
+     "steps": [
+      "Ubij jogurt z solą na gładko.",
+      "Dodaj zimną wodę i mocno ubijaj, aż się spieni.",
+      "Podawaj z lodem i listkiem mięty."
+     ],
+     "fact": "Ayran jest w Turcji tak popularny, że często nazywa się go napojem narodowym; piana na wierzchu świadczy o dobrym ayranie."
+    }
+   }
+  },
+  {
+   "n": "Chicha Morada",
+   "cat": "mocktail",
+   "from": "Peru",
+   "layers": [
+    "lavender",
+    "soda"
+   ],
+   "art": "jar ice lime apple",
+   "ing": [
+    "200 g dried purple corn",
+    "1 litre water",
+    "1 cinnamon stick, 3 cloves",
+    "Peel of 1 pineapple and 1 apple",
+    "Juice of 2 limes, sugar to taste"
+   ],
+   "steps": [
+    "Simmer the corn, spices and fruit peel in the water for 45 minutes.",
+    "Strain, let it cool and stir in the lime juice and sugar.",
+    "Serve cold over ice with small pieces of apple."
+   ],
+   "fact": "The deep purple comes from the corn itself; Peruvians have made this drink since long before the Spanish arrived.",
+   "tr": {
+    "ro": {
+     "n": "Chicha morada",
+     "from": "Peru",
+     "ing": [
+      "200 g porumb mov uscat",
+      "1 litru de apă",
+      "1 baton de scorțișoară, 3 cuișoare",
+      "Coaja de la 1 ananas și 1 măr",
+      "Zeama de la 2 lime, zahăr după gust"
+     ],
+     "steps": [
+      "Fierbe porumbul, condimentele și cojile de fructe în apă 45 de minute.",
+      "Strecoară, lasă să se răcească și adaugă zeama de lime și zahărul.",
+      "Servește rece, peste gheață, cu bucățele de măr."
+     ],
+     "fact": "Culoarea violet închis vine chiar din porumb; peruanii fac această băutură de dinainte de venirea spaniolilor."
+    },
+    "es": {
+     "n": "Chicha morada",
+     "from": "Perú",
+     "ing": [
+      "200 g de maíz morado seco",
+      "1 litro de agua",
+      "1 rama de canela, 3 clavos",
+      "La cáscara de 1 piña y 1 manzana",
+      "El zumo de 2 limas, azúcar al gusto"
+     ],
+     "steps": [
+      "Cuece el maíz, las especias y las cáscaras en el agua 45 minutos.",
+      "Cuela, deja enfriar y añade el zumo de lima y el azúcar.",
+      "Sírvela fría con hielo y trocitos de manzana."
+     ],
+     "fact": "El morado intenso viene del propio maíz; los peruanos la preparan desde mucho antes de la llegada de los españoles."
+    },
+    "pt": {
+     "n": "Chicha morada",
+     "from": "Peru",
+     "ing": [
+      "200 g de milho roxo seco",
+      "1 litro de água",
+      "1 pau de canela, 3 cravos",
+      "Casca de 1 abacaxi e 1 maçã",
+      "Suco de 2 limões, açúcar a gosto"
+     ],
+     "steps": [
+      "Cozinhe o milho, as especiarias e as cascas na água por 45 minutos.",
+      "Coe, deixe esfriar e misture o suco de limão e o açúcar.",
+      "Sirva gelada com gelo e pedacinhos de maçã."
+     ],
+     "fact": "O roxo intenso vem do próprio milho; os peruanos fazem esta bebida desde muito antes da chegada dos espanhóis."
+    },
+    "de": {
+     "n": "Chicha morada",
+     "from": "Peru",
+     "ing": [
+      "200 g getrockneter violetter Mais",
+      "1 Liter Wasser",
+      "1 Zimtstange, 3 Nelken",
+      "Schale von 1 Ananas und 1 Apfel",
+      "Saft von 2 Limetten, Zucker nach Geschmack"
+     ],
+     "steps": [
+      "Mais, Gewürze und Fruchtschalen 45 Minuten im Wasser köcheln.",
+      "Abseihen, abkühlen lassen, Limettensaft und Zucker einrühren.",
+      "Kalt über Eis mit kleinen Apfelstücken servieren."
+     ],
+     "fact": "Das tiefe Violett stammt vom Mais selbst; in Peru wird das Getränk schon seit lange vor den Spaniern gemacht."
+    },
+    "fr": {
+     "n": "Chicha morada",
+     "from": "Pérou",
+     "ing": [
+      "200 g de maïs violet séché",
+      "1 litre d'eau",
+      "1 bâton de cannelle, 3 clous de girofle",
+      "L'écorce d'1 ananas et d'1 pomme",
+      "Le jus de 2 citrons verts, sucre à volonté"
+     ],
+     "steps": [
+      "Fais mijoter le maïs, les épices et les écorces dans l'eau 45 minutes.",
+      "Filtre, laisse refroidir et ajoute le jus de citron vert et le sucre.",
+      "Sers très frais sur des glaçons avec des dés de pomme."
+     ],
+     "fact": "Le violet profond vient du maïs lui-même ; les Péruviens la préparent depuis bien avant l'arrivée des Espagnols."
+    },
+    "it": {
+     "n": "Chicha morada",
+     "from": "Perù",
+     "ing": [
+      "200 g di mais viola secco",
+      "1 litro d'acqua",
+      "1 stecca di cannella, 3 chiodi di garofano",
+      "La buccia di 1 ananas e 1 mela",
+      "Il succo di 2 lime, zucchero a piacere"
+     ],
+     "steps": [
+      "Fai sobbollire mais, spezie e bucce nell'acqua per 45 minuti.",
+      "Filtra, lascia raffreddare e aggiungi succo di lime e zucchero.",
+      "Servila fredda con ghiaccio e pezzetti di mela."
+     ],
+     "fact": "Il viola intenso viene dal mais stesso; i peruviani la preparano da molto prima dell'arrivo degli spagnoli."
+    },
+    "tr": {
+     "n": "Chicha morada",
+     "from": "Peru",
+     "ing": [
+      "200 g kurutulmuş mor mısır",
+      "1 litre su",
+      "1 çubuk tarçın, 3 karanfil",
+      "1 ananas ve 1 elmanın kabuğu",
+      "2 misket limonunun suyu, damak zevkine göre şeker"
+     ],
+     "steps": [
+      "Mısırı, baharatları ve meyve kabuklarını suda 45 dakika kaynat.",
+      "Süz, soğumaya bırak, misket limonu suyu ve şekeri ekle.",
+      "Buzla ve küçük elma parçalarıyla soğuk servis et."
+     ],
+     "fact": "Koyu mor renk mısırın kendisinden gelir; Perulular bu içeceği İspanyollar gelmeden çok önce de yapıyordu."
+    },
+    "pl": {
+     "n": "Chicha morada",
+     "from": "Peru",
+     "ing": [
+      "200 g suszonej fioletowej kukurydzy",
+      "1 litr wody",
+      "1 laska cynamonu, 3 goździki",
+      "Skórka z 1 ananasa i 1 jabłka",
+      "Sok z 2 limonek, cukier do smaku"
+     ],
+     "steps": [
+      "Gotuj kukurydzę, przyprawy i skórki w wodzie przez 45 minut.",
+      "Przecedź, ostudź i dodaj sok z limonki oraz cukier.",
+      "Podawaj zimną z lodem i kawałkami jabłka."
+     ],
+     "fact": "Głęboki fiolet pochodzi z samej kukurydzy; Peruwiańczycy przyrządzali ten napój na długo przed przybyciem Hiszpanów."
+    }
+   }
+  },
+  {
+   "n": "Amandine",
+   "cat": "sweet",
+   "from": "Romania",
+   "layers": [
+    "choco",
+    "ganache",
+    "cream",
+    "ganache"
+   ],
+   "art": "slice",
+   "ing": [
+    "Chocolate sponge baked in a tray",
+    "200 ml syrup: water, sugar, a little cocoa and rum essence (alcohol-free)",
+    "Chocolate buttercream",
+    "Chocolate glaze"
+   ],
+   "steps": [
+    "Cut the sponge into two layers and brush both with the syrup.",
+    "Spread the buttercream between them and smooth the top.",
+    "Pour over the glaze, chill for 2 hours and cut into rectangles."
+   ],
+   "fact": "Amandine is a favourite of every Romanian pastry shop; the glaze is often finished with a small rosette of cream.",
+   "tr": {
+    "ro": {
+     "n": "Amandine",
+     "from": "România",
+     "ing": [
+      "Blat de ciocolată copt în tavă",
+      "200 ml sirop: apă, zahăr, puțină cacao și esență de rom (fără alcool)",
+      "Cremă de unt cu ciocolată",
+      "Glazură de ciocolată"
+     ],
+     "steps": [
+      "Taie blatul în două foi și însiropează-le pe amândouă.",
+      "Întinde crema între ele și netezește deasupra.",
+      "Toarnă glazura, ține 2 ore la rece și taie dreptunghiuri."
+     ],
+     "fact": "Amandina e preferata oricărei cofetării din România; glazura se termină des cu o rozetă mică de cremă."
+    },
+    "es": {
+     "n": "Amandine",
+     "from": "Rumanía",
+     "ing": [
+      "Bizcocho de chocolate horneado en bandeja",
+      "200 ml de almíbar: agua, azúcar, algo de cacao y esencia de ron (sin alcohol)",
+      "Crema de mantequilla de chocolate",
+      "Glaseado de chocolate"
+     ],
+     "steps": [
+      "Corta el bizcocho en dos capas y empápalas con el almíbar.",
+      "Extiende la crema entre ellas y alisa la parte de arriba.",
+      "Cubre con el glaseado, enfría 2 horas y corta en rectángulos."
+     ],
+     "fact": "La amandine es la favorita de las pastelerías rumanas; el glaseado suele llevar una pequeña roseta de crema."
+    },
+    "pt": {
+     "n": "Amandine",
+     "from": "Romênia",
+     "ing": [
+      "Pão de ló de chocolate assado em assadeira",
+      "200 ml de calda: água, açúcar, um pouco de cacau e essência de rum (sem álcool)",
+      "Creme de manteiga de chocolate",
+      "Cobertura de chocolate"
+     ],
+     "steps": [
+      "Corte o pão de ló em duas camadas e umedeça as duas com a calda.",
+      "Espalhe o creme entre elas e alise o topo.",
+      "Cubra com a cobertura, leve à geladeira por 2 horas e corte em retângulos."
+     ],
+     "fact": "A amandine é a preferida das confeitarias romenas; a cobertura costuma ganhar uma pequena roseta de creme."
+    },
+    "de": {
+     "n": "Amandine",
+     "from": "Rumänien",
+     "ing": [
+      "Schokoladenbiskuit vom Blech",
+      "200 ml Sirup: Wasser, Zucker, etwas Kakao und Rumaroma (alkoholfrei)",
+      "Schokoladen-Buttercreme",
+      "Schokoladenglasur"
+     ],
+     "steps": [
+      "Den Biskuit in zwei Böden schneiden und beide mit Sirup tränken.",
+      "Die Creme dazwischen streichen und oben glätten.",
+      "Mit Glasur überziehen, 2 Stunden kühlen und in Rechtecke schneiden."
+     ],
+     "fact": "Amandine ist in jeder rumänischen Konditorei ein Liebling; die Glasur bekommt oft eine kleine Cremerosette."
+    },
+    "fr": {
+     "n": "Amandine",
+     "from": "Roumanie",
+     "ing": [
+      "Génoise au chocolat cuite sur plaque",
+      "200 ml de sirop : eau, sucre, un peu de cacao et arôme rhum (sans alcool)",
+      "Crème au beurre chocolat",
+      "Glaçage au chocolat"
+     ],
+     "steps": [
+      "Coupe la génoise en deux couches et imbibe-les de sirop.",
+      "Étale la crème entre les deux et lisse le dessus.",
+      "Nappe de glaçage, laisse 2 heures au frais et coupe en rectangles."
+     ],
+     "fact": "L'amandine est la préférée des pâtisseries roumaines ; le glaçage porte souvent une petite rosace de crème."
+    },
+    "it": {
+     "n": "Amandine",
+     "from": "Romania",
+     "ing": [
+      "Pan di Spagna al cioccolato cotto in teglia",
+      "200 ml di sciroppo: acqua, zucchero, un po' di cacao e aroma di rum (analcolico)",
+      "Crema al burro al cioccolato",
+      "Glassa al cioccolato"
+     ],
+     "steps": [
+      "Taglia il pan di Spagna in due strati e bagnali con lo sciroppo.",
+      "Stendi la crema in mezzo e livella la superficie.",
+      "Copri con la glassa, metti in frigo 2 ore e taglia a rettangoli."
+     ],
+     "fact": "L'amandine è la preferita delle pasticcerie rumene; la glassa spesso porta una piccola rosetta di crema."
+    },
+    "tr": {
+     "n": "Amandine",
+     "from": "Romanya",
+     "ing": [
+      "Tepside pişmiş kakaolu pandispanya",
+      "200 ml şurup: su, şeker, biraz kakao ve rom aroması (alkolsüz)",
+      "Çikolatalı tereyağlı krema",
+      "Çikolata sosu"
+     ],
+     "steps": [
+      "Pandispanyayı iki kata böl ve ikisini de şurupla ıslat.",
+      "Kremayı aralarına sür ve üstünü düzelt.",
+      "Üstüne çikolata sosunu dök, 2 saat soğut ve dikdörtgen kes."
+     ],
+     "fact": "Amandine, Romanya'daki her pastanenin gözdesidir; üstü çoğu zaman küçük bir krema rozetiyle süslenir."
+    },
+    "pl": {
+     "n": "Amandine",
+     "from": "Rumunia",
+     "ing": [
+      "Biszkopt czekoladowy pieczony w blaszce",
+      "200 ml syropu: woda, cukier, trochę kakao i aromat rumowy (bez alkoholu)",
+      "Czekoladowy krem maślany",
+      "Polewa czekoladowa"
+     ],
+     "steps": [
+      "Przekrój biszkopt na dwa blaty i nasącz oba syropem.",
+      "Rozsmaruj krem między nimi i wygładź wierzch.",
+      "Polej polewą, schłódź 2 godziny i pokrój w prostokąty."
+     ],
+     "fact": "Amandine to ulubieniec każdej rumuńskiej cukierni; polewę często zdobi mała różyczka z kremu."
+    }
+   }
+  },
+  {
+   "n": "Savarină",
+   "cat": "sweet",
+   "from": "Romania",
+   "layers": [
+    "sponge~caramel",
+    "cream"
+   ],
+   "art": "slice cream cherry",
+   "ing": [
+    "Savarin ring of yeast dough, baked",
+    "300 ml syrup: water, sugar, orange peel and vanilla",
+    "Whipped cream",
+    "Candied cherries"
+   ],
+   "steps": [
+    "Pour the warm syrup slowly over the cooled savarin until it is soaked through.",
+    "Cut it open and fill it with plenty of whipped cream.",
+    "Top with a cherry and serve cold."
+   ],
+   "fact": "It comes from the French savarin, named after the gastronome Brillat-Savarin; Romanians made it their own with lots of cream.",
+   "tr": {
+    "ro": {
+     "n": "Savarină",
+     "from": "România",
+     "ing": [
+      "Savarină din aluat dospit, coaptă",
+      "300 ml sirop: apă, zahăr, coajă de portocală și vanilie",
+      "Frișcă",
+      "Cireșe confiate"
+     ],
+     "steps": [
+      "Toarnă încet siropul cald peste savarina răcită până se însiropează bine.",
+      "Taie-o și umple-o cu multă frișcă.",
+      "Pune o cireașă deasupra și servește rece."
+     ],
+     "fact": "Vine din savarinul francez, numit după gastronomul Brillat-Savarin; românii l-au adoptat cu multă frișcă."
+    },
+    "es": {
+     "n": "Savarina",
+     "from": "Rumanía",
+     "ing": [
+      "Savarín de masa de levadura horneado",
+      "300 ml de almíbar: agua, azúcar, piel de naranja y vainilla",
+      "Nata montada",
+      "Cerezas confitadas"
+     ],
+     "steps": [
+      "Vierte despacio el almíbar tibio sobre el savarín frío hasta empaparlo.",
+      "Ábrelo y rellénalo con mucha nata montada.",
+      "Corona con una cereza y sirve frío."
+     ],
+     "fact": "Viene del savarin francés, llamado así por el gastrónomo Brillat-Savarin; los rumanos lo hicieron suyo con mucha nata."
+    },
+    "pt": {
+     "n": "Savarina",
+     "from": "Romênia",
+     "ing": [
+      "Savarin de massa fermentada, assado",
+      "300 ml de calda: água, açúcar, casca de laranja e baunilha",
+      "Chantilly",
+      "Cerejas cristalizadas"
+     ],
+     "steps": [
+      "Despeje a calda morna devagar sobre o savarin frio até encharcar.",
+      "Abra e recheie com bastante chantilly.",
+      "Coloque uma cereja por cima e sirva gelado."
+     ],
+     "fact": "Vem do savarin francês, batizado em homenagem ao gastrônomo Brillat-Savarin; os romenos o adotaram com muito creme."
+    },
+    "de": {
+     "n": "Savarina",
+     "from": "Rumänien",
+     "ing": [
+      "Gebackener Savarin aus Hefeteig",
+      "300 ml Sirup: Wasser, Zucker, Orangenschale und Vanille",
+      "Schlagsahne",
+      "Kandierte Kirschen"
+     ],
+     "steps": [
+      "Den warmen Sirup langsam über den kalten Savarin gießen, bis er durchtränkt ist.",
+      "Aufschneiden und reichlich mit Sahne füllen.",
+      "Mit einer Kirsche krönen und kalt servieren."
+     ],
+     "fact": "Er stammt vom französischen Savarin, benannt nach dem Feinschmecker Brillat-Savarin; Rumänen lieben ihn mit viel Sahne."
+    },
+    "fr": {
+     "n": "Savarina",
+     "from": "Roumanie",
+     "ing": [
+      "Savarin en pâte levée, cuit",
+      "300 ml de sirop : eau, sucre, zeste d'orange et vanille",
+      "Crème fouettée",
+      "Cerises confites"
+     ],
+     "steps": [
+      "Verse doucement le sirop tiède sur le savarin refroidi jusqu'à ce qu'il soit bien imbibé.",
+      "Ouvre-le et garnis-le de beaucoup de crème fouettée.",
+      "Ajoute une cerise et sers bien frais."
+     ],
+     "fact": "Il vient du savarin français, nommé d'après le gastronome Brillat-Savarin ; les Roumains l'ont adopté avec beaucoup de crème."
+    },
+    "it": {
+     "n": "Savarina",
+     "from": "Romania",
+     "ing": [
+      "Savarin di pasta lievitata, cotto",
+      "300 ml di sciroppo: acqua, zucchero, scorza d'arancia e vaniglia",
+      "Panna montata",
+      "Ciliegie candite"
+     ],
+     "steps": [
+      "Versa piano lo sciroppo tiepido sul savarin freddo finché è ben inzuppato.",
+      "Aprilo e farciscilo con tanta panna montata.",
+      "Metti una ciliegia sopra e servilo freddo."
+     ],
+     "fact": "Deriva dal savarin francese, dedicato al gastronomo Brillat-Savarin; i rumeni lo hanno fatto loro con tanta panna."
+    },
+    "tr": {
+     "n": "Savarina",
+     "from": "Romanya",
+     "ing": [
+      "Mayalı hamurdan pişmiş savaren",
+      "300 ml şurup: su, şeker, portakal kabuğu ve vanilya",
+      "Çırpılmış krema",
+      "Şekerlenmiş kiraz"
+     ],
+     "steps": [
+      "Ilık şurubu soğumuş savarenin üstüne iyice ıslanana kadar yavaşça dök.",
+      "Ortadan kes ve bol kremayla doldur.",
+      "Üstüne bir kiraz koy ve soğuk servis et."
+     ],
+     "fact": "Adını gurme Brillat-Savarin'den alan Fransız savareninden gelir; Romenler onu bol kremayla benimsedi."
+    },
+    "pl": {
+     "n": "Savarina",
+     "from": "Rumunia",
+     "ing": [
+      "Upieczony sawaren z ciasta drożdżowego",
+      "300 ml syropu: woda, cukier, skórka pomarańczowa i wanilia",
+      "Bita śmietana",
+      "Kandyzowane wiśnie"
+     ],
+     "steps": [
+      "Powoli polej ostudzony sawaren ciepłym syropem, aż dobrze nasiąknie.",
+      "Przekrój i nadziej dużą ilością bitej śmietany.",
+      "Udekoruj wiśnią i podawaj na zimno."
+     ],
+     "fact": "Pochodzi od francuskiego sawarenu, nazwanego na cześć smakosza Brillat-Savarina; Rumuni pokochali go z dużą ilością śmietany."
+    }
+   }
+  },
+  {
+   "n": "Pączki",
+   "cat": "sweet",
+   "from": "Poland",
+   "layers": [
+    "sponge",
+    "jelly",
+    "sponge"
+   ],
+   "art": "balls",
+   "ing": [
+    "500 g flour, 25 g fresh yeast, 250 ml warm milk",
+    "4 egg yolks, 60 g sugar, 60 g butter",
+    "Rose-petal or plum jam",
+    "Oil for frying, icing sugar"
+   ],
+   "steps": [
+    "Make a soft yeast dough, let it rise, then cut it into rounds and let them rise again.",
+    "Fry them in hot oil until golden on both sides, with a pale ring around the middle.",
+    "Pipe in the jam and dust with sugar or glaze."
+   ],
+   "fact": "On Fat Thursday, before Lent, Poles eat millions of pączki in a single day.",
+   "tr": {
+    "ro": {
+     "n": "Pączki",
+     "from": "Polonia",
+     "ing": [
+      "500 g făină, 25 g drojdie proaspătă, 250 ml lapte călduț",
+      "4 gălbenușuri, 60 g zahăr, 60 g unt",
+      "Dulceață de petale de trandafir sau de prune",
+      "Ulei de prăjit, zahăr pudră"
+     ],
+     "steps": [
+      "Fă un aluat dospit moale, lasă-l să crească, taie cercuri și lasă-le să mai crească o dată.",
+      "Prăjește-le în ulei încins până se rumenesc pe ambele părți, cu un inel deschis la mijloc.",
+      "Umple-le cu dulceață și pudrează-le cu zahăr sau glazură."
+     ],
+     "fact": "În Joia Grasă, înainte de post, polonezii mănâncă milioane de pączki într-o singură zi."
+    },
+    "es": {
+     "n": "Pączki",
+     "from": "Polonia",
+     "ing": [
+      "500 g de harina, 25 g de levadura fresca, 250 ml de leche tibia",
+      "4 yemas, 60 g de azúcar, 60 g de mantequilla",
+      "Mermelada de pétalos de rosa o de ciruela",
+      "Aceite para freír, azúcar glas"
+     ],
+     "steps": [
+      "Haz una masa de levadura suave, déjala subir, corta círculos y deja que suban otra vez.",
+      "Fríelos en aceite caliente hasta dorar por ambos lados, con un anillo claro en el centro.",
+      "Rellénalos de mermelada y espolvorea azúcar o glaseado."
+     ],
+     "fact": "El Jueves Lardero, antes de la Cuaresma, los polacos comen millones de pączki en un solo día."
+    },
+    "pt": {
+     "n": "Pączki",
+     "from": "Polônia",
+     "ing": [
+      "500 g de farinha, 25 g de fermento fresco, 250 ml de leite morno",
+      "4 gemas, 60 g de açúcar, 60 g de manteiga",
+      "Geleia de pétalas de rosa ou de ameixa",
+      "Óleo para fritar, açúcar de confeiteiro"
+     ],
+     "steps": [
+      "Faça uma massa fermentada macia, deixe crescer, corte círculos e deixe crescer de novo.",
+      "Frite em óleo quente até dourar dos dois lados, com um anel claro no meio.",
+      "Recheie com geleia e polvilhe açúcar ou cubra com glacê."
+     ],
+     "fact": "Na Quinta-Feira Gorda, antes da Quaresma, os poloneses comem milhões de pączki num só dia."
+    },
+    "de": {
+     "n": "Pączki",
+     "from": "Polen",
+     "ing": [
+      "500 g Mehl, 25 g frische Hefe, 250 ml warme Milch",
+      "4 Eigelb, 60 g Zucker, 60 g Butter",
+      "Rosenblüten- oder Pflaumenmarmelade",
+      "Öl zum Frittieren, Puderzucker"
+     ],
+     "steps": [
+      "Einen weichen Hefeteig machen, gehen lassen, Kreise ausstechen und nochmals gehen lassen.",
+      "In heißem Öl beidseitig goldbraun backen, mit einem hellen Ring in der Mitte.",
+      "Mit Marmelade füllen und mit Zucker bestäuben oder glasieren."
+     ],
+     "fact": "Am Fetten Donnerstag vor der Fastenzeit essen Polen an einem einzigen Tag Millionen Pączki."
+    },
+    "fr": {
+     "n": "Pączki",
+     "from": "Pologne",
+     "ing": [
+      "500 g de farine, 25 g de levure fraîche, 250 ml de lait tiède",
+      "4 jaunes d'œuf, 60 g de sucre, 60 g de beurre",
+      "Confiture de pétales de rose ou de prune",
+      "Huile de friture, sucre glace"
+     ],
+     "steps": [
+      "Prépare une pâte levée souple, laisse-la lever, découpe des ronds et laisse-les lever à nouveau.",
+      "Fais-les frire dans l'huile chaude jusqu'à ce qu'ils soient dorés, avec un anneau clair au milieu.",
+      "Garnis-les de confiture et saupoudre de sucre ou glace-les."
+     ],
+     "fact": "Le Jeudi gras, avant le Carême, les Polonais mangent des millions de pączki en une seule journée."
+    },
+    "it": {
+     "n": "Pączki",
+     "from": "Polonia",
+     "ing": [
+      "500 g di farina, 25 g di lievito fresco, 250 ml di latte tiepido",
+      "4 tuorli, 60 g di zucchero, 60 g di burro",
+      "Marmellata di petali di rosa o di prugne",
+      "Olio per friggere, zucchero a velo"
+     ],
+     "steps": [
+      "Prepara un impasto lievitato morbido, fallo lievitare, taglia dei cerchi e falli lievitare di nuovo.",
+      "Friggili nell'olio caldo finché sono dorati, con un anello chiaro al centro.",
+      "Farciscili di marmellata e spolverali di zucchero o glassali."
+     ],
+     "fact": "Il Giovedì Grasso, prima della Quaresima, i polacchi mangiano milioni di pączki in un solo giorno."
+    },
+    "tr": {
+     "n": "Pączki",
+     "from": "Polonya",
+     "ing": [
+      "500 g un, 25 g yaş maya, 250 ml ılık süt",
+      "4 yumurta sarısı, 60 g şeker, 60 g tereyağı",
+      "Gül yaprağı ya da erik reçeli",
+      "Kızartma yağı, pudra şekeri"
+     ],
+     "steps": [
+      "Yumuşak bir mayalı hamur yap, mayalandır, yuvarlaklar kes ve tekrar kabarmaya bırak.",
+      "Kızgın yağda iki tarafı da kızarana kadar kızart, ortasında açık renkli bir halka kalsın.",
+      "İçlerini reçelle doldur, üstüne pudra şekeri ya da şeker sırrı sür."
+     ],
+     "fact": "Perhizden önceki Yağlı Perşembe'de Polonyalılar tek günde milyonlarca pączki yer."
+    },
+    "pl": {
+     "n": "Pączki",
+     "from": "Polska",
+     "ing": [
+      "500 g mąki, 25 g świeżych drożdży, 250 ml ciepłego mleka",
+      "4 żółtka, 60 g cukru, 60 g masła",
+      "Konfitura z róży lub powidła śliwkowe",
+      "Olej do smażenia, cukier puder"
+     ],
+     "steps": [
+      "Zrób miękkie ciasto drożdżowe, odstaw do wyrośnięcia, wykrój krążki i znów odstaw.",
+      "Smaż w gorącym oleju na złoto z obu stron, z jasną obwódką pośrodku.",
+      "Nadziej konfiturą i oprósz cukrem pudrem albo polej lukrem."
+     ],
+     "fact": "W tłusty czwartek, przed Wielkim Postem, Polacy zjadają w jeden dzień miliony pączków."
+    }
+   }
+  },
+  {
+   "n": "Pavlova",
+   "cat": "sweet",
+   "from": "Australia and New Zealand",
+   "layers": [
+    "cream",
+    "cream",
+    "jelly"
+   ],
+   "art": "slice cream berry",
+   "ing": [
+    "4 egg whites",
+    "220 g caster sugar",
+    "1 tsp cornflour, 1 tsp vinegar",
+    "300 ml whipped cream",
+    "Berries, kiwi or passion fruit"
+   ],
+   "steps": [
+    "Whisk the whites to soft peaks, then add the sugar a spoonful at a time until glossy.",
+    "Fold in the cornflour and vinegar, shape a round nest and bake 1 hour at 120 °C; cool in the oven.",
+    "Just before serving, top with the cream and fruit."
+   ],
+   "fact": "It is named after the ballerina Anna Pavlova; Australia and New Zealand both say they invented it.",
+   "tr": {
+    "ro": {
+     "n": "Pavlova",
+     "from": "Australia și Noua Zeelandă",
+     "ing": [
+      "4 albușuri",
+      "220 g zahăr tos fin",
+      "1 linguriță amidon, 1 linguriță oțet",
+      "300 ml frișcă",
+      "Fructe de pădure, kiwi sau fructul pasiunii"
+     ],
+     "steps": [
+      "Bate albușurile spumă, apoi adaugă zahărul câte o lingură până devin lucioase.",
+      "Încorporează amidonul și oțetul, formează un cuib rotund și coace 1 oră la 120 °C; lasă-l să se răcească în cuptor.",
+      "Chiar înainte de servire, pune deasupra frișca și fructele."
+     ],
+     "fact": "Poartă numele balerinei Anna Pavlova; atât Australia, cât și Noua Zeelandă spun că ele au inventat-o."
+    },
+    "es": {
+     "n": "Pavlova",
+     "from": "Australia y Nueva Zelanda",
+     "ing": [
+      "4 claras",
+      "220 g de azúcar extrafino",
+      "1 cdta de maicena, 1 cdta de vinagre",
+      "300 ml de nata montada",
+      "Frutos rojos, kiwi o maracuyá"
+     ],
+     "steps": [
+      "Monta las claras a punto suave y añade el azúcar a cucharadas hasta que brillen.",
+      "Incorpora la maicena y el vinagre, forma un nido redondo y hornea 1 hora a 120 °C; deja enfriar en el horno.",
+      "Justo antes de servir, cubre con la nata y la fruta."
+     ],
+     "fact": "Lleva el nombre de la bailarina Anna Pávlova; Australia y Nueva Zelanda dicen haberla inventado."
+    },
+    "pt": {
+     "n": "Pavlova",
+     "from": "Austrália e Nova Zelândia",
+     "ing": [
+      "4 claras",
+      "220 g de açúcar refinado",
+      "1 colher (chá) de amido de milho, 1 colher (chá) de vinagre",
+      "300 ml de chantilly",
+      "Frutas vermelhas, kiwi ou maracujá"
+     ],
+     "steps": [
+      "Bata as claras em neve mole e junte o açúcar às colheradas até brilhar.",
+      "Misture o amido e o vinagre, modele um ninho redondo e asse 1 hora a 120 °C; deixe esfriar no forno.",
+      "Na hora de servir, cubra com o chantilly e as frutas."
+     ],
+     "fact": "Leva o nome da bailarina Anna Pávlova; Austrália e Nova Zelândia dizem tê-la inventado."
+    },
+    "de": {
+     "n": "Pavlova",
+     "from": "Australien und Neuseeland",
+     "ing": [
+      "4 Eiweiß",
+      "220 g feiner Zucker",
+      "1 TL Speisestärke, 1 TL Essig",
+      "300 ml Schlagsahne",
+      "Beeren, Kiwi oder Passionsfrucht"
+     ],
+     "steps": [
+      "Eiweiß halbsteif schlagen, dann löffelweise den Zucker einrieseln, bis die Masse glänzt.",
+      "Stärke und Essig unterheben, ein rundes Nest formen und 1 Stunde bei 120 °C backen; im Ofen abkühlen lassen.",
+      "Kurz vor dem Servieren mit Sahne und Früchten belegen."
+     ],
+     "fact": "Benannt ist sie nach der Ballerina Anna Pawlowa; Australien und Neuseeland behaupten beide, sie erfunden zu haben."
+    },
+    "fr": {
+     "n": "Pavlova",
+     "from": "Australie et Nouvelle-Zélande",
+     "ing": [
+      "4 blancs d'œuf",
+      "220 g de sucre en poudre fin",
+      "1 c. à café de maïzena, 1 c. à café de vinaigre",
+      "300 ml de crème fouettée",
+      "Fruits rouges, kiwi ou fruit de la passion"
+     ],
+     "steps": [
+      "Monte les blancs en neige souple, puis ajoute le sucre cuillère par cuillère jusqu'à ce qu'ils brillent.",
+      "Incorpore la maïzena et le vinaigre, forme un nid rond et cuis 1 heure à 120 °C ; laisse refroidir dans le four.",
+      "Juste avant de servir, garnis de crème et de fruits."
+     ],
+     "fact": "Elle porte le nom de la danseuse Anna Pavlova ; l'Australie et la Nouvelle-Zélande disent toutes deux l'avoir inventée."
+    },
+    "it": {
+     "n": "Pavlova",
+     "from": "Australia e Nuova Zelanda",
+     "ing": [
+      "4 albumi",
+      "220 g di zucchero semolato fine",
+      "1 cucchiaino di amido di mais, 1 cucchiaino di aceto",
+      "300 ml di panna montata",
+      "Frutti di bosco, kiwi o frutto della passione"
+     ],
+     "steps": [
+      "Monta gli albumi a neve morbida, poi aggiungi lo zucchero un cucchiaio alla volta finché sono lucidi.",
+      "Incorpora amido e aceto, forma un nido rotondo e cuoci 1 ora a 120 °C; lascia raffreddare in forno.",
+      "Poco prima di servire, completa con panna e frutta."
+     ],
+     "fact": "Prende il nome dalla ballerina Anna Pavlova; Australia e Nuova Zelanda sostengono entrambe di averla inventata."
+    },
+    "tr": {
+     "n": "Pavlova",
+     "from": "Avustralya ve Yeni Zelanda",
+     "ing": [
+      "4 yumurta akı",
+      "220 g ince toz şeker",
+      "1 tatlı kaşığı mısır nişastası, 1 tatlı kaşığı sirke",
+      "300 ml çırpılmış krema",
+      "Orman meyveleri, kivi ya da çarkıfelek"
+     ],
+     "steps": [
+      "Yumurta aklarını yumuşak tepe olana kadar çırp, sonra şekeri kaşık kaşık ekleyerek parlayana kadar çırp.",
+      "Nişasta ve sirkeyi kat, yuvarlak bir yuva şekli ver ve 120 °C'de 1 saat pişir; fırında soğut.",
+      "Servisten hemen önce krema ve meyvelerle süsle."
+     ],
+     "fact": "Adını balerin Anna Pavlova'dan alır; Avustralya da Yeni Zelanda da onu kendisinin icat ettiğini söyler."
+    },
+    "pl": {
+     "n": "Pavlova",
+     "from": "Australia i Nowa Zelandia",
+     "ing": [
+      "4 białka",
+      "220 g drobnego cukru",
+      "1 łyżeczka skrobi kukurydzianej, 1 łyżeczka octu",
+      "300 ml bitej śmietany",
+      "Owoce jagodowe, kiwi lub marakuja"
+     ],
+     "steps": [
+      "Ubij białka na miękką pianę, potem dodawaj cukier po łyżce, aż zrobią się lśniące.",
+      "Wmieszaj skrobię i ocet, uformuj okrągłe gniazdo i piecz 1 godzinę w 120 °C; studź w piekarniku.",
+      "Tuż przed podaniem udekoruj śmietaną i owocami."
+     ],
+     "fact": "Nazwę zawdzięcza baletnicy Annie Pawłowej; zarówno Australia, jak i Nowa Zelandia twierdzą, że to one ją wymyśliły."
+    }
+   }
+  }
+ ],
+ "cities": [
+  {
+   "id": "london",
+   "n": "The Layer Room",
+   "city": "London",
+   "open": 4200000,
+   "mult": 120,
+   "fr": 8,
+   "view": "shapes",
+   "shapes": [
+    [
+     "F",
+     0,
+     1,
+     0.22,
+     "#9aa3ab"
+    ],
+    [
+     "T",
+     0.55,
+     0.75,
+     0.95,
+     "#8b8478"
+    ],
+    [
+     "F",
+     0.6,
+     0.7,
+     0.8,
+     "#8b8478"
+    ],
+    [
+     "F",
+     0,
+     0.45,
+     0.4,
+     "#b4aca0"
+    ],
+    [
+     "E",
+     0.25,
+     0.4,
+     0.12,
+     0.1,
+     "#a59d90"
+    ]
+   ],
+   "sky": [
+    "#b9c6cf",
+    "#e6e2da"
+   ],
+   "floor": "boards",
+   "chairS": "classic",
+   "lampS": "bulb",
+   "plantS": "leafy",
+   "art": "skyline",
+   "brick": true,
+   "wallA": "#7d3b32",
+   "wallB": "#6e332b",
+   "wains": "#203a33",
+   "floorA": "#8a5a3c",
+   "floorB": "#815436",
+   "slab": "#4e3424",
+   "counter": "#203a33",
+   "top": "#e6e0d6",
+   "accent": "#c9a227",
+   "chair": "#7d3b32",
+   "play": {
+    "wall": "#e2d3cc",
+    "line": "#ece1db",
+    "top": "#203a33",
+    "front": "#16292a",
+    "ink": "#221a17",
+    "muted": "#6e5c55"
+   }
+  },
+  {
+   "id": "mexico",
+   "n": "Café Capas",
+   "city": "Mexico City",
+   "open": 9800000,
+   "mult": 260,
+   "fr": 10,
+   "view": "shapes",
+   "shapes": [
+    [
+     "T",
+     0,
+     0.6,
+     0.6,
+     "#9fb1c6"
+    ],
+    [
+     "F",
+     0,
+     0.12,
+     0.3,
+     "#d9a77f"
+    ],
+    [
+     "T",
+     0.02,
+     0.06,
+     0.5,
+     "#c48d63"
+    ],
+    [
+     "T",
+     0.07,
+     0.11,
+     0.5,
+     "#c48d63"
+    ],
+    [
+     "F",
+     0.55,
+     0.97,
+     0.16,
+     "#b98457"
+    ],
+    [
+     "F",
+     0.6,
+     0.92,
+     0.25,
+     "#c28d5f"
+    ],
+    [
+     "F",
+     0.65,
+     0.87,
+     0.33,
+     "#b98457"
+    ],
+    [
+     "F",
+     0.7,
+     0.82,
+     0.4,
+     "#c28d5f"
+    ],
+    [
+     "F",
+     0.74,
+     0.78,
+     0.46,
+     "#a8734a"
+    ]
+   ],
+   "sky": [
+    "#86c0e6",
+    "#f7e2c2"
+   ],
+   "floor": "tiles",
+   "chairS": "classic",
+   "lampS": "bulb",
+   "plantS": "snake",
+   "art": "sun",
+   "wainsS": "azulejo",
+   "rug": "kilim",
+   "wallA": "#f2c7a0",
+   "wallB": "#e8b88c",
+   "wains": "#1f6f78",
+   "floorA": "#c0613a",
+   "floorB": "#b05530",
+   "slab": "#6b3b22",
+   "counter": "#1f6f78",
+   "top": "#f3e8d6",
+   "accent": "#d6336c",
+   "chair": "#e0a422",
+   "play": {
+    "wall": "#f6dcc0",
+    "line": "#fbe9d6",
+    "top": "#1f6f78",
+    "front": "#164f56",
+    "ink": "#2a1c14",
+    "muted": "#7d5f4c"
+   },
+   "plant2": "cactus",
+   "papel": true
+  },
+  {
+   "id": "seoul",
+   "n": "Cheung Café",
+   "city": "Seoul",
+   "open": 23000000,
+   "mult": 570,
+   "fr": 12,
+   "view": "shapes",
+   "shapes": [
+    [
+     "T",
+     0,
+     0.75,
+     0.5,
+     "#93a6a0"
+    ],
+    [
+     "F",
+     0.33,
+     0.355,
+     0.88,
+     "#e8eaee"
+    ],
+    [
+     "E",
+     0.3425,
+     0.74,
+     0.06,
+     0.09,
+     "#f2f3f6"
+    ],
+    [
+     "F",
+     0.338,
+     0.35,
+     0.97,
+     "#d0d3d9"
+    ],
+    [
+     "F",
+     0.5,
+     0.6,
+     0.45,
+     "#b7bcc6"
+    ],
+    [
+     "F",
+     0.62,
+     0.72,
+     0.6,
+     "#a9afba"
+    ],
+    [
+     "F",
+     0.74,
+     0.84,
+     0.4,
+     "#c2c6cf"
+    ],
+    [
+     "F",
+     0.86,
+     0.98,
+     0.55,
+     "#b0b5bf"
+    ],
+    [
+     "F",
+     0,
+     1,
+     0.12,
+     "#8f969f"
+    ]
+   ],
+   "sky": [
+    "#9cb8da",
+    "#f3dfe6"
+   ],
+   "floor": "concrete",
+   "chairS": "stool",
+   "lampS": "cone",
+   "plantS": "bonsai",
+   "art": "wave",
+   "wainsS": "shoji",
+   "wallA": "#efece8",
+   "wallB": "#e2ded8",
+   "wains": "#2c2f3a",
+   "floorA": "#a9a39b",
+   "floorB": "#a19b93",
+   "slab": "#3a3a42",
+   "counter": "#2c2f3a",
+   "top": "#f4f1ec",
+   "accent": "#ff4f8b",
+   "chair": "#c9b29a",
+   "play": {
+    "wall": "#eceae7",
+    "line": "#f5f3f0",
+    "top": "#2c2f3a",
+    "front": "#1d1f27",
+    "ink": "#1e1f26",
+    "muted": "#6a6c78"
+   },
+   "lamp2": "hanji",
+   "eave": true
+  },
+  {
+   "id": "marrakech",
+   "n": "Dar Tabaqat",
+   "city": "Marrakech",
+   "open": 54000000,
+   "mult": 1250,
+   "fr": 14,
+   "view": "shapes",
+   "shapes": [
+    [
+     "F",
+     0,
+     1,
+     0.22,
+     "#d98b6a"
+    ],
+    [
+     "F",
+     0.18,
+     0.3,
+     0.78,
+     "#c9785a"
+    ],
+    [
+     "F",
+     0.2,
+     0.28,
+     0.86,
+     "#c9785a"
+    ],
+    [
+     "E",
+     0.24,
+     0.86,
+     0.02,
+     0.05,
+     "#d9b44a"
+    ],
+    [
+     "E",
+     0.5,
+     0.22,
+     0.08,
+     0.1,
+     "#e6a07e"
+    ],
+    [
+     "E",
+     0.66,
+     0.22,
+     0.08,
+     0.1,
+     "#e6a07e"
+    ],
+    [
+     "T",
+     0.82,
+     1,
+     0.42,
+     "#4f7a52"
+    ],
+    [
+     "F",
+     0.86,
+     0.88,
+     0.38,
+     "#7a5a3a"
+    ]
+   ],
+   "sky": [
+    "#7fb4e8",
+    "#fbe0c8"
+   ],
+   "floor": "tiles",
+   "chairS": "pouf",
+   "lampS": "mosaic",
+   "plantS": "palm",
+   "art": "tulip",
+   "wainsS": "iznik",
+   "wallA": "#eaa58a",
+   "wallB": "#dd967a",
+   "wains": "#1d4f9c",
+   "floorA": "#efe0c8",
+   "floorB": "#3a6fb0",
+   "slab": "#7a4a2c",
+   "counter": "#1d4f9c",
+   "top": "#f4e6d8",
+   "accent": "#e0b030",
+   "chair": "#1d4f9c",
+   "play": {
+    "wall": "#f3d2c2",
+    "line": "#f9e2d6",
+    "top": "#1d4f9c",
+    "front": "#153a73",
+    "ink": "#2b1a14",
+    "muted": "#80604f"
+   },
+   "lamp2": "brass",
+   "wains2": "zellige",
+   "arch": true
+  }
+ ],
+ "episodes": [
+  {
+   "id": "e40",
+   "at": 760,
+   "n": {
+    "en": "A lesson dressed as a story",
+    "ro": "O lecție îmbrăcată în poveste",
+    "es": "Una lección vestida de cuento",
+    "pt": "Uma lição vestida de história",
+    "de": "Eine Lehre im Kleid einer Geschichte",
+    "fr": "Une leçon habillée en histoire",
+    "it": "Una lezione vestita da favola",
+    "tr": "Masala giydirilmiş bir ders",
+    "pl": "Lekcja ubrana w bajkę"
+   },
+   "q": {
+    "en": "Whose hand does Grandpa shake in the street?",
+    "ro": "Cui îi strânge mâna bunicul pe stradă?",
+    "es": "¿A quién le da la mano el abuelo en la calle?",
+    "pt": "De quem o avô aperta a mão na rua?",
+    "de": "Wem schüttelt Opa auf der Straße die Hand?",
+    "fr": "À qui grand-père serre-t-il la main dans la rue ?",
+    "it": "A chi stringe la mano il nonno per strada?",
+    "tr": "Dedem sokakta kimin elini sıkıyor?",
+    "pl": "Komu dziadek ściska dłoń na ulicy?"
+   },
+   "vid": 1,
+   "dur": 49.04,
+   "cl": [
+    [
+     0.12,
+     2.65
+    ],
+    [
+     3.32,
+     2.41
+    ],
+    [
+     6.28,
+     5.85
+    ],
+    [
+     12.68,
+     5.93
+    ],
+    [
+     19.16,
+     3.81
+    ],
+    [
+     23.52,
+     3.97
+    ],
+    [
+     28.04,
+     2.97
+    ],
+    [
+     31.56,
+     8.25
+    ],
+    [
+     40.36,
+     1.81
+    ],
+    [
+     42.72,
+     3.49
+    ]
+   ],
+   "cap": {
+    "en": [
+     "After lunch, their flat had one rule: the nap.",
+     "I never wanted to sleep. Not once.",
+     "So he would lie down beside me, look up at the ceiling and begin: \"Once upon a time, there was an old man…\"",
+     "An old man who lived alone, in a house at the edge of a village. And one day, a black kitten appeared on his fence.",
+     "The old man carried it to the gate. The kitten was back on the porch before he was.",
+     "He carried it over the hill. The kitten was waiting at home, washing its paw.",
+     "\"And then?\" Grandpa closed his eyes. \"And then, tomorrow.\"",
+     "Years later I understood: every story about the old man and his cat hid a lesson. About patience. About forgiveness. About friends you never leave behind.",
+     "When I asked him, he just shrugged.",
+     "\"A child won't listen to a lesson. You have to dress it in a beautiful story.\""
+    ],
+    "ro": [
+     "După masa de prânz, la ei acasă era o singură regulă: somnul.",
+     "Eu nu voiam să dorm. Niciodată.",
+     "Așa că el se întindea lângă mine, se uita la tavan și începea: „A fost odată un Moș…”",
+     "Un Moș care stătea singur, într-o casă de la marginea satului. Și într-o zi, pe gard, a apărut un pisoi negru.",
+     "Moșul l-a dus la poartă. Pisoiul era înapoi pe prispă înaintea lui.",
+     "L-a dus peste deal. Pisoiul îl aștepta acasă, spălându-se pe lăbuță.",
+     "„Și apoi?” Bunicul închidea ochii. „Apoi, mâine.”",
+     "Ani mai târziu am înțeles: în fiecare poveste cu Moșul și Cotoșul era ascunsă o lecție. Despre răbdare. Despre iertare. Despre prieteni pe care nu-i lași.",
+     "Când l-am întrebat, a ridicat din umeri.",
+     "„Un copil nu ascultă o lecție. Trebuie s-o îmbraci într-o poveste frumoasă.”"
+    ],
+    "es": [
+     "Después del almuerzo, en su casa había una sola regla: la siesta.",
+     "Yo no quería dormir. Nunca.",
+     "Así que él se tumbaba a mi lado, miraba al techo y empezaba: «Había una vez un viejo…».",
+     "Un viejo que vivía solo, en una casa al borde de la aldea. Y un día, en la cerca, apareció un gatito negro.",
+     "El viejo lo llevó hasta la puerta. El gatito volvió al porche antes que él.",
+     "Lo llevó al otro lado de la colina. El gatito lo esperaba en casa, lavándose la patita.",
+     "«¿Y después?». El abuelo cerraba los ojos. «Después, mañana».",
+     "Años más tarde lo entendí: en cada cuento del viejo y su gato había una lección escondida. Sobre la paciencia. Sobre el perdón. Sobre los amigos que nunca dejas atrás.",
+     "Cuando se lo pregunté, solo se encogió de hombros.",
+     "«Un niño no escucha una lección. Tienes que vestirla con un cuento bonito»."
+    ],
+    "pt": [
+     "Depois do almoço, na casa deles havia uma só regra: a soneca.",
+     "Eu não queria dormir. Nunca.",
+     "Então ele se deitava do meu lado, olhava para o teto e começava: \"Era uma vez um velhinho…\"",
+     "Um velhinho que morava sozinho, numa casa na beira da aldeia. E um dia, na cerca, apareceu um gatinho preto.",
+     "O velhinho levou o gatinho até o portão. O gatinho voltou para a varanda antes dele.",
+     "Levou-o para o outro lado do morro. O gatinho o esperava em casa, lavando a patinha.",
+     "\"E depois?\" O avô fechava os olhos. \"Depois, amanhã.\"",
+     "Anos mais tarde eu entendi: cada história do velhinho e do gato escondia uma lição. Sobre paciência. Sobre perdão. Sobre os amigos que a gente nunca deixa para trás.",
+     "Quando eu perguntei, ele só deu de ombros.",
+     "\"Criança não escuta lição. Você tem que vesti-la com uma história bonita.\""
+    ],
+    "de": [
+     "Nach dem Mittagessen gab es bei ihnen nur eine Regel: den Mittagsschlaf.",
+     "Ich wollte nie schlafen. Kein einziges Mal.",
+     "Also legte er sich neben mich, schaute an die Decke und begann: „Es war einmal ein alter Mann…\"",
+     "Ein alter Mann, der allein lebte, in einem Haus am Rand des Dorfes. Und eines Tages saß auf seinem Zaun ein schwarzes Kätzchen.",
+     "Der alte Mann trug es zum Tor. Das Kätzchen war vor ihm wieder auf der Veranda.",
+     "Er trug es über den Hügel. Das Kätzchen wartete zu Hause und putzte sich die Pfote.",
+     "„Und dann?\" Opa schloss die Augen. „Und dann: morgen.\"",
+     "Jahre später verstand ich: In jeder Geschichte vom alten Mann und seiner Katze steckte eine Lehre. Über Geduld. Über Vergebung. Über Freunde, die man nie zurücklässt.",
+     "Als ich ihn danach fragte, zuckte er nur mit den Schultern.",
+     "„Ein Kind hört keiner Lehre zu. Du musst sie in eine schöne Geschichte kleiden.\""
+    ],
+    "fr": [
+     "Après le déjeuner, chez eux, il n'y avait qu'une règle : la sieste.",
+     "Moi, je ne voulais jamais dormir. Jamais.",
+     "Alors il s'allongeait à côté de moi, regardait le plafond et commençait : « Il était une fois un vieil homme… »",
+     "Un vieil homme qui vivait seul, dans une maison au bord du village. Et un jour, sur sa clôture, est apparu un chaton noir.",
+     "Le vieil homme l'a porté jusqu'au portail. Le chaton était de retour sur le perron avant lui.",
+     "Il l'a porté de l'autre côté de la colline. Le chaton l'attendait à la maison, en se léchant la patte.",
+     "« Et après ? » Grand-père fermait les yeux. « Après, demain. »",
+     "Des années plus tard, j'ai compris : chaque histoire du vieil homme et de son chat cachait une leçon. Sur la patience. Sur le pardon. Sur les amis qu'on n'abandonne jamais.",
+     "Quand je le lui ai demandé, il a juste haussé les épaules.",
+     "« Un enfant n'écoute pas une leçon. Il faut l'habiller d'une belle histoire. »"
+    ],
+    "it": [
+     "Dopo pranzo, a casa loro c'era una sola regola: il riposino.",
+     "Io non volevo dormire. Mai.",
+     "Così lui si sdraiava accanto a me, guardava il soffitto e cominciava: «C'era una volta un vecchietto…»",
+     "Un vecchietto che viveva da solo, in una casa ai margini del villaggio. E un giorno, sul suo steccato, comparve un gattino nero.",
+     "Il vecchietto lo portò fino al cancello. Il gattino era di nuovo sotto il portico prima di lui.",
+     "Lo portò oltre la collina. Il gattino lo aspettava a casa, lavandosi la zampina.",
+     "«E poi?» Il nonno chiudeva gli occhi. «E poi, domani.»",
+     "Anni dopo capii: in ogni storia del vecchietto e del suo gatto era nascosta una lezione. Sulla pazienza. Sul perdono. Sugli amici che non si lasciano mai indietro.",
+     "Quando glielo chiesi, alzò soltanto le spalle.",
+     "«Un bambino non ascolta una lezione. Devi vestirla con una bella storia.»"
+    ],
+    "tr": [
+     "Öğle yemeğinden sonra evlerinde tek bir kural vardı: öğle uykusu.",
+     "Ben uyumak istemezdim. Hiç.",
+     "O da yanıma uzanır, tavana bakar ve başlardı: \"Bir varmış, bir yokmuş, yaşlı bir adam varmış…\"",
+     "Köyün kenarındaki bir evde tek başına yaşayan yaşlı bir adam. Ve bir gün çitinin üstünde siyah bir kedi yavrusu belirmiş.",
+     "Yaşlı adam onu kapıya kadar taşımış. Yavru, ondan önce verandaya dönmüş.",
+     "Onu tepenin ardına götürmüş. Yavru evde onu bekliyormuş, patisini yalayarak.",
+     "\"Sonra?\" Dedem gözlerini kapardı. \"Sonrası, yarın.\"",
+     "Yıllar sonra anladım: yaşlı adamla kedisinin her hikâyesinde gizli bir ders vardı. Sabır üstüne. Affetmek üstüne. Asla geride bırakmadığın dostlar üstüne.",
+     "Ona sorduğumda sadece omuz silkti.",
+     "\"Bir çocuk dersi dinlemez. Onu güzel bir hikâyeye giydirmen gerekir.\""
+    ],
+    "pl": [
+     "Po obiedzie u nich w domu obowiązywała jedna zasada: drzemka.",
+     "Ja nie chciałem spać. Nigdy.",
+     "Więc kładł się obok mnie, patrzył w sufit i zaczynał: „Był sobie raz pewien staruszek…\"",
+     "Staruszek, który mieszkał sam, w chacie na skraju wsi. I pewnego dnia na jego płocie pojawił się czarny kotek.",
+     "Staruszek zaniósł go do furtki. Kotek wrócił na ganek przed nim.",
+     "Zaniósł go za wzgórze. Kotek czekał w domu, myjąc łapkę.",
+     "„A potem?\" Dziadek zamykał oczy. „A potem jutro.\"",
+     "Wiele lat później zrozumiałem: w każdej historii o staruszku i jego kocie ukryta była lekcja. O cierpliwości. O przebaczaniu. O przyjaciołach, których nigdy się nie zostawia.",
+     "Kiedy go o to zapytałem, tylko wzruszył ramionami.",
+     "„Dziecko nie posłucha lekcji. Trzeba ją ubrać w piękną bajkę.\""
+    ]
+   }
+  },
+  {
+   "id": "e41",
+   "at": 780,
+   "n": {
+    "en": "A man among people",
+    "ro": "Om cu oamenii",
+    "es": "Un hombre entre la gente",
+    "pt": "Um homem entre as pessoas",
+    "de": "Ein Mensch unter Menschen",
+    "fr": "Un homme parmi les hommes",
+    "it": "Un uomo tra la gente",
+    "tr": "İnsanlar arasında bir insan",
+    "pl": "Człowiek wśród ludzi"
+   },
+   "q": {
+    "en": "Who do we really come from?",
+    "ro": "Din cine ne tragem, de fapt?",
+    "es": "¿De quién venimos de verdad?",
+    "pt": "De quem nós viemos de verdade?",
+    "de": "Von wem stammen wir wirklich ab?",
+    "fr": "De qui descendons-nous vraiment ?",
+    "it": "Da chi discendiamo davvero?",
+    "tr": "Biz aslında kimden geliyoruz?",
+    "pl": "Od kogo naprawdę pochodzimy?"
+   },
+   "vid": 1,
+   "dur": 40.16,
+   "cl": [
+    [
+     0.12,
+     3.37
+    ],
+    [
+     4.04,
+     1.53
+    ],
+    [
+     6.12,
+     3.45
+    ],
+    [
+     10.12,
+     3.25
+    ],
+    [
+     13.92,
+     3.69
+    ],
+    [
+     18.16,
+     2.93
+    ],
+    [
+     21.64,
+     4.05
+    ],
+    [
+     26.24,
+     2.53
+    ],
+    [
+     29.32,
+     3.01
+    ],
+    [
+     32.88,
+     4.45
+    ]
+   ],
+   "cap": {
+    "en": [
+     "Walking down the street with Grandpa took three times longer than it should have.",
+     "He stopped at every step.",
+     "To the doorman of the building: \"Good morning! How is your back today?\"",
+     "To the woman at the bakery, who already knew how many loaves he wanted.",
+     "To the street sweeper on the corner, whose hand he shook, glove and all.",
+     "One day I went with him to a big office, to see a director.",
+     "He greeted him exactly the same way. Not a bow lower, not a nod higher.",
+     "On the way home, I asked him why he talked to everyone.",
+     "\"Because they are all people. And I want to stay one.\"",
+     "\"Wherever you end up in life, however high or however low, never forget to be human.\""
+    ],
+    "ro": [
+     "Să mergi cu bunicul pe stradă dura de trei ori mai mult decât trebuia.",
+     "Se oprea la fiecare pas.",
+     "La portarul blocului: „Bună dimineața! Cum vă mai e spatele?”",
+     "La vânzătoarea de la pâine, care știa deja câte franzele ia.",
+     "La măturătorul de pe colț, căruia îi strângea mâna, cu mănușă cu tot.",
+     "Într-o zi l-am însoțit la un birou mare, la un director.",
+     "L-a salutat exact la fel. Nici mai plecat, nici mai de sus.",
+     "Pe drum spre casă l-am întrebat de ce vorbește cu toată lumea.",
+     "„Pentru că toți sunt oameni. Și eu vreau să rămân unul.”",
+     "„Oriunde ajungi în viață, cât de sus sau cât de jos, nu uita să fii om.”"
+    ],
+    "es": [
+     "Caminar por la calle con el abuelo llevaba tres veces más de lo necesario.",
+     "Se paraba a cada paso.",
+     "Con el portero del edificio: «¡Buenos días! ¿Qué tal la espalda hoy?».",
+     "Con la señora de la panadería, que ya sabía cuántas barras quería.",
+     "Con el barrendero de la esquina, al que le daba la mano, con guante y todo.",
+     "Un día fui con él a una oficina grande, a ver a un director.",
+     "Lo saludó exactamente igual. Ni una reverencia más baja, ni un gesto más alto.",
+     "De vuelta a casa, le pregunté por qué hablaba con todo el mundo.",
+     "«Porque todos son personas. Y yo quiero seguir siéndolo».",
+     "«Llegues donde llegues en la vida, muy alto o muy bajo, nunca olvides ser humano»."
+    ],
+    "pt": [
+     "Andar pela rua com o avô demorava três vezes mais do que devia.",
+     "Ele parava a cada passo.",
+     "Com o porteiro do prédio: \"Bom dia! Como está a coluna hoje?\"",
+     "Com a moça da padaria, que já sabia quantos pães ele queria.",
+     "Com o gari da esquina, cuja mão ele apertava, de luva e tudo.",
+     "Um dia fui com ele a um escritório grande, falar com um diretor.",
+     "Ele o cumprimentou exatamente do mesmo jeito. Nem uma reverência mais baixa, nem um aceno mais alto.",
+     "No caminho de volta, perguntei por que ele falava com todo mundo.",
+     "\"Porque todos são gente. E eu quero continuar sendo.\"",
+     "\"Aonde quer que você chegue na vida, lá em cima ou lá embaixo, nunca se esqueça de ser humano.\""
+    ],
+    "de": [
+     "Mit Opa die Straße entlangzugehen, dauerte dreimal so lange wie nötig.",
+     "Er blieb bei jedem Schritt stehen.",
+     "Beim Hausmeister: „Guten Morgen! Wie geht es dem Rücken heute?\"",
+     "Bei der Frau in der Bäckerei, die schon wusste, wie viele Brote er wollte.",
+     "Beim Straßenkehrer an der Ecke, dem er die Hand schüttelte, mitsamt Handschuh.",
+     "Eines Tages ging ich mit ihm in ein großes Büro, zu einem Direktor.",
+     "Er begrüßte ihn genau gleich. Keine Verbeugung tiefer, kein Nicken höher.",
+     "Auf dem Heimweg fragte ich ihn, warum er mit allen redete.",
+     "„Weil sie alle Menschen sind. Und ich will einer bleiben.\"",
+     "„Wohin du es im Leben auch schaffst, ganz nach oben oder ganz nach unten: Vergiss nie, ein Mensch zu sein.\""
+    ],
+    "fr": [
+     "Marcher dans la rue avec grand-père prenait trois fois plus de temps que prévu.",
+     "Il s'arrêtait à chaque pas.",
+     "Au gardien de l'immeuble : « Bonjour ! Comment va votre dos aujourd'hui ? »",
+     "À la dame de la boulangerie, qui savait déjà combien de pains il voulait.",
+     "Au balayeur du coin, à qui il serrait la main, gant compris.",
+     "Un jour, je suis allé avec lui dans un grand bureau, voir un directeur.",
+     "Il l'a salué exactement de la même façon. Pas une courbette plus basse, pas un signe de tête plus haut.",
+     "Sur le chemin du retour, je lui ai demandé pourquoi il parlait à tout le monde.",
+     "« Parce que ce sont tous des êtres humains. Et je veux en rester un. »",
+     "« Où que tu arrives dans la vie, tout en haut ou tout en bas, n'oublie jamais d'être humain. »"
+    ],
+    "it": [
+     "Camminare per strada con il nonno richiedeva il triplo del tempo necessario.",
+     "Si fermava a ogni passo.",
+     "Con il portiere del palazzo: «Buongiorno! Come va la schiena oggi?»",
+     "Con la signora del forno, che sapeva già quante pagnotte voleva.",
+     "Con lo spazzino all'angolo, a cui stringeva la mano, guanto compreso.",
+     "Un giorno andai con lui in un grande ufficio, da un direttore.",
+     "Lo salutò esattamente allo stesso modo. Nessun inchino più basso, nessun cenno più alto.",
+     "Tornando a casa, gli chiesi perché parlasse con tutti.",
+     "«Perché sono tutti persone. E io voglio restarlo.»",
+     "«Ovunque arriverai nella vita, in alto o in basso, non dimenticare mai di essere umano.»"
+    ],
+    "tr": [
+     "Dedemle sokakta yürümek, olması gerekenden üç kat uzun sürerdi.",
+     "Her adımda dururdu.",
+     "Apartmanın kapıcısına: \"Günaydın! Belin bugün nasıl?\"",
+     "Kaç ekmek istediğini zaten bilen fırıncı kadına.",
+     "Köşedeki çöpçüye; eldiveniyle birlikte elini sıkardı.",
+     "Bir gün onunla büyük bir ofise, bir müdürü görmeye gittim.",
+     "Onu da tıpatıp aynı şekilde selamladı. Ne daha alçak bir reverans, ne daha yüksek bir baş selamı.",
+     "Eve dönerken ona neden herkesle konuştuğunu sordum.",
+     "\"Çünkü hepsi insan. Ben de insan kalmak istiyorum.\"",
+     "\"Hayatta nereye varırsan var, ister en yukarı ister en aşağı, insan olmayı asla unutma.\""
+    ],
+    "pl": [
+     "Spacer z dziadkiem po ulicy trwał trzy razy dłużej, niż powinien.",
+     "Zatrzymywał się na każdym kroku.",
+     "Przy dozorcy w bloku: „Dzień dobry! Jak tam dziś plecy?\"",
+     "Przy pani z piekarni, która już wiedziała, ile bochenków chce.",
+     "Przy zamiataczu na rogu, któremu ściskał dłoń, razem z rękawicą.",
+     "Pewnego dnia poszedłem z nim do dużego biura, do dyrektora.",
+     "Przywitał go dokładnie tak samo. Ani ukłonu niżej, ani skinienia wyżej.",
+     "W drodze do domu zapytałem, dlaczego rozmawia z każdym.",
+     "„Bo wszyscy są ludźmi. A ja chcę nim pozostać.\"",
+     "„Gdziekolwiek dojdziesz w życiu, wysoko czy nisko, nigdy nie zapominaj być człowiekiem.\""
+    ]
+   }
+  },
+  {
+   "id": "e42",
+   "at": 800,
+   "n": {
+    "en": "The ancestors",
+    "ro": "Strămoșii",
+    "es": "Los antepasados",
+    "pt": "Os antepassados",
+    "de": "Die Vorfahren",
+    "fr": "Les ancêtres",
+    "it": "Gli antenati",
+    "tr": "Atalar",
+    "pl": "Przodkowie"
+   },
+   "q": {
+    "en": "What does Grandpa do when you break something?",
+    "ro": "Ce face bunicul când spargi ceva?",
+    "es": "¿Qué hace el abuelo cuando rompes algo?",
+    "pt": "O que o avô faz quando você quebra alguma coisa?",
+    "de": "Was macht Opa, wenn du etwas kaputt machst?",
+    "fr": "Que fait grand-père quand on casse quelque chose ?",
+    "it": "Cosa fa il nonno quando rompi qualcosa?",
+    "tr": "Bir şey kırdığında dedem ne yapar?",
+    "pl": "Co robi dziadek, kiedy coś stłuczesz?"
+   },
+   "vid": 1,
+   "dur": 44.68,
+   "cl": [
+    [
+     0.12,
+     3.61
+    ],
+    [
+     4.28,
+     4.77
+    ],
+    [
+     9.6,
+     4.33
+    ],
+    [
+     14.48,
+     3.69
+    ],
+    [
+     18.72,
+     2.77
+    ],
+    [
+     22.04,
+     1.93
+    ],
+    [
+     24.52,
+     3.73
+    ],
+    [
+     28.8,
+     4.37
+    ],
+    [
+     33.72,
+     2.89
+    ],
+    [
+     37.16,
+     4.69
+    ]
+   ],
+   "cap": {
+    "en": [
+     "On Sundays, Grandpa took out an old cardboard box full of photographs.",
+     "Serious faces, moustaches, long dresses. People even he had never met.",
+     "\"In the family, people used to say,\" he told me, lowering his voice, \"that we come from Brâncoveanu.\"",
+     "A prince who ruled three hundred years ago. With palaces and churches.",
+     "I sat up very straight. I had a prince's blood.",
+     "\"And from a Swiss man,\" he added.",
+     "A traveller headed who knows where, who stopped in Cluj and never left.",
+     "\"Why didn't he leave?\" \"He probably fell in love. That is what happens to the men in our family.\"",
+     "I don't know how much of it is true. I never found a single paper.",
+     "But I know what was left: a prince's stubbornness, and a traveller's habit of staying where he is loved."
+    ],
+    "ro": [
+     "Duminica, bunicul scotea o cutie veche de carton, plină de fotografii.",
+     "Fețe serioase, mustăți, rochii lungi. Oameni pe care nu-i cunoscuse nici el.",
+     "„În familie se spunea”, zicea el, coborând vocea, „că ne tragem din Brâncoveanu.”",
+     "Un domnitor de acum trei sute de ani. Cu palate și biserici.",
+     "Eu m-am îndreptat pe scaun. Aveam sânge de domnitor.",
+     "„Și dintr-un elvețian”, a adăugat el.",
+     "Un călător pornit cine știe încotro, care s-a oprit la Cluj și n-a mai plecat.",
+     "„De ce n-a mai plecat?” „Probabil s-a îndrăgostit. Așa pățesc bărbații din familia noastră.”",
+     "Nu știu cât e adevărat. N-am găsit niciodată vreun act.",
+     "Dar știu ce a rămas: încăpățânarea unui prinț și obiceiul unui călător de a rămâne acolo unde e iubit."
+    ],
+    "es": [
+     "Los domingos, el abuelo sacaba una vieja caja de cartón llena de fotografías.",
+     "Caras serias, bigotes, vestidos largos. Gente que ni él había conocido.",
+     "«En la familia se decía», me contó bajando la voz, «que venimos de Brâncoveanu».",
+     "Un príncipe que reinó hace trescientos años. Con palacios e iglesias.",
+     "Me senté muy derecho. Tenía sangre de príncipe.",
+     "«Y de un suizo», añadió.",
+     "Un viajero que iba quién sabe adónde, que se detuvo en Cluj y nunca se fue.",
+     "«¿Por qué no se fue?». «Seguramente se enamoró. Es lo que les pasa a los hombres de nuestra familia».",
+     "No sé cuánto hay de verdad. Nunca encontré un solo papel.",
+     "Pero sé lo que quedó: la terquedad de un príncipe y la costumbre de un viajero de quedarse donde lo quieren."
+    ],
+    "pt": [
+     "Aos domingos, o avô tirava uma velha caixa de papelão cheia de fotografias.",
+     "Rostos sérios, bigodes, vestidos longos. Gente que nem ele tinha conhecido.",
+     "\"Na família diziam\", ele me contou baixando a voz, \"que nós viemos de Brâncoveanu.\"",
+     "Um príncipe que reinou há trezentos anos. Com palácios e igrejas.",
+     "Eu me sentei bem reto. Eu tinha sangue de príncipe.",
+     "\"E de um suíço\", ele acrescentou.",
+     "Um viajante indo sabe-se lá para onde, que parou em Cluj e nunca mais foi embora.",
+     "\"Por que ele não foi embora?\" \"Provavelmente se apaixonou. É o que acontece com os homens da nossa família.\"",
+     "Não sei quanto disso é verdade. Nunca encontrei um único papel.",
+     "Mas sei o que ficou: a teimosia de um príncipe e o costume de um viajante de ficar onde é amado."
+    ],
+    "de": [
+     "Sonntags holte Opa eine alte Pappschachtel voller Fotos hervor.",
+     "Ernste Gesichter, Schnurrbärte, lange Kleider. Menschen, die nicht einmal er gekannt hatte.",
+     "„In der Familie hieß es\", sagte er mit gesenkter Stimme, „dass wir von Brâncoveanu abstammen.\"",
+     "Ein Fürst, der vor dreihundert Jahren regierte. Mit Palästen und Kirchen.",
+     "Ich setzte mich ganz gerade hin. Ich hatte Fürstenblut.",
+     "„Und von einem Schweizer\", fügte er hinzu.",
+     "Ein Reisender, unterwegs wer weiß wohin, der in Cluj anhielt und nie wieder ging.",
+     "„Warum ist er nicht weitergezogen?\" „Wahrscheinlich hat er sich verliebt. Das passiert den Männern in unserer Familie.\"",
+     "Ich weiß nicht, wie viel davon wahr ist. Ich habe nie ein einziges Papier gefunden.",
+     "Aber ich weiß, was geblieben ist: der Dickkopf eines Fürsten und die Gewohnheit eines Reisenden, dort zu bleiben, wo man ihn liebt."
+    ],
+    "fr": [
+     "Le dimanche, grand-père sortait une vieille boîte en carton pleine de photos.",
+     "Des visages sérieux, des moustaches, des robes longues. Des gens que même lui n'avait jamais connus.",
+     "« Dans la famille, on disait », m'a-t-il confié en baissant la voix, « que nous descendons de Brâncoveanu. »",
+     "Un prince qui a régné il y a trois cents ans. Avec des palais et des églises.",
+     "Je me suis redressé bien droit. J'avais du sang de prince.",
+     "« Et d'un Suisse », a-t-il ajouté.",
+     "Un voyageur en route vers on ne sait où, qui s'est arrêté à Cluj et n'en est jamais reparti.",
+     "« Pourquoi il n'est pas reparti ? » « Il est sûrement tombé amoureux. C'est ce qui arrive aux hommes de notre famille. »",
+     "Je ne sais pas quelle part en est vraie. Je n'ai jamais trouvé un seul papier.",
+     "Mais je sais ce qui est resté : l'entêtement d'un prince, et l'habitude d'un voyageur de rester là où on l'aime."
+    ],
+    "it": [
+     "La domenica, il nonno tirava fuori una vecchia scatola di cartone piena di fotografie.",
+     "Volti seri, baffi, abiti lunghi. Persone che nemmeno lui aveva conosciuto.",
+     "«In famiglia si diceva», mi raccontò abbassando la voce, «che discendiamo da Brâncoveanu.»",
+     "Un principe che regnò trecento anni fa. Con palazzi e chiese.",
+     "Mi misi seduto dritto dritto. Avevo sangue di principe.",
+     "«E da uno svizzero», aggiunse.",
+     "Un viaggiatore diretto chissà dove, che si fermò a Cluj e non ripartì più.",
+     "«Perché non è ripartito?» «Probabilmente si è innamorato. È quello che succede agli uomini della nostra famiglia.»",
+     "Non so quanto ci sia di vero. Non ho mai trovato un solo documento.",
+     "Ma so cosa è rimasto: la testardaggine di un principe e l'abitudine di un viaggiatore di restare dove è amato."
+    ],
+    "tr": [
+     "Pazar günleri dedem, fotoğraflarla dolu eski bir karton kutu çıkarırdı.",
+     "Ciddi yüzler, bıyıklar, uzun elbiseler. Onun bile hiç tanımadığı insanlar.",
+     "\"Ailede derlerdi ki,\" dedi sesini alçaltarak, \"biz Brâncoveanu'nun soyundanmışız.\"",
+     "Üç yüz yıl önce hüküm sürmüş bir prens. Sarayları ve kiliseleriyle.",
+     "Dimdik oturdum. Damarlarımda prens kanı vardı.",
+     "\"Bir de bir İsviçreliden,\" diye ekledi.",
+     "Kim bilir nereye giden, Cluj'da durup bir daha hiç ayrılmayan bir yolcu.",
+     "\"Neden gitmemiş?\" \"Herhalde âşık olmuştur. Bizim ailenin erkeklerinin başına gelen budur.\"",
+     "Bunun ne kadarının doğru olduğunu bilmiyorum. Tek bir belge bile bulamadım.",
+     "Ama geriye ne kaldığını biliyorum: bir prensin inadı ve bir yolcunun sevildiği yerde kalma alışkanlığı."
+    ],
+    "pl": [
+     "W niedziele dziadek wyciągał stare kartonowe pudło pełne fotografii.",
+     "Poważne twarze, wąsy, długie suknie. Ludzie, których nawet on nie znał.",
+     "„W rodzinie mówiło się\", powiedział ściszonym głosem, „że pochodzimy od Brâncoveanu.\"",
+     "Księcia, który panował trzysta lat temu. Z pałacami i cerkwiami.",
+     "Usiadłem bardzo prosto. Miałem książęcą krew.",
+     "„I od pewnego Szwajcara\", dodał.",
+     "Podróżnika zmierzającego nie wiadomo dokąd, który zatrzymał się w Kluż i już nigdy nie wyjechał.",
+     "„Dlaczego nie wyjechał?\" „Pewnie się zakochał. Tak to bywa z mężczyznami w naszej rodzinie.\"",
+     "Nie wiem, ile w tym prawdy. Nigdy nie znalazłem ani jednego papieru.",
+     "Ale wiem, co zostało: upór księcia i zwyczaj podróżnika, by zostawać tam, gdzie się go kocha."
+    ]
+   }
+  },
+  {
+   "id": "e43",
+   "at": 820,
+   "n": {
+    "en": "Never a scolding",
+    "ro": "Niciodată o ceartă",
+    "es": "Nunca un regaño",
+    "pt": "Nunca uma bronca",
+    "de": "Niemals geschimpft",
+    "fr": "Jamais une gronderie",
+    "it": "Mai una sgridata",
+    "tr": "Asla bir azar",
+    "pl": "Nigdy ani jednej bury"
+   },
+   "q": {
+    "en": "What does Grandpa eat for breakfast?",
+    "ro": "Ce mănâncă bunicul la micul dejun?",
+    "es": "¿Qué desayuna el abuelo?",
+    "pt": "O que o avô come no café da manhã?",
+    "de": "Was isst Opa zum Frühstück?",
+    "fr": "Que mange grand-père au petit déjeuner ?",
+    "it": "Cosa mangia il nonno a colazione?",
+    "tr": "Dedem kahvaltıda ne yer?",
+    "pl": "Co dziadek je na śniadanie?"
+   },
+   "vid": 1,
+   "dur": 45.04,
+   "cl": [
+    [
+     0.12,
+     3.37
+    ],
+    [
+     4.04,
+     3.25
+    ],
+    [
+     7.84,
+     3.61
+    ],
+    [
+     12.0,
+     4.45
+    ],
+    [
+     17.0,
+     2.17
+    ],
+    [
+     19.72,
+     3.93
+    ],
+    [
+     24.2,
+     3.61
+    ],
+    [
+     28.36,
+     4.53
+    ],
+    [
+     33.44,
+     4.13
+    ],
+    [
+     38.12,
+     3.89
+    ]
+   ],
+   "cap": {
+    "en": [
+     "I was eight years old, with a ball, in the living room. I knew the rule.",
+     "Grandma's vase had stood on that table for as long as I could remember.",
+     "One kick. A sound you never forget. Pieces everywhere.",
+     "I heard his footsteps in the hall and shut my eyes. I waited for the shouting to begin.",
+     "He came in with the broom and the dustpan.",
+     "He swept up the pieces without a word. Then he sat down on the carpet, next to me.",
+     "\"Were you scared?\" I nodded. \"So was I, when I broke my first window.\"",
+     "We talked for an hour. About balls, about windows, and about what you do when you get something wrong.",
+     "He never scolded me. Not then, not ever. He sat down and talked with me.",
+     "And precisely because he didn't scold me, I never played football in the living room again."
+    ],
+    "ro": [
+     "Aveam opt ani și o minge, în sufragerie. Știam regula.",
+     "Vaza bunicii stătea pe masă de când mă știam.",
+     "Un șut. Un sunet pe care nu-l uiți. Cioburi peste tot.",
+     "I-am auzit pașii pe hol și am închis ochii. Așteptam să înceapă cearta.",
+     "A venit cu mătura și cu fărașul.",
+     "A strâns cioburile fără un cuvânt. Apoi s-a așezat pe covor, lângă mine.",
+     "„Te-ai speriat?” Am dat din cap. „Și eu, când am spart prima mea fereastră.”",
+     "Am stat de vorbă o oră. Despre mingi, despre ferestre și despre ce faci când greșești.",
+     "Nu m-a certat niciodată. Nici atunci, nici altă dată. Stătea de vorbă cu mine.",
+     "Și tocmai pentru că nu m-a certat, n-am mai jucat niciodată fotbal în sufragerie."
+    ],
+    "es": [
+     "Tenía ocho años y una pelota, en el salón. Conocía la regla.",
+     "El jarrón de la abuela estaba en esa mesa desde que yo tenía memoria.",
+     "Una patada. Un sonido que no se olvida. Trozos por todas partes.",
+     "Oí sus pasos en el pasillo y cerré los ojos. Esperé a que empezaran los gritos.",
+     "Entró con la escoba y el recogedor.",
+     "Barrió los trozos sin decir una palabra. Luego se sentó en la alfombra, a mi lado.",
+     "«¿Te asustaste?». Asentí. «Yo también, cuando rompí mi primera ventana».",
+     "Hablamos una hora. De pelotas, de ventanas y de qué haces cuando te equivocas.",
+     "Nunca me regañó. Ni entonces, ni nunca. Se sentaba y hablaba conmigo.",
+     "Y precisamente porque no me regañó, nunca más jugué al fútbol en el salón."
+    ],
+    "pt": [
+     "Eu tinha oito anos e uma bola, na sala. Eu conhecia a regra.",
+     "O vaso da avó estava naquela mesa desde que eu me entendia por gente.",
+     "Um chute. Um som que você nunca esquece. Pedaços por todo lado.",
+     "Ouvi os passos dele no corredor e fechei os olhos. Esperei os gritos começarem.",
+     "Ele entrou com a vassoura e a pá.",
+     "Varreu os pedaços sem dizer nada. Depois sentou no tapete, do meu lado.",
+     "\"Ficou com medo?\" Fiz que sim. \"Eu também, quando quebrei minha primeira janela.\"",
+     "Conversamos uma hora. Sobre bolas, sobre janelas, e sobre o que fazer quando a gente erra.",
+     "Ele nunca me deu bronca. Nem naquela vez, nem nunca. Ele sentava e conversava comigo.",
+     "E justamente porque ele não me deu bronca, nunca mais joguei bola na sala."
+    ],
+    "de": [
+     "Ich war acht Jahre alt, mit einem Ball, im Wohnzimmer. Ich kannte die Regel.",
+     "Omas Vase stand auf diesem Tisch, solange ich denken konnte.",
+     "Ein Tritt. Ein Geräusch, das man nie vergisst. Scherben überall.",
+     "Ich hörte seine Schritte im Flur und kniff die Augen zu. Ich wartete darauf, dass das Schimpfen begann.",
+     "Er kam mit Besen und Kehrschaufel herein.",
+     "Er fegte die Scherben auf, ohne ein Wort. Dann setzte er sich neben mich auf den Teppich.",
+     "„Hattest du Angst?\" Ich nickte. „Ich auch, als ich mein erstes Fenster kaputt gemacht habe.\"",
+     "Wir redeten eine Stunde lang. Über Bälle, über Fenster und darüber, was man tut, wenn man etwas falsch gemacht hat.",
+     "Er hat nie mit mir geschimpft. Damals nicht, und auch sonst nie. Er setzte sich hin und redete mit mir.",
+     "Und gerade weil er nicht geschimpft hat, habe ich nie wieder im Wohnzimmer Fußball gespielt."
+    ],
+    "fr": [
+     "J'avais huit ans, un ballon, dans le salon. Je connaissais la règle.",
+     "Le vase de grand-mère était sur cette table depuis toujours.",
+     "Un coup de pied. Un bruit qu'on n'oublie jamais. Des morceaux partout.",
+     "J'ai entendu ses pas dans le couloir et j'ai fermé les yeux. J'attendais que les cris commencent.",
+     "Il est entré avec le balai et la pelle.",
+     "Il a balayé les morceaux sans un mot. Puis il s'est assis sur le tapis, à côté de moi.",
+     "« Tu as eu peur ? » J'ai fait oui de la tête. « Moi aussi, quand j'ai cassé ma première fenêtre. »",
+     "On a parlé pendant une heure. De ballons, de fenêtres, et de ce qu'on fait quand on se trompe.",
+     "Il ne m'a jamais grondé. Ni ce jour-là, ni jamais. Il s'asseyait et il parlait avec moi.",
+     "Et justement parce qu'il ne m'a pas grondé, je n'ai plus jamais joué au foot dans le salon."
+    ],
+    "it": [
+     "Avevo otto anni, un pallone, in soggiorno. Conoscevo la regola.",
+     "Il vaso della nonna stava su quel tavolo da sempre.",
+     "Un calcio. Un suono che non si dimentica. Pezzi dappertutto.",
+     "Sentii i suoi passi nel corridoio e chiusi gli occhi. Aspettavo che cominciassero le urla.",
+     "Entrò con la scopa e la paletta.",
+     "Raccolse i pezzi senza dire una parola. Poi si sedette sul tappeto, accanto a me.",
+     "«Ti sei spaventato?» Annuii. «Anch'io, quando ho rotto la mia prima finestra.»",
+     "Parlammo per un'ora. Di palloni, di finestre e di cosa si fa quando si sbaglia.",
+     "Non mi ha mai sgridato. Né quella volta, né mai. Si sedeva e parlava con me.",
+     "E proprio perché non mi sgridò, non ho mai più giocato a pallone in soggiorno."
+    ],
+    "tr": [
+     "Sekiz yaşındaydım, oturma odasında bir topla. Kuralı biliyordum.",
+     "Büyükannemin vazosu, hatırladığım kadarıyla hep o masanın üstündeydi.",
+     "Bir tekme. Asla unutmadığın bir ses. Her yerde parçalar.",
+     "Koridorda ayak seslerini duydum ve gözlerimi kapadım. Bağırışların başlamasını bekledim.",
+     "Elinde süpürge ve faraşla içeri girdi.",
+     "Parçaları tek kelime etmeden süpürdü. Sonra halıya, yanıma oturdu.",
+     "\"Korktun mu?\" Başımı salladım. \"Ben de korkmuştum, ilk camımı kırdığımda.\"",
+     "Bir saat konuştuk. Toplar, camlar ve bir şeyi yanlış yaptığında ne yapacağın üstüne.",
+     "Beni hiç azarlamadı. Ne o gün, ne başka bir gün. Oturur, benimle konuşurdu.",
+     "Ve tam da beni azarlamadığı için, oturma odasında bir daha asla top oynamadım."
+    ],
+    "pl": [
+     "Miałem osiem lat i piłkę, w salonie. Znałem zasadę.",
+     "Wazon babci stał na tym stole, odkąd pamiętałem.",
+     "Jeden kopniak. Dźwięk, którego się nie zapomina. Wszędzie skorupy.",
+     "Usłyszałem jego kroki w korytarzu i zamknąłem oczy. Czekałem, aż zacznie się krzyk.",
+     "Wszedł z miotłą i szufelką.",
+     "Zmiótł skorupy bez słowa. Potem usiadł na dywanie, obok mnie.",
+     "„Przestraszyłeś się?\" Kiwnąłem głową. „Ja też, kiedy wybiłem swoją pierwszą szybę.\"",
+     "Rozmawialiśmy godzinę. O piłkach, o szybach i o tym, co robić, kiedy coś pójdzie nie tak.",
+     "Nigdy na mnie nie nakrzyczał. Ani wtedy, ani nigdy. Siadał i ze mną rozmawiał.",
+     "I właśnie dlatego, że nie nakrzyczał, już nigdy nie grałem w piłkę w salonie."
+    ]
+   }
+  },
+  {
+   "id": "e44",
+   "at": 840,
+   "n": {
+    "en": "The morning bread",
+    "ro": "Pâinea de dimineață",
+    "es": "El pan de la mañana",
+    "pt": "O pão da manhã",
+    "de": "Das Brot am Morgen",
+    "fr": "Le pain du matin",
+    "it": "Il pane del mattino",
+    "tr": "Sabah ekmeği",
+    "pl": "Poranny chleb"
+   },
+   "q": {
+    "en": "Can anyone make it sing again?",
+    "ro": "Poate cineva să-l facă să cânte din nou?",
+    "es": "¿Podrá alguien hacerlo cantar de nuevo?",
+    "pt": "Alguém consegue fazê-lo cantar de novo?",
+    "de": "Kann ihn jemand wieder zum Singen bringen?",
+    "fr": "Quelqu'un peut-il le faire chanter à nouveau ?",
+    "it": "Qualcuno riuscirà a farlo cantare di nuovo?",
+    "tr": "Onu yeniden biri şarkı söyletebilir mi?",
+    "pl": "Czy ktoś sprawi, że znów zaśpiewa?"
+   },
+   "vid": 1,
+   "dur": 44.64,
+   "cl": [
+    [
+     0.12,
+     6.17
+    ],
+    [
+     6.84,
+     4.77
+    ],
+    [
+     12.16,
+     1.85
+    ],
+    [
+     14.56,
+     2.57
+    ],
+    [
+     17.68,
+     2.85
+    ],
+    [
+     21.08,
+     2.13
+    ],
+    [
+     23.76,
+     4.25
+    ],
+    [
+     28.56,
+     1.45
+    ],
+    [
+     30.56,
+     6.17
+    ],
+    [
+     37.28,
+     4.13
+    ]
+   ],
+   "cap": {
+    "en": [
+     "At their place, the morning began with the radio. The news, then music, then Grandpa whistling over the music.",
+     "On the table: her coffee, an egg, cheese, tomatoes. And a whole loaf of bread.",
+     "A whole one. For one man.",
+     "\"Grandpa, you can't eat the whole loaf!\" \"Watch me.\"",
+     "Grandma rolled her eyes and cut him another slice of cheese.",
+     "He had a rule, and he said it like a law:",
+     "\"In the morning, eat well. At lunch, share with a friend. In the evening, give it to your enemy.\"",
+     "I thought it was about food.",
+     "Later I understood it was about everything: start the day strong, share what you have, and carry nothing heavy into the night.",
+     "On the shelf beside the radio stood the old gramophone. Silent for years."
+    ],
+    "ro": [
+     "La ei, dimineața începea cu radioul. Știrile, apoi muzica, apoi bunicul fluierând peste muzică.",
+     "Pe masă: cafeaua ei, un ou, brânză, roșii. Și o pâine întreagă.",
+     "Una întreagă. Pentru un singur om.",
+     "„Bunicule, nu poți să mănânci toată pâinea!” „Urmărește-mă.”",
+     "Bunica dădea ochii peste cap și îi mai tăia o felie de brânză.",
+     "Avea o regulă, pe care o spunea ca pe o lege:",
+     "„Dimineața mănânci bine. La prânz împarți cu prietenul. Seara îi dai dușmanului.”",
+     "Eu credeam că e despre mâncare.",
+     "Mai târziu am înțeles că e despre tot: începi ziua cu putere, împarți ce ai și nu iei nimic greu cu tine în noapte.",
+     "Pe raft, lângă radio, stătea patefonul vechi. Tăcut de ani de zile."
+    ],
+    "es": [
+     "En su casa, la mañana empezaba con la radio. Las noticias, luego música, luego el abuelo silbando encima de la música.",
+     "En la mesa: el café de ella, un huevo, queso, tomates. Y una hogaza de pan entera.",
+     "Entera. Para un solo hombre.",
+     "«¡Abuelo, no puedes comerte la hogaza entera!». «Mírame».",
+     "La abuela puso los ojos en blanco y le cortó otra loncha de queso.",
+     "Tenía una regla, y la decía como una ley:",
+     "«Por la mañana, come bien. Al mediodía, comparte con un amigo. Por la noche, dáselo a tu enemigo».",
+     "Yo creía que hablaba de comida.",
+     "Más tarde entendí que hablaba de todo: empieza el día fuerte, comparte lo que tienes y no lleves nada pesado a la noche.",
+     "En el estante, junto a la radio, estaba el viejo gramófono. Callado desde hacía años."
+    ],
+    "pt": [
+     "Na casa deles, a manhã começava com o rádio. As notícias, depois música, depois o avô assobiando por cima da música.",
+     "Na mesa: o café dela, um ovo, queijo, tomates. E um pão inteiro.",
+     "Inteiro. Para um homem só.",
+     "\"Vô, você não consegue comer o pão inteiro!\" \"Olha só.\"",
+     "A avó revirou os olhos e cortou mais uma fatia de queijo para ele.",
+     "Ele tinha uma regra, e dizia como se fosse uma lei:",
+     "\"De manhã, coma bem. No almoço, divida com um amigo. À noite, dê ao seu inimigo.\"",
+     "Eu achava que era sobre comida.",
+     "Mais tarde entendi que era sobre tudo: comece o dia forte, divida o que você tem, e não leve nada pesado para a noite.",
+     "Na prateleira, ao lado do rádio, ficava o velho gramofone. Calado havia anos."
+    ],
+    "de": [
+     "Bei ihnen begann der Morgen mit dem Radio. Die Nachrichten, dann Musik, dann Opa, der über die Musik pfiff.",
+     "Auf dem Tisch: ihr Kaffee, ein Ei, Käse, Tomaten. Und ein ganzer Laib Brot.",
+     "Ein ganzer. Für einen einzigen Mann.",
+     "„Opa, du kannst doch nicht das ganze Brot essen!\" „Pass auf.\"",
+     "Oma verdrehte die Augen und schnitt ihm noch eine Scheibe Käse ab.",
+     "Er hatte eine Regel und sagte sie wie ein Gesetz:",
+     "„Morgens iss gut. Mittags teile mit einem Freund. Abends gib es deinem Feind.\"",
+     "Ich dachte, es ginge ums Essen.",
+     "Später verstand ich, dass es um alles ging: Beginne den Tag stark, teile, was du hast, und trag nichts Schweres in die Nacht.",
+     "Im Regal neben dem Radio stand das alte Grammofon. Seit Jahren still."
+    ],
+    "fr": [
+     "Chez eux, le matin commençait avec la radio. Les infos, puis la musique, puis grand-père qui sifflait par-dessus la musique.",
+     "Sur la table : son café à elle, un œuf, du fromage, des tomates. Et une miche de pain entière.",
+     "Entière. Pour un seul homme.",
+     "« Grand-père, tu ne peux pas manger toute la miche ! » « Regarde-moi bien. »",
+     "Grand-mère a levé les yeux au ciel et lui a coupé une autre tranche de fromage.",
+     "Il avait une règle, et il la disait comme une loi :",
+     "« Le matin, mange bien. À midi, partage avec un ami. Le soir, donne-le à ton ennemi. »",
+     "Je croyais que ça parlait de nourriture.",
+     "Plus tard, j'ai compris que ça parlait de tout : commence la journée fort, partage ce que tu as, et n'emporte rien de lourd dans la nuit.",
+     "Sur l'étagère, à côté de la radio, il y avait le vieux gramophone. Silencieux depuis des années."
+    ],
+    "it": [
+     "A casa loro, il mattino cominciava con la radio. Il notiziario, poi la musica, poi il nonno che fischiettava sopra la musica.",
+     "Sul tavolo: il caffè di lei, un uovo, formaggio, pomodori. E una pagnotta intera.",
+     "Intera. Per un uomo solo.",
+     "«Nonno, non puoi mangiare tutta la pagnotta!» «Guarda.»",
+     "La nonna alzò gli occhi al cielo e gli tagliò un'altra fetta di formaggio.",
+     "Aveva una regola, e la diceva come una legge:",
+     "«La mattina mangia bene. A pranzo dividi con un amico. La sera dallo al tuo nemico.»",
+     "Pensavo che parlasse di cibo.",
+     "Più tardi capii che parlava di tutto: comincia la giornata forte, dividi quello che hai, e non portare niente di pesante nella notte.",
+     "Sulla mensola, accanto alla radio, c'era il vecchio grammofono. Muto da anni."
+    ],
+    "tr": [
+     "Onların evinde sabah radyoyla başlardı. Haberler, sonra müzik, sonra müziğin üstüne ıslık çalan dedem.",
+     "Masada: onun kahvesi, bir yumurta, peynir, domatesler. Ve koca bir somun ekmek.",
+     "Koca bir somun. Tek bir adam için.",
+     "\"Dede, bütün somunu yiyemezsin!\" \"İzle de gör.\"",
+     "Büyükannem gözlerini devirdi ve ona bir dilim peynir daha kesti.",
+     "Bir kuralı vardı ve onu bir kanun gibi söylerdi:",
+     "\"Sabah iyi ye. Öğlen bir dostunla paylaş. Akşam düşmanına ver.\"",
+     "Yemekten bahsettiğini sanıyordum.",
+     "Sonra her şeyden bahsettiğini anladım: güne güçlü başla, elindekini paylaş ve geceye ağır hiçbir şey taşıma.",
+     "Radyonun yanındaki rafta eski gramofon dururdu. Yıllardır sessiz."
+    ],
+    "pl": [
+     "U nich ranek zaczynał się od radia. Wiadomości, potem muzyka, potem dziadek pogwizdujący do muzyki.",
+     "Na stole: jej kawa, jajko, ser, pomidory. I cały bochenek chleba.",
+     "Cały. Dla jednego mężczyzny.",
+     "„Dziadku, nie zjesz całego bochenka!\" „Patrz.\"",
+     "Babcia przewróciła oczami i ukroiła mu jeszcze plaster sera.",
+     "Miał zasadę i mówił ją jak prawo:",
+     "„Rano jedz dobrze. W południe podziel się z przyjacielem. Wieczorem oddaj wrogowi.\"",
+     "Myślałem, że chodzi o jedzenie.",
+     "Później zrozumiałem, że chodzi o wszystko: zacznij dzień mocno, dziel się tym, co masz, i nie zabieraj niczego ciężkiego w noc.",
+     "Na półce obok radia stał stary gramofon. Milczący od lat."
+    ]
+   }
+  }
+ ]
+}
