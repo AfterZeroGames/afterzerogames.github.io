@@ -38,7 +38,8 @@
           "title": "Na razie odpowiedziało tylko 3 graczy ☕",
           "text": "Każdą odpowiedź czytam sam i na ich podstawie planuję kolejne aktualizacje. Jeśli masz 3 minuty: Ustawienia › Wyślij opinię. Możesz pisać w swoim języku. Każdy, kto odpowie, dostaje tytuł Założyciel + Kawiarnianego króliczka, prezent, którego nie da się zdobyć inaczej."
         }
-      }
+      },
+      "form": true
     },
     {
       "date": "2026-12-16",
@@ -77,7 +78,8 @@
           "title": "Pomóż ulepszyć Layer Café ☕ (+ prezent)",
           "text": "Powiedz szczerze, co ci się podoba, a co przeszkadza: ankieta na 3 minuty, dobre i złe odpowiedzi są tak samo mile widziane. Każdy, kto odpowie, dostaje wyjątkowy prezent, którego nie da się zdobyć inaczej: tytuł Założyciel + Kawiarniany króliczek. Otwórz Ustawienia › Wyślij opinię."
         }
-      }
+      },
+      "form": true
     },
     {
       "date": "2026-12-15",
