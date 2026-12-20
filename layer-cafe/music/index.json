@@ -1,0 +1,200 @@
+{
+ "v": 1,
+ "packs": {
+  "bossa": [
+   {
+    "f": "1.bin",
+    "n": "Bossa Nova Dreams",
+    "s": 199
+   },
+   {
+    "f": "2.bin",
+    "n": "Bossa Nova Travel",
+    "s": 138
+   },
+   {
+    "f": "3.bin",
+    "n": "Bossa Nova",
+    "s": 175
+   },
+   {
+    "f": "4.bin",
+    "n": "Food & Wine Bossa Nova",
+    "s": 175
+   },
+   {
+    "f": "5.bin",
+    "n": "Sentimental Bossa Nova",
+    "s": 176
+   },
+   {
+    "f": "6.bin",
+    "n": "Smooth Bossa Lounge",
+    "s": 127
+   }
+  ],
+  "jazz": [
+   {
+    "f": "1.bin",
+    "n": "Classic Jazz Trio",
+    "s": 154
+   },
+   {
+    "f": "2.bin",
+    "n": "Evening Mood",
+    "s": 182
+   },
+   {
+    "f": "3.bin",
+    "n": "Jazz It",
+    "s": 212
+   },
+   {
+    "f": "4.bin",
+    "n": "Shy Piano Jazz",
+    "s": 173
+   },
+   {
+    "f": "5.bin",
+    "n": "Smooth Evening Jazz Ballad",
+    "s": 217
+   },
+   {
+    "f": "6.bin",
+    "n": "The Piano Jazz",
+    "s": 212
+   },
+   {
+    "f": "7.bin",
+    "n": "Thinking About You",
+    "s": 164
+   },
+   {
+    "f": "8.bin",
+    "n": "Waltz For Us",
+    "s": 286
+   }
+  ],
+  "paris": [
+   {
+    "f": "1.bin",
+    "n": "Accordion In Paris",
+    "s": 132
+   },
+   {
+    "f": "2.bin",
+    "n": "France",
+    "s": 135
+   },
+   {
+    "f": "3.bin",
+    "n": "Paris (II)",
+    "s": 170
+   },
+   {
+    "f": "4.bin",
+    "n": "Paris (III)",
+    "s": 161
+   },
+   {
+    "f": "5.bin",
+    "n": "Paris Waltz Accordeon",
+    "s": 151
+   },
+   {
+    "f": "6.bin",
+    "n": "Paris",
+    "s": 141
+   },
+   {
+    "f": "7.bin",
+    "n": "Parisian Waltz",
+    "s": 158
+   },
+   {
+    "f": "8.bin",
+    "n": "The Fresh Croissant",
+    "s": 147
+   }
+  ],
+  "rain": [
+   {
+    "f": "1.bin",
+    "n": "A Melancholic Piano",
+    "s": 168
+   },
+   {
+    "f": "2.bin",
+    "n": "Lofi Piano",
+    "s": 128
+   },
+   {
+    "f": "3.bin",
+    "n": "Piano Rain Relaxing",
+    "s": 228
+   },
+   {
+    "f": "4.bin",
+    "n": "Piano Rain",
+    "s": 235
+   },
+   {
+    "f": "5.bin",
+    "n": "Rain Piano Background",
+    "s": 128
+   },
+   {
+    "f": "6.bin",
+    "n": "Rain",
+    "s": 140
+   },
+   {
+    "f": "7.bin",
+    "n": "Sentimental Raindrops",
+    "s": 125
+   }
+  ],
+  "sunday": [
+   {
+    "f": "1.bin",
+    "n": "Celestial Strumming",
+    "s": 151
+   },
+   {
+    "f": "2.bin",
+    "n": "Dreamy Reflections",
+    "s": 174
+   },
+   {
+    "f": "3.bin",
+    "n": "Happy Acoustic Folk Guitar",
+    "s": 161
+   },
+   {
+    "f": "4.bin",
+    "n": "My Morning Routine",
+    "s": 132
+   },
+   {
+    "f": "5.bin",
+    "n": "Peaceful Folk",
+    "s": 173
+   },
+   {
+    "f": "6.bin",
+    "n": "Romantic Acoustic",
+    "s": 157
+   },
+   {
+    "f": "7.bin",
+    "n": "Serenade By Starlight",
+    "s": 162
+   },
+   {
+    "f": "8.bin",
+    "n": "Spring Serenity Acoustic Guitar",
+    "s": 140
+   }
+  ]
+ }
+}
