@@ -487,6 +487,248 @@
         "chest": 2,
         "style": "h-top"
       }
+    },
+    {
+      "h": "bc77870a72ddd3d6cb2334aad6f7658ad1f0cf117fe4cec3a55ca803c2b2ef6e",
+      "from": "2026-12-20",
+      "to": "2027-03-31",
+      "reward": {
+        "beans": 50,
+        "hints": 5,
+        "chest": 2,
+        "warp": 4
+      }
+    },
+    {
+      "h": "eac0bac062cd8e21a8cdff5f4523d7520508402ee4be0c3ab22d8824e219c522",
+      "from": "2026-12-20",
+      "to": "2027-03-31",
+      "reward": {
+        "beans": 50,
+        "hints": 5,
+        "chest": 2,
+        "warp": 4
+      }
+    },
+    {
+      "h": "5a3e215bcb6508f5126870657479d84bf86a97723e533f1e4f1eaba15200e69e",
+      "from": "2026-12-20",
+      "to": "2027-03-31",
+      "reward": {
+        "beans": 50,
+        "hints": 5,
+        "chest": 2,
+        "warp": 4
+      }
+    },
+    {
+      "h": "4f8d06ff54efb9ba7b7132616de78e785c49971e2d6c4de44dfcc54f7e9d65eb",
+      "from": "2026-12-20",
+      "to": "2027-03-31",
+      "reward": {
+        "beans": 50,
+        "hints": 5,
+        "chest": 2,
+        "warp": 4
+      }
+    },
+    {
+      "h": "ceecd4b1048f4c0f1635846f3a830c24b8b0205cb0580c1620a107051dfc9b45",
+      "from": "2026-12-20",
+      "to": "2027-03-31",
+      "reward": {
+        "beans": 50,
+        "hints": 5,
+        "chest": 2,
+        "warp": 4
+      }
+    },
+    {
+      "h": "6457c85f897d55eebd5b50ee80b1823abd09b082ca8024f68311bc8d3a8955cb",
+      "from": "2026-12-20",
+      "to": "2027-03-31",
+      "reward": {
+        "beans": 50,
+        "hints": 5,
+        "chest": 2,
+        "warp": 4
+      }
+    },
+    {
+      "h": "0bf474d02f7494a9af4d22e48704aa7716d7eb26435d5dcd0df69e66125528d5",
+      "from": "2026-12-20",
+      "to": "2027-03-31",
+      "reward": {
+        "beans": 50,
+        "hints": 5,
+        "chest": 2,
+        "warp": 4
+      }
+    },
+    {
+      "h": "bb33cdfdc7718b7707138da96bce01380584ca88bb991d32b0fffee738c705fa",
+      "from": "2026-12-20",
+      "to": "2027-03-31",
+      "reward": {
+        "beans": 50,
+        "hints": 5,
+        "chest": 2,
+        "warp": 4
+      }
+    },
+    {
+      "h": "fbd1261531dce6bdf09325ceb2517df831e685bf317a8ec320022c5ab6ac4aa2",
+      "from": "2026-12-20",
+      "to": "2027-03-31",
+      "reward": {
+        "beans": 50,
+        "hints": 5,
+        "chest": 2,
+        "warp": 4
+      }
+    },
+    {
+      "h": "48860dd0953d9e4ea6919d307e5039ad64f9f9c9b4b338de07e8d5220bbfa092",
+      "from": "2026-12-20",
+      "to": "2027-03-31",
+      "reward": {
+        "beans": 50,
+        "hints": 5,
+        "chest": 2,
+        "warp": 4
+      }
+    },
+    {
+      "h": "8395a2708808038f89f20b0172dd9ba05547f08d71dbf04391cd7d4c2edc6254",
+      "from": "2026-12-20",
+      "to": "2027-03-31",
+      "reward": {
+        "beans": 50,
+        "hints": 5,
+        "chest": 2,
+        "warp": 4
+      }
+    },
+    {
+      "h": "c8aeca981b5803233a716e8fea0954d6032af1a234d83937add9a573d6983a33",
+      "from": "2026-12-20",
+      "to": "2027-03-31",
+      "reward": {
+        "beans": 50,
+        "hints": 5,
+        "chest": 2,
+        "warp": 4
+      }
+    },
+    {
+      "h": "0f4e0ac70b43ef2111c17c4620fc0e312ea8de40bc18dd3429fbc56c9d279be7",
+      "from": "2026-12-20",
+      "to": "2027-03-31",
+      "reward": {
+        "beans": 50,
+        "hints": 5,
+        "chest": 2,
+        "warp": 4
+      }
+    },
+    {
+      "h": "68d50fff5df3d5040583d8741d587f3e670b097a5cf42f011cf84a996a3d98b7",
+      "from": "2026-12-20",
+      "to": "2027-03-31",
+      "reward": {
+        "beans": 50,
+        "hints": 5,
+        "chest": 2,
+        "warp": 4
+      }
+    },
+    {
+      "h": "2bfae164c41b3133262b8282c4e412cbb29014b747dba75721bc6d5b620317d4",
+      "from": "2026-12-20",
+      "to": "2027-03-31",
+      "reward": {
+        "beans": 50,
+        "hints": 5,
+        "chest": 2,
+        "warp": 4
+      }
+    },
+    {
+      "h": "023fd95471ac5e89b02af2ee896d799fc47ad7fc165b1f1a120c569cd1f131af",
+      "from": "2026-12-20",
+      "to": "2027-03-31",
+      "reward": {
+        "beans": 50,
+        "hints": 5,
+        "chest": 2,
+        "warp": 4
+      }
+    },
+    {
+      "h": "b8947e5e20c4237b4797ccd7c9edfe87953e26ba36051836d5404336bbfe8e4b",
+      "from": "2026-12-20",
+      "to": "2027-03-31",
+      "reward": {
+        "beans": 50,
+        "hints": 5,
+        "chest": 2,
+        "warp": 4
+      }
+    },
+    {
+      "h": "e481d3e771243be371e8c32e351e7b738238fdcc1e16b1a898352779a145151a",
+      "from": "2026-12-20",
+      "to": "2027-03-31",
+      "reward": {
+        "beans": 50,
+        "hints": 5,
+        "chest": 2,
+        "warp": 4
+      }
+    },
+    {
+      "h": "004d227b4c4085ffcf6a0419380275d356727ed7816ceb56666724a508efd338",
+      "from": "2026-12-20",
+      "to": "2027-03-31",
+      "reward": {
+        "beans": 50,
+        "hints": 5,
+        "chest": 2,
+        "warp": 4
+      }
+    },
+    {
+      "h": "d94ab5182e3a793a45f0f9276c22401f48ad5509a2cace92c1e358a7dadadcb9",
+      "from": "2026-12-20",
+      "to": "2027-03-31",
+      "reward": {
+        "beans": 50,
+        "hints": 5,
+        "chest": 2,
+        "warp": 4
+      }
+    },
+    {
+      "h": "8397d60d430e47af1591bba66a531ff2b119b2f3f0c9d72ae3106841a123a5cf",
+      "from": "2026-12-20",
+      "to": "2027-03-31",
+      "reward": {
+        "beans": 40,
+        "hints": 5,
+        "chest": 2,
+        "double": 24
+      }
+    },
+    {
+      "h": "05bd139c0bc019289afb68baf10f512b0da23150e30ad59efb8dfa2099d65db3",
+      "from": "2026-12-20",
+      "to": "2027-03-31",
+      "reward": {
+        "beans": 40,
+        "hints": 5,
+        "chest": 2,
+        "speed": 24
+      }
     }
   ]
 }
