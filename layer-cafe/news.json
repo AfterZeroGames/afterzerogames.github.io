@@ -2,46 +2,6 @@
   "_note": "News shown in Layer Café (Settings › News), newest first. Made by the marketing repo (add-news / add-code).",
   "items": [
     {
-      "date": "2026-12-19",
-      "title": "Only 3 players have answered so far ☕",
-      "text": "I read every answer myself and use them to plan the next updates. If you have 3 minutes: Settings › Send feedback. You can write in your own language. Everyone who answers gets the Founder title + a Café bunny, a gift you can't get any other way.",
-      "tr": {
-        "ro": {
-          "title": "Până acum au răspuns doar 3 jucători ☕",
-          "text": "Citesc fiecare răspuns eu însumi și le folosesc ca să plănuiesc următoarele update-uri. Dacă ai 3 minute: Setări › Trimite feedback. Poți scrie în limba ta. Toți cei care răspund primesc titlul Fondator + un Iepuraș de cafenea, un cadou care nu se poate obține altfel."
-        },
-        "es": {
-          "title": "Solo 3 jugadores han respondido hasta ahora ☕",
-          "text": "Leo cada respuesta yo mismo y las uso para planear las próximas actualizaciones. Si tienes 3 minutos: Ajustes › Enviar comentarios. Puedes escribir en tu idioma. Todos los que respondan reciben el título Fundador + un Conejito del café, un regalo que no se consigue de otra forma."
-        },
-        "pt": {
-          "title": "Só 3 jogadores responderam até agora ☕",
-          "text": "Eu leio cada resposta pessoalmente e uso todas para planejar as próximas atualizações. Se você tiver 3 minutos: Configurações › Enviar feedback. Pode escrever no seu idioma. Todos que responderem ganham o título Fundador + um Coelhinho do café, um presente que não dá para conseguir de outro jeito."
-        },
-        "de": {
-          "title": "Bisher haben erst 3 Spieler geantwortet ☕",
-          "text": "Ich lese jede Antwort selbst und plane damit die nächsten Updates. Wenn du 3 Minuten hast: Einstellungen › Feedback senden. Du kannst in deiner eigenen Sprache schreiben. Alle, die antworten, bekommen den Titel Gründer + ein Café-Häschen, ein Geschenk, das es sonst nirgends gibt."
-        },
-        "fr": {
-          "title": "Seulement 3 joueurs ont répondu pour l'instant ☕",
-          "text": "Je lis chaque réponse moi-même et je m'en sers pour préparer les prochaines mises à jour. Si vous avez 3 minutes : Paramètres › Envoyer un avis. Vous pouvez écrire dans votre langue. Tous ceux qui répondent reçoivent le titre Fondateur + un Lapin du café, un cadeau impossible à obtenir autrement."
-        },
-        "it": {
-          "title": "Finora hanno risposto solo 3 giocatori ☕",
-          "text": "Leggo ogni risposta di persona e le uso per pianificare i prossimi aggiornamenti. Se hai 3 minuti: Impostazioni › Invia un feedback. Puoi scrivere nella tua lingua. Chi risponde riceve il titolo Fondatore + un Coniglietto del bar, un regalo che non si può ottenere in altro modo."
-        },
-        "tr": {
-          "title": "Şimdiye kadar sadece 3 oyuncu cevap verdi ☕",
-          "text": "Her cevabı kendim okuyorum ve sonraki güncellemeleri bunlara göre planlıyorum. 3 dakikan varsa: Ayarlar › Geri bildirim gönder. Kendi dilinde yazabilirsin. Cevap veren herkes Kurucu unvanını + bir Kafe tavşanını alır; bu hediye başka hiçbir yolla alınamaz."
-        },
-        "pl": {
-          "title": "Na razie odpowiedziało tylko 3 graczy ☕",
-          "text": "Każdą odpowiedź czytam sam i na ich podstawie planuję kolejne aktualizacje. Jeśli masz 3 minuty: Ustawienia › Wyślij opinię. Możesz pisać w swoim języku. Każdy, kto odpowie, dostaje tytuł Założyciel + Kawiarnianego króliczka, prezent, którego nie da się zdobyć inaczej."
-        }
-      },
-      "form": true
-    },
-    {
       "date": "2026-12-16",
       "title": "Help shape Layer Café ☕ (+ a gift)",
       "text": "Tell me honestly what you love and what bugs you: a 3-minute survey, good or bad answers are equally welcome. Everyone who answers gets an exclusive gift you can't get anywhere else: the Founder title + a Café bunny. Open Settings › Send feedback.",
