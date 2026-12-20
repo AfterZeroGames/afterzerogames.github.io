@@ -195,6 +195,85 @@
     "n": "Spring Serenity Acoustic Guitar",
     "s": 140
    }
+  ],
+  "citypop": [
+   {
+    "f": "1.bin",
+    "n": "Beachin",
+    "s": 198
+   },
+   {
+    "f": "2.bin",
+    "n": "City Pop Synthwave",
+    "s": 138
+   },
+   {
+    "f": "3.bin",
+    "n": "Dance Tonight",
+    "s": 137
+   },
+   {
+    "f": "4.bin",
+    "n": "Easy Groovin",
+    "s": 181
+   },
+   {
+    "f": "5.bin",
+    "n": "Easy Vibes",
+    "s": 186
+   },
+   {
+    "f": "6.bin",
+    "n": "Skywave",
+    "s": 159
+   },
+   {
+    "f": "7.bin",
+    "n": "Summer Fun Feel",
+    "s": 232
+   }
+  ],
+  "istanbul": [
+   {
+    "f": "1.bin",
+    "n": "Dancing Arabic Oud",
+    "s": 206
+   },
+   {
+    "f": "2.bin",
+    "n": "Date At Taksim Meydani",
+    "s": 161
+   },
+   {
+    "f": "3.bin",
+    "n": "Inspiring Turkish Oud",
+    "s": 145
+   },
+   {
+    "f": "4.bin",
+    "n": "Middle Eastern Turkish Emotional",
+    "s": 155
+   },
+   {
+    "f": "5.bin",
+    "n": "Modern Turkish Instrumental Music",
+    "s": 150
+   },
+   {
+    "f": "6.bin",
+    "n": "Pop Arabic Oud",
+    "s": 167
+   },
+   {
+    "f": "7.bin",
+    "n": "Turkish Ethnic Instrumental Music",
+    "s": 133
+   },
+   {
+    "f": "8.bin",
+    "n": "Turkish Oud",
+    "s": 223
+   }
   ]
  }
 }
