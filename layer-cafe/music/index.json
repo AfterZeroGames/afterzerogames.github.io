@@ -1,279 +1,555 @@
 {
- "v": 1,
+ "v": 2,
  "packs": {
-  "bossa": [
-   {
-    "f": "1.bin",
-    "n": "Bossa Nova Dreams",
-    "s": 199
+  "sunday": {
+   "n": "Sunday Morning",
+   "d": "Warm acoustic guitar",
+   "tr": {
+    "ro": "Chitară acustică, caldă",
+    "es": "Guitarra acústica cálida",
+    "pt": "Violão acústico acolhedor",
+    "de": "Warme Akustikgitarre",
+    "fr": "Guitare acoustique chaleureuse",
+    "it": "Chitarra acustica calda",
+    "tr": "Sıcak akustik gitar",
+    "pl": "Ciepła gitara akustyczna"
    },
-   {
-    "f": "2.bin",
-    "n": "Bossa Nova Travel",
-    "s": 138
+   "col": "#d39a4a",
+   "price": 200,
+   "songs": [
+    {
+     "f": "s1.bin",
+     "n": "My Morning Routine",
+     "s": 132
+    },
+    {
+     "f": "s2.bin",
+     "n": "Spring Serenity Acoustic Guitar",
+     "s": 140
+    },
+    {
+     "f": "s3.bin",
+     "n": "Happy Acoustic Folk Guitar",
+     "s": 161
+    },
+    {
+     "f": "s4.bin",
+     "n": "Peaceful Folk",
+     "s": 173
+    }
+   ]
+  },
+  "afternoon": {
+   "n": "Acoustic Afternoon",
+   "d": "Gentle strings for a slow day",
+   "tr": {
+    "ro": "Corzi blânde pentru o zi liniștită",
+    "es": "Cuerdas suaves para un día tranquilo",
+    "pt": "Cordas suaves para um dia tranquilo",
+    "de": "Sanfte Saiten für einen ruhigen Tag",
+    "fr": "Cordes douces pour une journée tranquille",
+    "it": "Corde dolci per una giornata tranquilla",
+    "tr": "Sakin bir gün için yumuşak teller",
+    "pl": "Delikatne struny na spokojny dzień"
    },
-   {
-    "f": "3.bin",
-    "n": "Bossa Nova",
-    "s": 175
+   "col": "#b98a5a",
+   "price": 200,
+   "songs": [
+    {
+     "f": "s1.bin",
+     "n": "Celestial Strumming",
+     "s": 151
+    },
+    {
+     "f": "s2.bin",
+     "n": "Dreamy Reflections",
+     "s": 174
+    },
+    {
+     "f": "s3.bin",
+     "n": "Serenade by Starlight",
+     "s": 162
+    },
+    {
+     "f": "s4.bin",
+     "n": "Romantic Acoustic",
+     "s": 157
+    }
+   ]
+  },
+  "jazz": {
+   "n": "Jazz Café",
+   "d": "Piano jazz trio",
+   "tr": {
+    "ro": "Trio de jazz cu pian",
+    "es": "Trío de jazz con piano",
+    "pt": "Trio de jazz com piano",
+    "de": "Jazz-Pianotrio",
+    "fr": "Trio jazz piano",
+    "it": "Trio jazz con pianoforte",
+    "tr": "Piyanolu caz üçlüsü",
+    "pl": "Jazzowe trio z fortepianem"
    },
-   {
-    "f": "4.bin",
-    "n": "Food & Wine Bossa Nova",
-    "s": 175
+   "col": "#3a4a6b",
+   "price": 200,
+   "songs": [
+    {
+     "f": "s1.bin",
+     "n": "Classic Jazz Trio",
+     "s": 154
+    },
+    {
+     "f": "s2.bin",
+     "n": "Jazz It",
+     "s": 212
+    },
+    {
+     "f": "s3.bin",
+     "n": "The Piano Jazz",
+     "s": 212
+    },
+    {
+     "f": "s4.bin",
+     "n": "Shy Piano Jazz",
+     "s": 173
+    }
+   ]
+  },
+  "pianolounge": {
+   "n": "Piano Lounge",
+   "d": "Slow jazz for the evening",
+   "tr": {
+    "ro": "Jazz lent pentru seară",
+    "es": "Jazz lento para la noche",
+    "pt": "Jazz lento para a noite",
+    "de": "Langsamer Jazz für den Abend",
+    "fr": "Jazz lent pour la soirée",
+    "it": "Jazz lento per la sera",
+    "tr": "Akşam için yavaş caz",
+    "pl": "Powolny jazz na wieczór"
    },
-   {
-    "f": "5.bin",
-    "n": "Sentimental Bossa Nova",
-    "s": 176
+   "col": "#5a4a6b",
+   "price": 200,
+   "songs": [
+    {
+     "f": "s1.bin",
+     "n": "Evening Mood",
+     "s": 182
+    },
+    {
+     "f": "s2.bin",
+     "n": "Smooth Evening Jazz Ballad",
+     "s": 217
+    },
+    {
+     "f": "s3.bin",
+     "n": "Thinking About You",
+     "s": 164
+    },
+    {
+     "f": "s4.bin",
+     "n": "Waltz For Us",
+     "s": 286
+    }
+   ]
+  },
+  "bossa": {
+   "n": "Bossa Nova",
+   "d": "Soft Brazilian guitar",
+   "tr": {
+    "ro": "Chitară braziliană, lină",
+    "es": "Suave guitarra brasileña",
+    "pt": "Violão brasileiro suave",
+    "de": "Sanfte brasilianische Gitarre",
+    "fr": "Douce guitare brésilienne",
+    "it": "Morbida chitarra brasiliana",
+    "tr": "Yumuşak Brezilya gitarı",
+    "pl": "Łagodna brazylijska gitara"
    },
-   {
-    "f": "6.bin",
-    "n": "Smooth Bossa Lounge",
-    "s": 127
-   }
-  ],
-  "jazz": [
-   {
-    "f": "1.bin",
-    "n": "Classic Jazz Trio",
-    "s": 154
+   "col": "#e0a43a",
+   "price": 150,
+   "songs": [
+    {
+     "f": "s1.bin",
+     "n": "Bossa Nova",
+     "s": 175
+    },
+    {
+     "f": "s2.bin",
+     "n": "Bossa Nova Dreams",
+     "s": 199
+    },
+    {
+     "f": "s3.bin",
+     "n": "Bossa Nova Travel",
+     "s": 138
+    }
+   ]
+  },
+  "rio": {
+   "n": "Rio Evenings",
+   "d": "Bossa lounge by the sea",
+   "tr": {
+    "ro": "Bossa lounge lângă mare",
+    "es": "Bossa lounge junto al mar",
+    "pt": "Bossa lounge à beira-mar",
+    "de": "Bossa-Lounge am Meer",
+    "fr": "Bossa lounge au bord de la mer",
+    "it": "Bossa lounge in riva al mare",
+    "tr": "Deniz kenarında bossa lounge",
+    "pl": "Bossa lounge nad morzem"
    },
-   {
-    "f": "2.bin",
-    "n": "Evening Mood",
-    "s": 182
+   "col": "#c47a3a",
+   "price": 150,
+   "songs": [
+    {
+     "f": "s1.bin",
+     "n": "Food & Wine Bossa Nova",
+     "s": 175
+    },
+    {
+     "f": "s2.bin",
+     "n": "Sentimental Bossa Nova",
+     "s": 176
+    },
+    {
+     "f": "s3.bin",
+     "n": "Smooth Bossa Lounge",
+     "s": 127
+    }
+   ]
+  },
+  "paris": {
+   "n": "Paris Bistro",
+   "d": "Accordion and café musette",
+   "tr": {
+    "ro": "Acordeon și muzică de bistro",
+    "es": "Acordeón y café musette",
+    "pt": "Acordeão e café musette",
+    "de": "Akkordeon und Café-Musette",
+    "fr": "Accordéon et café musette",
+    "it": "Fisarmonica e café musette",
+    "tr": "Akordeon ve musette",
+    "pl": "Akordeon i kawiarniane musette"
    },
-   {
-    "f": "3.bin",
-    "n": "Jazz It",
-    "s": 212
+   "col": "#b7465a",
+   "price": 200,
+   "songs": [
+    {
+     "f": "s1.bin",
+     "n": "The Fresh Croissant",
+     "s": 147
+    },
+    {
+     "f": "s2.bin",
+     "n": "France",
+     "s": 135
+    },
+    {
+     "f": "s3.bin",
+     "n": "Paris",
+     "s": 141
+    },
+    {
+     "f": "s4.bin",
+     "n": "Accordion In Paris",
+     "s": 132
+    }
+   ]
+  },
+  "montmartre": {
+   "n": "Montmartre Waltz",
+   "d": "Paris waltzes on the accordion",
+   "tr": {
+    "ro": "Valsuri pariziene la acordeon",
+    "es": "Valses de París al acordeón",
+    "pt": "Valsas de Paris no acordeão",
+    "de": "Pariser Walzer auf dem Akkordeon",
+    "fr": "Valses parisiennes à l'accordéon",
+    "it": "Valzer parigini alla fisarmonica",
+    "tr": "Akordeonla Paris valsleri",
+    "pl": "Paryskie walce na akordeonie"
    },
-   {
-    "f": "4.bin",
-    "n": "Shy Piano Jazz",
-    "s": 173
+   "col": "#8a3a5a",
+   "price": 200,
+   "songs": [
+    {
+     "f": "s1.bin",
+     "n": "Parisian Waltz",
+     "s": 158
+    },
+    {
+     "f": "s2.bin",
+     "n": "Paris Waltz Accordeon",
+     "s": 151
+    },
+    {
+     "f": "s3.bin",
+     "n": "Paris (II)",
+     "s": 170
+    },
+    {
+     "f": "s4.bin",
+     "n": "Paris (III)",
+     "s": 161
+    }
+   ]
+  },
+  "rain": {
+   "n": "Rainy Window",
+   "d": "Soft piano and rain",
+   "tr": {
+    "ro": "Pian blând și ploaie",
+    "es": "Piano suave y lluvia",
+    "pt": "Piano suave e chuva",
+    "de": "Sanftes Klavier und Regen",
+    "fr": "Piano doux et pluie",
+    "it": "Pianoforte dolce e pioggia",
+    "tr": "Yumuşak piyano ve yağmur",
+    "pl": "Delikatne pianino i deszcz"
    },
-   {
-    "f": "5.bin",
-    "n": "Smooth Evening Jazz Ballad",
-    "s": 217
+   "col": "#6f8fa6",
+   "price": 200,
+   "songs": [
+    {
+     "f": "s1.bin",
+     "n": "Piano Rain",
+     "s": 235
+    },
+    {
+     "f": "s2.bin",
+     "n": "Piano Rain Relaxing",
+     "s": 228
+    },
+    {
+     "f": "s3.bin",
+     "n": "Rain",
+     "s": 140
+    },
+    {
+     "f": "s4.bin",
+     "n": "Sentimental Raindrops",
+     "s": 125
+    }
+   ]
+  },
+  "quietpiano": {
+   "n": "Quiet Piano",
+   "d": "Calm piano to think",
+   "tr": {
+    "ro": "Pian liniștit pentru gânduri",
+    "es": "Piano tranquilo para pensar",
+    "pt": "Piano calmo para pensar",
+    "de": "Ruhiges Klavier zum Nachdenken",
+    "fr": "Piano calme pour réfléchir",
+    "it": "Pianoforte calmo per pensare",
+    "tr": "Düşünmek için sakin piyano",
+    "pl": "Spokojne pianino do myślenia"
    },
-   {
-    "f": "6.bin",
-    "n": "The Piano Jazz",
-    "s": 212
+   "col": "#7a8a9a",
+   "price": 150,
+   "songs": [
+    {
+     "f": "s1.bin",
+     "n": "A Melancholic Piano",
+     "s": 168
+    },
+    {
+     "f": "s2.bin",
+     "n": "Lofi Piano",
+     "s": 128
+    },
+    {
+     "f": "s3.bin",
+     "n": "Rain Piano Background",
+     "s": 128
+    }
+   ]
+  },
+  "citypop": {
+   "n": "Tokyo City Pop",
+   "d": "Bright 80s grooves",
+   "tr": {
+    "ro": "Ritmuri vesele din anii ’80",
+    "es": "Ritmos alegres de los 80",
+    "pt": "Grooves animados dos anos 80",
+    "de": "Fröhliche 80er-Grooves",
+    "fr": "Grooves lumineux des années 80",
+    "it": "Groove luminosi anni ’80",
+    "tr": "Neşeli 80ler ritimleri",
+    "pl": "Pogodne rytmy lat 80."
    },
-   {
-    "f": "7.bin",
-    "n": "Thinking About You",
-    "s": 164
+   "col": "#e06aa0",
+   "price": 200,
+   "songs": [
+    {
+     "f": "s1.bin",
+     "n": "City Pop Synthwave",
+     "s": 138
+    },
+    {
+     "f": "s2.bin",
+     "n": "Skywave",
+     "s": 159
+    },
+    {
+     "f": "s3.bin",
+     "n": "Dance Tonight",
+     "s": 137
+    },
+    {
+     "f": "s4.bin",
+     "n": "Easy Groovin'",
+     "s": 181
+    }
+   ]
+  },
+  "summerdrive": {
+   "n": "Summer Drive",
+   "d": "Sunny grooves with the windows down",
+   "tr": {
+    "ro": "Ritmuri însorite cu geamurile coborâte",
+    "es": "Ritmos soleados con las ventanas abiertas",
+    "pt": "Grooves ensolarados de janela aberta",
+    "de": "Sonnige Grooves bei offenem Fenster",
+    "fr": "Grooves ensoleillés fenêtres ouvertes",
+    "it": "Groove solari a finestrini aperti",
+    "tr": "Camlar açık, güneşli ritimler",
+    "pl": "Słoneczne rytmy przy otwartych oknach"
    },
-   {
-    "f": "8.bin",
-    "n": "Waltz For Us",
-    "s": 286
-   }
-  ],
-  "paris": [
-   {
-    "f": "1.bin",
-    "n": "Accordion In Paris",
-    "s": 132
+   "col": "#3f9fb0",
+   "price": 150,
+   "songs": [
+    {
+     "f": "s1.bin",
+     "n": "Beachin'",
+     "s": 198
+    },
+    {
+     "f": "s2.bin",
+     "n": "Easy Vibes",
+     "s": 186
+    },
+    {
+     "f": "s3.bin",
+     "n": "Summer Fun Feel",
+     "s": 232
+    }
+   ]
+  },
+  "istanbul": {
+   "n": "Istanbul",
+   "d": "Oud and saz by the Bosphorus",
+   "tr": {
+    "ro": "Ud și saz pe malul Bosforului",
+    "es": "Laúd y saz junto al Bósforo",
+    "pt": "Alaúde e saz à beira do Bósforo",
+    "de": "Oud und Saz am Bosporus",
+    "fr": "Oud et saz au bord du Bosphore",
+    "it": "Oud e saz sul Bosforo",
+    "tr": "Boğaz kıyısında ud ve saz",
+    "pl": "Ud i saz nad Bosforem"
    },
-   {
-    "f": "2.bin",
-    "n": "France",
-    "s": 135
+   "col": "#b5653a",
+   "price": 200,
+   "songs": [
+    {
+     "f": "s1.bin",
+     "n": "Date At Taksim Meydani",
+     "s": 161
+    },
+    {
+     "f": "s2.bin",
+     "n": "Turkish Oud",
+     "s": 223
+    },
+    {
+     "f": "s3.bin",
+     "n": "Inspiring Turkish Oud",
+     "s": 145
+    },
+    {
+     "f": "s4.bin",
+     "n": "Turkish Ethnic Instrumental Music",
+     "s": 133
+    }
+   ]
+  },
+  "oudnights": {
+   "n": "Oud Nights",
+   "d": "Eastern strings after sunset",
+   "tr": {
+    "ro": "Corzi orientale după apus",
+    "es": "Cuerdas orientales tras el atardecer",
+    "pt": "Cordas orientais depois do pôr do sol",
+    "de": "Orientalische Saiten nach Sonnenuntergang",
+    "fr": "Cordes orientales après le coucher du soleil",
+    "it": "Corde orientali dopo il tramonto",
+    "tr": "Gün batımından sonra Doğu telleri",
+    "pl": "Wschodnie struny po zachodzie słońca"
    },
-   {
-    "f": "3.bin",
-    "n": "Paris (II)",
-    "s": 170
+   "col": "#7a4a2a",
+   "price": 200,
+   "songs": [
+    {
+     "f": "s1.bin",
+     "n": "Dancing Arabic Oud",
+     "s": 206
+    },
+    {
+     "f": "s2.bin",
+     "n": "Pop Arabic Oud",
+     "s": 167
+    },
+    {
+     "f": "s3.bin",
+     "n": "Middle Eastern Turkish Emotional",
+     "s": 155
+    },
+    {
+     "f": "s4.bin",
+     "n": "Modern Turkish Instrumental Music",
+     "s": 150
+    }
+   ]
+  },
+  "chillhop": {
+   "n": "Chillhop",
+   "d": "Mellow beats to focus",
+   "tr": {
+    "ro": "Ritmuri liniștite pentru concentrare",
+    "es": "Ritmos suaves para concentrarse",
+    "pt": "Batidas suaves para focar",
+    "de": "Ruhige Beats zum Konzentrieren",
+    "fr": "Rythmes doux pour se concentrer",
+    "it": "Ritmi morbidi per concentrarsi",
+    "tr": "Odaklanmak için yumuşak ritimler",
+    "pl": "Spokojne bity do skupienia"
    },
-   {
-    "f": "4.bin",
-    "n": "Paris (III)",
-    "s": 161
-   },
-   {
-    "f": "5.bin",
-    "n": "Paris Waltz Accordeon",
-    "s": 151
-   },
-   {
-    "f": "6.bin",
-    "n": "Paris",
-    "s": 141
-   },
-   {
-    "f": "7.bin",
-    "n": "Parisian Waltz",
-    "s": 158
-   },
-   {
-    "f": "8.bin",
-    "n": "The Fresh Croissant",
-    "s": 147
-   }
-  ],
-  "rain": [
-   {
-    "f": "1.bin",
-    "n": "A Melancholic Piano",
-    "s": 168
-   },
-   {
-    "f": "2.bin",
-    "n": "Lofi Piano",
-    "s": 128
-   },
-   {
-    "f": "3.bin",
-    "n": "Piano Rain Relaxing",
-    "s": 228
-   },
-   {
-    "f": "4.bin",
-    "n": "Piano Rain",
-    "s": 235
-   },
-   {
-    "f": "5.bin",
-    "n": "Rain Piano Background",
-    "s": 128
-   },
-   {
-    "f": "6.bin",
-    "n": "Rain",
-    "s": 140
-   },
-   {
-    "f": "7.bin",
-    "n": "Sentimental Raindrops",
-    "s": 125
-   }
-  ],
-  "sunday": [
-   {
-    "f": "1.bin",
-    "n": "Celestial Strumming",
-    "s": 151
-   },
-   {
-    "f": "2.bin",
-    "n": "Dreamy Reflections",
-    "s": 174
-   },
-   {
-    "f": "3.bin",
-    "n": "Happy Acoustic Folk Guitar",
-    "s": 161
-   },
-   {
-    "f": "4.bin",
-    "n": "My Morning Routine",
-    "s": 132
-   },
-   {
-    "f": "5.bin",
-    "n": "Peaceful Folk",
-    "s": 173
-   },
-   {
-    "f": "6.bin",
-    "n": "Romantic Acoustic",
-    "s": 157
-   },
-   {
-    "f": "7.bin",
-    "n": "Serenade By Starlight",
-    "s": 162
-   },
-   {
-    "f": "8.bin",
-    "n": "Spring Serenity Acoustic Guitar",
-    "s": 140
-   }
-  ],
-  "citypop": [
-   {
-    "f": "1.bin",
-    "n": "Beachin",
-    "s": 198
-   },
-   {
-    "f": "2.bin",
-    "n": "City Pop Synthwave",
-    "s": 138
-   },
-   {
-    "f": "3.bin",
-    "n": "Dance Tonight",
-    "s": 137
-   },
-   {
-    "f": "4.bin",
-    "n": "Easy Groovin",
-    "s": 181
-   },
-   {
-    "f": "5.bin",
-    "n": "Easy Vibes",
-    "s": 186
-   },
-   {
-    "f": "6.bin",
-    "n": "Skywave",
-    "s": 159
-   },
-   {
-    "f": "7.bin",
-    "n": "Summer Fun Feel",
-    "s": 232
-   }
-  ],
-  "istanbul": [
-   {
-    "f": "1.bin",
-    "n": "Dancing Arabic Oud",
-    "s": 206
-   },
-   {
-    "f": "2.bin",
-    "n": "Date At Taksim Meydani",
-    "s": 161
-   },
-   {
-    "f": "3.bin",
-    "n": "Inspiring Turkish Oud",
-    "s": 145
-   },
-   {
-    "f": "4.bin",
-    "n": "Middle Eastern Turkish Emotional",
-    "s": 155
-   },
-   {
-    "f": "5.bin",
-    "n": "Modern Turkish Instrumental Music",
-    "s": 150
-   },
-   {
-    "f": "6.bin",
-    "n": "Pop Arabic Oud",
-    "s": 167
-   },
-   {
-    "f": "7.bin",
-    "n": "Turkish Ethnic Instrumental Music",
-    "s": 133
-   },
-   {
-    "f": "8.bin",
-    "n": "Turkish Oud",
-    "s": 223
-   }
-  ]
+   "col": "#7b6aa6",
+   "price": 200,
+   "songs": [
+    {
+     "f": "s1.bin",
+     "n": "Chillhop (I)",
+     "s": 146
+    },
+    {
+     "f": "s2.bin",
+     "n": "Chillhop (II)",
+     "s": 186
+    },
+    {
+     "f": "s3.bin",
+     "n": "Chillhop (III)",
+     "s": 144
+    },
+    {
+     "f": "s4.bin",
+     "n": "Lofi Study Beat Hiphop",
+     "s": 165
+    }
+   ]
+  }
  }
 }
