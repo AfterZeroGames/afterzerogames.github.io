@@ -91,6 +91,19 @@
       "file": "pack-11.json",
       "first": 851,
       "made": "2026-12-15"
+    },
+    {
+      "k": 12,
+      "name": "Summer Fair",
+      "day": 126,
+      "date": "2027-01-01",
+      "size": 100,
+      "kind": "mix",
+      "manual": true,
+      "core": 3,
+      "file": "pack-12.json",
+      "first": 951,
+      "made": "2026-12-23"
     }
   ],
   "launch": "2026-10-23"
