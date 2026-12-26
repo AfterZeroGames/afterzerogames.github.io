@@ -1,0 +1,168 @@
+{
+  "_note": "News shown in Layer Café (Settings › News), newest first. Made by the marketing repo (add-news / add-code).",
+  "items": [
+    {
+      "date": "2026-12-16",
+      "title": "Help shape Layer Café ☕ (+ a gift)",
+      "text": "Tell me honestly what you love and what bugs you: a 3-minute survey, good or bad answers are equally welcome. Everyone who answers gets an exclusive gift you can't get anywhere else: the Founder title + a Café bunny. Open Settings › Send feedback.",
+      "tr": {
+        "ro": {
+          "title": "Ajută-mă să fac Layer Café mai bun ☕ (+ un cadou)",
+          "text": "Spune-mi sincer ce îți place și ce te deranjează: un chestionar de 3 minute, răspunsurile bune și cele rele sunt la fel de binevenite. Toți cei care răspund primesc un cadou exclusiv, care nu se poate obține altfel: titlul Fondator + un Iepuraș de cafenea. Deschide Setări › Trimite feedback."
+        },
+        "es": {
+          "title": "Ayúdame a mejorar Layer Café ☕ (+ un regalo)",
+          "text": "Dime con sinceridad qué te encanta y qué te molesta: una encuesta de 3 minutos, las respuestas buenas y malas son igual de bienvenidas. Todos los que respondan reciben un regalo exclusivo que no se consigue de otra forma: el título Fundador + un Conejito del café. Abre Ajustes › Enviar comentarios."
+        },
+        "pt": {
+          "title": "Ajude a melhorar o Layer Café ☕ (+ um presente)",
+          "text": "Conte com sinceridade o que você adora e o que te incomoda: uma pesquisa de 3 minutos, respostas boas ou ruins são igualmente bem-vindas. Todos que responderem ganham um presente exclusivo que não dá para conseguir de outro jeito: o título Fundador + um Coelhinho do café. Abra Configurações › Enviar feedback."
+        },
+        "de": {
+          "title": "Hilf mit, Layer Café besser zu machen ☕ (+ Geschenk)",
+          "text": "Sag mir ehrlich, was dir gefällt und was dich stört: eine Umfrage von 3 Minuten, gute und schlechte Antworten sind gleich willkommen. Alle, die antworten, bekommen ein exklusives Geschenk, das es sonst nirgends gibt: den Titel Gründer + ein Café-Häschen. Öffne Einstellungen › Feedback senden."
+        },
+        "fr": {
+          "title": "Aidez-moi à améliorer Layer Café ☕ (+ un cadeau)",
+          "text": "Dites-moi franchement ce que vous aimez et ce qui vous gêne : un questionnaire de 3 minutes, les bonnes comme les mauvaises réponses sont les bienvenues. Tous ceux qui répondent reçoivent un cadeau exclusif, impossible à obtenir autrement : le titre Fondateur + un Lapin du café. Ouvrez Paramètres › Envoyer un avis."
+        },
+        "it": {
+          "title": "Aiutami a migliorare Layer Café ☕ (+ un regalo)",
+          "text": "Dimmi sinceramente cosa ti piace e cosa ti dà fastidio: un sondaggio di 3 minuti, le risposte belle e brutte sono ugualmente benvenute. Chi risponde riceve un regalo esclusivo che non si può ottenere in altro modo: il titolo Fondatore + un Coniglietto del bar. Apri Impostazioni › Invia un feedback."
+        },
+        "tr": {
+          "title": "Layer Café'yi birlikte geliştirelim ☕ (+ hediye)",
+          "text": "Neyi sevdiğini ve neyin seni rahatsız ettiğini dürüstçe söyle: 3 dakikalık bir anket, iyi ya da kötü her cevap aynı derecede değerli. Cevap veren herkes başka hiçbir yolla alınamayan özel bir hediye kazanır: Kurucu unvanı + bir Kafe tavşanı. Ayarlar › Geri bildirim gönder."
+        },
+        "pl": {
+          "title": "Pomóż ulepszyć Layer Café ☕ (+ prezent)",
+          "text": "Powiedz szczerze, co ci się podoba, a co przeszkadza: ankieta na 3 minuty, dobre i złe odpowiedzi są tak samo mile widziane. Każdy, kto odpowie, dostaje wyjątkowy prezent, którego nie da się zdobyć inaczej: tytuł Założyciel + Kawiarniany króliczek. Otwórz Ustawienia › Wyślij opinię."
+        }
+      },
+      "form": true
+    },
+    {
+      "date": "2026-12-15",
+      "upd": 6,
+      "title": "The big December update is here ☕",
+      "text": "Hi! Layer Café is made by one person, and this update is a personal one: my grandfather's real life story, one short episode as you play (you can read it or skip it). Also: easier first levels with a free guide when you're stuck, progress saved to your Google account, my two real dogs Luna and Jack can walk around your café, new floors, Seoul and Marrakech, a vibration switch and a lighter mode for slower phones. Thank you lilbeanie and qasim1789, many of these were your ideas.",
+      "tr": {
+        "ro": {
+          "title": "Marele update din decembrie a sosit ☕",
+          "text": "Salut! Layer Café e făcut de un singur om, iar acest update e unul personal: povestea adevărată a vieții bunicului meu, câte un episod scurt pe măsură ce joci (îl poți citi sau sări). Și: primele niveluri mai ușoare, cu ghid gratuit când te blochezi, progresul salvat în contul tău Google, cei doi câini ai mei, Luna și Jack, se pot plimba prin cafeneaua ta, podele noi, Seul și Marrakech, un buton pentru vibrații și un mod mai ușor pentru telefoanele mai lente. Mulțumesc, lilbeanie și qasim1789, multe dintre astea au fost ideile voastre."
+        },
+        "es": {
+          "title": "¡Ya llegó la gran actualización de diciembre ☕",
+          "text": "¡Hola! Layer Café lo hace una sola persona, y esta actualización es personal: la historia real de la vida de mi abuelo, un episodio corto mientras juegas (puedes leerlo o saltarlo). Además: primeros niveles más fáciles con una guía gratis cuando te atascas, progreso guardado en tu cuenta de Google, mis dos perros de verdad, Luna y Jack, pueden pasear por tu café, suelos nuevos, Seúl y Marrakech, un interruptor de vibración y un modo ligero para móviles más lentos. Gracias, lilbeanie y qasim1789: muchas de estas ideas fueron vuestras."
+        },
+        "pt": {
+          "title": "Chegou a grande atualização de dezembro ☕",
+          "text": "Olá! O Layer Café é feito por uma só pessoa, e esta atualização é pessoal: a história real da vida do meu avô, um episódio curto enquanto você joga (dá para ler ou pular). E mais: primeiros níveis mais fáceis com um guia grátis quando você trava, progresso salvo na sua conta Google, meus dois cachorros de verdade, Luna e Jack, podem passear pelo seu café, pisos novos, Seul e Marrakech, um botão de vibração e um modo leve para celulares mais lentos. Obrigado, lilbeanie e qasim1789, muitas destas ideias foram de vocês."
+        },
+        "de": {
+          "title": "Das große Dezember-Update ist da ☕",
+          "text": "Hallo! Layer Café macht ein einziger Mensch, und dieses Update ist persönlich: die wahre Lebensgeschichte meines Großvaters, eine kurze Folge nach der anderen, während du spielst (lesen oder überspringen geht auch). Außerdem: leichtere erste Level mit kostenloser Hilfe, wenn du feststeckst, Fortschritt in deinem Google-Konto gespeichert, meine zwei echten Hunde Luna und Jack laufen durch dein Café, neue Böden, Seoul und Marrakesch, ein Vibrationsschalter und ein leichter Modus für langsamere Handys. Danke, lilbeanie und qasim1789, vieles davon war eure Idee."
+        },
+        "fr": {
+          "title": "La grande mise à jour de décembre est là ☕",
+          "text": "Salut ! Layer Café est fait par une seule personne, et cette mise à jour est personnelle : la vraie histoire de la vie de mon grand-père, un court épisode au fil du jeu (tu peux le lire ou le passer). Et aussi : des premiers niveaux plus faciles avec un guide gratuit quand tu bloques, ta progression sauvegardée sur ton compte Google, mes deux vrais chiens Luna et Jack peuvent se promener dans ton café, de nouveaux sols, Séoul et Marrakech, un bouton de vibration et un mode léger pour les téléphones plus lents. Merci lilbeanie et qasim1789, beaucoup de ces idées venaient de vous."
+        },
+        "it": {
+          "title": "È arrivato il grande aggiornamento di dicembre ☕",
+          "text": "Ciao! Layer Café lo fa una sola persona, e questo aggiornamento è personale: la vera storia della vita di mio nonno, un breve episodio mentre giochi (puoi leggerlo o saltarlo). E poi: primi livelli più facili con una guida gratis quando ti blocchi, progressi salvati sul tuo account Google, i miei due veri cani Luna e Jack possono passeggiare nel tuo caffè, nuovi pavimenti, Seul e Marrakech, un interruttore per la vibrazione e una modalità leggera per i telefoni più lenti. Grazie lilbeanie e qasim1789, molte di queste idee erano vostre."
+        },
+        "tr": {
+          "title": "Büyük aralık güncellemesi geldi ☕",
+          "text": "Merhaba! Layer Café'yi tek bir kişi yapıyor ve bu güncelleme çok kişisel: dedemin gerçek hayat hikâyesi, oynadıkça kısa bölümler halinde (okuyabilir ya da geçebilirsin). Ayrıca: takıldığında ücretsiz rehberle daha kolay ilk bölümler, Google hesabına kaydedilen ilerleme, gerçek köpeklerim Luna ve Jack kafende dolaşabiliyor, yeni zeminler, Seul ve Marakeş, titreşim düğmesi ve yavaş telefonlar için hafif mod. Teşekkürler lilbeanie ve qasim1789, bunların çoğu sizin fikrinizdi."
+        },
+        "pl": {
+          "title": "Wielka grudniowa aktualizacja już jest ☕",
+          "text": "Cześć! Layer Café tworzy jedna osoba, a ta aktualizacja jest osobista: prawdziwa historia życia mojego dziadka, krótki odcinek w trakcie gry (możesz go przeczytać albo pominąć). A także: łatwiejsze pierwsze poziomy z darmową pomocą, gdy utkniesz, postęp zapisany na koncie Google, moje dwa prawdziwe psy, Luna i Jack, mogą spacerować po twojej kawiarni, nowe podłogi, Seul i Marrakesz, przełącznik wibracji i lekki tryb dla wolniejszych telefonów. Dziękuję, lilbeanie i qasim1789, wiele z tego to wasze pomysły."
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Finished all 650 levels?",
+      "text": "Wow, you're fast! Ice Box (levels 651–750) opens Friday at 19:00. Until then, here are 5 secret orders and 2 chests. Thank you for playing every level ☕",
+      "code": "LASTORDER",
+      "tr": {
+        "ro": {
+          "title": "Ai terminat toate cele 650 de niveluri?",
+          "text": "Ce rapid ești! Lada cu gheață (nivelurile 651–750) se deschide vineri la 19:00. Până atunci, iată 5 comenzi secrete și 2 cufere. Mulțumim că joci fiecare nivel ☕"
+        },
+        "es": {
+          "title": "¿Terminaste los 650 niveles?",
+          "text": "¡Qué rápido eres! La nevera (niveles 651–750) se abre el viernes a las 19:00. Mientras tanto, aquí tienes 5 pedidos secretos y 2 cofres. Gracias por jugar cada nivel ☕"
+        },
+        "pt": {
+          "title": "Terminou os 650 níveis?",
+          "text": "Que rapidez! A geladeira (níveis 651–750) abre sexta às 19:00. Até lá, aqui estão 5 pedidos secretos e 2 baús. Obrigado por jogar cada nível ☕"
+        },
+        "de": {
+          "title": "Alle 650 Level geschafft?",
+          "text": "Wow, bist du schnell! Das Eisfach (Level 651–750) öffnet am Freitag um 19:00. Bis dahin gibt es 5 geheime Bestellungen und 2 Truhen. Danke, dass du jedes Level spielst ☕"
+        },
+        "fr": {
+          "title": "Tu as fini les 650 niveaux ?",
+          "text": "Waouh, tu es rapide ! La glacière (niveaux 651–750) ouvre vendredi à 19:00. En attendant, voici 5 commandes secrètes et 2 coffres. Merci de jouer chaque niveau ☕"
+        },
+        "it": {
+          "title": "Hai finito tutti i 650 livelli?",
+          "text": "Che velocità! La ghiacciaia (livelli 651–750) apre venerdì alle 19:00. Nel frattempo ecco 5 ordini segreti e 2 forzieri. Grazie per aver giocato ogni livello ☕"
+        },
+        "tr": {
+          "title": "650 bölümün hepsini bitirdin mi?",
+          "text": "Vay, çok hızlısın! Buz Dolabı (651–750. bölümler) cuma 19:00'da açılıyor. O zamana kadar 5 gizli sipariş ve 2 sandık senin. Her bölümü oynadığın için teşekkürler ☕"
+        },
+        "pl": {
+          "title": "Ukończono wszystkie 650 poziomów?",
+          "text": "Ale tempo! Zamrażarka (poziomy 651–750) otwiera się w piątek o 19:00. Do tego czasu masz 5 sekretnych zamówień i 2 skrzynie. Dziękujemy, że grasz w każdy poziom ☕"
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "title": "A gift every day until Christmas 🎄",
+      "text": "From 1 to 24 December we post a new code every day on Instagram, Facebook, Threads and Bluesky (@afterzerogames) and on TikTok (@afterzero.games). A different gift every day: coffee beans, hints, chests, café income, a new look every Sunday and a Santa hat on the 24th. Every code works for 3 days: Settings › Redeem a code.",
+      "tr": {
+        "ro": {
+          "title": "Un cadou în fiecare zi până la Crăciun 🎄",
+          "text": "Între 1 și 24 decembrie postăm în fiecare zi un cod nou pe Instagram, Facebook, Threads și Bluesky (@afterzerogames) și pe TikTok (@afterzero.games). Alt cadou în fiecare zi: boabe de cafea, indicii, cufere, venit din cafenea, un look nou în fiecare duminică și o căciulă de Moș Crăciun pe 24. Fiecare cod merge 3 zile: Setări › Folosește un cod."
+        },
+        "es": {
+          "title": "Un regalo cada día hasta Navidad 🎄",
+          "text": "Del 1 al 24 de diciembre publicamos un código nuevo cada día en Instagram, Facebook, Threads y Bluesky (@afterzerogames) y en TikTok (@afterzero.games). Un regalo distinto cada día: granos de café, pistas, cofres, ingresos del café, un look nuevo cada domingo y un gorro de Papá Noel el 24. Cada código vale 3 días: Ajustes › Canjear un código."
+        },
+        "pt": {
+          "title": "Um presente por dia até o Natal 🎄",
+          "text": "De 1 a 24 de dezembro postamos um código novo por dia no Instagram, Facebook, Threads e Bluesky (@afterzerogames) e no TikTok (@afterzero.games). Um presente diferente por dia: grãos de café, dicas, baús, renda do café, um visual novo todo domingo e um gorro de Papai Noel no dia 24. Cada código vale 3 dias: Configurações › Resgatar um código."
+        },
+        "de": {
+          "title": "Jeden Tag ein Geschenk bis Weihnachten 🎄",
+          "text": "Vom 1. bis 24. Dezember posten wir jeden Tag einen neuen Code auf Instagram, Facebook, Threads und Bluesky (@afterzerogames) und auf TikTok (@afterzero.games). Jeden Tag ein anderes Geschenk: Kaffeebohnen, Tipps, Truhen, Café-Einnahmen, jeden Sonntag ein neuer Look und am 24. eine Weihnachtsmütze. Jeder Code gilt 3 Tage: Einstellungen › Code einlösen."
+        },
+        "fr": {
+          "title": "Un cadeau chaque jour jusqu'à Noël 🎄",
+          "text": "Du 1er au 24 décembre, nous publions chaque jour un nouveau code sur Instagram, Facebook, Threads et Bluesky (@afterzerogames) et sur TikTok (@afterzero.games). Un cadeau différent chaque jour : grains de café, indices, coffres, revenus du café, un nouveau look chaque dimanche et un bonnet de Père Noël le 24. Chaque code marche 3 jours : Paramètres › Utiliser un code."
+        },
+        "it": {
+          "title": "Un regalo ogni giorno fino a Natale 🎄",
+          "text": "Dall'1 al 24 dicembre pubblichiamo ogni giorno un nuovo codice su Instagram, Facebook, Threads e Bluesky (@afterzerogames) e su TikTok (@afterzero.games). Un regalo diverso ogni giorno: chicchi di caffè, suggerimenti, forzieri, guadagni del caffè, un nuovo look ogni domenica e un cappello di Babbo Natale il 24. Ogni codice vale 3 giorni: Impostazioni › Riscatta un codice."
+        },
+        "tr": {
+          "title": "Noel'e kadar her gün bir hediye 🎄",
+          "text": "1-24 Aralık arası her gün Instagram, Facebook, Threads ve Bluesky'de (@afterzerogames) ve TikTok'ta (@afterzero.games) yeni bir kod paylaşıyoruz. Her gün farklı bir hediye: kahve çekirdekleri, ipuçları, sandıklar, kafe geliri, her pazar yeni bir görünüm ve 24'ünde Noel Baba şapkası. Her kod 3 gün geçerli: Ayarlar › Kod kullan."
+        },
+        "pl": {
+          "title": "Prezent każdego dnia do Świąt 🎄",
+          "text": "Od 1 do 24 grudnia codziennie publikujemy nowy kod na Instagramie, Facebooku, Threads i Bluesky (@afterzerogames) oraz na TikToku (@afterzero.games). Każdego dnia inny prezent: ziarna kawy, podpowiedzi, skrzynie, dochód kawiarni, nowy wygląd w każdą niedzielę i czapka Mikołaja 24. dnia. Każdy kod działa 3 dni: Ustawienia › Wykorzystaj kod."
+        }
+      }
+    }
+  ],
+  "links": {
+    "facebook": "https://www.facebook.com/1375450425655198",
+    "feedback": "https://docs.google.com/forms/d/e/1FAIpQLSd56j-4B2tSqIjKkDiDxcgHSv074Oz0K_2EfjPVTBPa9OBwoQ/viewform"
+  }
+}

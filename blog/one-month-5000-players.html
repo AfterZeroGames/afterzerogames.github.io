@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One month of Layer Café: what you taught me · After Zero</title>
+<meta name="description" content="A thank-you devlog from the solo dev of Layer Café: the mistakes of the first month and what players helped fix.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="One month of Layer Café: what you taught me">
+<meta property="og:description" content="The mistakes of the first month, and what players helped fix.">
+<meta property="og:image" content="https://afterzerogames.github.io/blog/img/before-after-cafe.jpg">
+<link rel="canonical" href="https://afterzerogames.github.io/blog/one-month-5000-players.html">
+<link rel="icon" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Caprasimo&display=swap">
+<link rel="stylesheet" href="blog.css">
+<style>
+  .funnel { margin: 22px 0; padding: 18px 20px; background: #f4eee1; border-radius: 18px; }
+  .funnel .row { display: grid; grid-template-columns: 82px 1fr 34px; gap: 10px; align-items: center; margin: 7px 0; font-size: 15px; color: var(--sub); }
+  .funnel .bar { height: 16px; border-radius: 8px; background: var(--accent); }
+  .funnel .row b { color: var(--ink); text-align: right; }
+  .funnel small { display: block; margin-top: 10px; color: var(--sub); font-size: 13px; }
+  .note { border-left: 4px solid var(--accent); padding: 4px 0 4px 16px; margin: 20px 0; font-style: italic; color: var(--body); }
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"One month of Layer Café: what you taught me","datePublished":"2026-12-04","image":"https://afterzerogames.github.io/blog/img/before-after-cafe.jpg","author":{"@type":"Organization","name":"After Zero Studio"},"publisher":{"@type":"Organization","name":"After Zero Studio","logo":{"@type":"ImageObject","url":"https://afterzerogames.github.io/img/afterzero-256.png"}}}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <a class="top" href="../"><img src="../img/afterzero-256.png" alt="">After Zero</a>
+  <article>
+    <div class="date">December 4, 2026 · Devlog · <a href="./">All posts</a></div>
+    <h1>One month of Layer Café: what you taught me</h1>
+
+    <p>Layer Café went live on Google Play on November 6. A month later, more than 5,000 of you have poured drinks in it. I still find that hard to believe.</p>
+    <p>I make the game alone, in Romania, in the evenings after my day job. It's my first game, and this month I made a lot of mistakes. Most of them got fixed because one of you noticed, wrote a review, or simply played in a way I didn't expect. So this post is a thank you, and an honest list of what I got wrong.</p>
+
+    <div class="stats">
+      <div><b>5,000+</b><span>players</span></div>
+      <div><b>4.8★</b><span>on Google Play</span></div>
+      <div><b>9</b><span>languages</span></div>
+    </div>
+
+    <h2>I made the first minutes too hard</h2>
+    <p>When I looked at the numbers after the first week, I saw that many people stopped in the first few minutes. That wasn't on them. It was on me: the first levels didn't explain enough, and they didn't show what the game becomes later.</p>
+    <p>Out of every 100 people who opened the game in November, this is how many got through each of the first levels:</p>
+    <div class="funnel" role="img" aria-label="Out of 100 players: 63 cleared level 1, 59 level 2, 53 level 3, 47 level 4, 42 level 5, 33 level 6, 23 level 10">
+      <div class="row"><span>Opened</span><div class="bar" style="width:100%"></div><b>100</b></div>
+      <div class="row"><span>Level 1</span><div class="bar" style="width:63%"></div><b>63</b></div>
+      <div class="row"><span>Level 2</span><div class="bar" style="width:59%"></div><b>59</b></div>
+      <div class="row"><span>Level 3</span><div class="bar" style="width:53%"></div><b>53</b></div>
+      <div class="row"><span>Level 4</span><div class="bar" style="width:47%"></div><b>47</b></div>
+      <div class="row"><span>Level 5</span><div class="bar" style="width:42%"></div><b>42</b></div>
+      <div class="row"><span>Level 6</span><div class="bar" style="width:33%"></div><b>33</b></div>
+      <div class="row"><span>Level 10</span><div class="bar" style="width:23%"></div><b>23</b></div>
+      <small>November, all players together, no names or personal data.</small>
+    </div>
+    <p>So I changed the start. Now a finger shows you the first pour, the game explains why a drink sinks or floats, and the first 20 levels forgive every wrong pour: the glass shakes, the layer comes back, and you keep going. At launch, one wrong pour failed the whole level. That was too strict for someone who'd been playing for one minute.</p>
+    <p>The game also starts in your phone's language now. At launch, players in Mexico, Turkey and Brazil had to start in English, which wasn't fair to them.</p>
+
+    <h2>The wrong button</h2>
+    <p>Between level 5 and level 6, a lot of players stopped. I was sure level 6 was too hard, because that's where the carafe appears, so I made a better carafe tutorial. It helped a little.</p>
+    <p>Then I noticed my real mistake. After level 5, the big button on the win screen didn't say "Next level". It said "Upgrade the café" and took you out of the levels, into a screen full of things nobody had explained yet. Of course people got lost. Now "Next level" is the big button until level 10.</p>
+
+    <h2>Your reviews changed the game</h2>
+    <p>One review said: stuck at level 89. The player was right. Levels 89 and 150 were much longer than the levels around them. I shortened both, and now every new level is checked against its neighbours before it comes out, so a wall like that shouldn't happen again.</p>
+    <p>Another review said the pouring sound was loud and jarring. It was, and I'd stopped hearing it. It's now a real recording of tea being poured, much softer.</p>
+    <p>I also found bugs I'm sorry you had to live with: taps that got lost when you played with two thumbs, an "Ad break" that sometimes showed no ad, and moments where you could get stuck if an ad didn't load. All fixed. If an ad isn't there, you can always continue for free.</p>
+
+    <h2>Thank you, lilbeanie</h2>
+    <p>One player, lilbeanie, sent me a long, kind and very honest message on Instagram. Almost everything in it is now in the game:</p>
+    <ul>
+      <li><b>Replay a level</b> right from the win screen when you missed the third star.</li>
+      <li><b>Hints that really lead to 3 stars.</b> She noticed that on level 189 hints alone took one pour too many. I checked all levels and found 58 like that. All fixed.</li>
+      <li><b>Café pets you can pet</b>, with little outfits.</li>
+      <li><b>A Send feedback button</b> in Settings, so you can reach me without hunting for my Instagram.</li>
+    </ul>
+    <p>She also told me that ads showing a different game than the real one push players away. She was right, so my videos now show the real game, played at a normal pace. You'll find her name in the game's Special Thanks page.</p>
+
+    <h2>Then and now</h2>
+    <p>Here's how much the game changed in one month, mostly because of your feedback. On the left, an early version. On the right, today.</p>
+    <img src="img/before-after-cafe.jpg" alt="Layer Café home screen: an early flat version next to today's café in Paris" loading="lazy">
+    <img src="img/before-after-play.jpg" alt="Layer Café play screen: an early version next to today's look" loading="lazy">
+
+    <h2>One more thing I learned</h2>
+    <p>Updating the game twice in one day, which I did once, is annoying when you just want to sit down and relax with it. From now on I bundle changes into about one update a week.</p>
+
+    <h2>What's next</h2>
+    <p>New levels come every Friday. Until December 24 there's a gift code every day on Instagram, Facebook, Threads and Bluesky (@afterzerogames) and TikTok (@afterzero.games), and the Winter Pass runs until January 5.</p>
+    <p>You may have met Grandpa this week, the old man who visits your café. He isn't there by accident. The reason this game is a café at all is a story about my own grandfather, and I'll tell it in the next post.</p>
+    <p class="note">If something in the game annoys you, confuses you, or you just have an idea, tell me: Settings › Send feedback, or <a href="mailto:afterzero.contact@gmail.com">afterzero.contact@gmail.com</a>. I read every message. Thank you for playing.</p>
+
+    <div class="cta">
+      <img src="../img/layer-cafe-icon.png" alt="Layer Café icon">
+      <div><b>Layer Café</b><br>Free cozy drink puzzle for Android</div>
+      <a class="pill" href="https://play.google.com/store/apps/details?id=com.afterzero.layercafe&amp;utm_source=blog&amp;utm_campaign=one-month">Try it on Google Play</a>
+    </div>
+  </article>
+  <footer><a href="../">After Zero</a> · <a href="./">Blog</a> · <a href="mailto:afterzero.contact@gmail.com">afterzero.contact@gmail.com</a></footer>
+</div>
+</body>
+</html>

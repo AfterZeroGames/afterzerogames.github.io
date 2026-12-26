@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /layer-cafe/test.html
+Allow: /
+
+Sitemap: https://afterzerogames.github.io/sitemap.xml
