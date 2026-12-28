@@ -8,3 +8,8 @@ The After Zero website: https://afterzerogames.github.io
 - `media/` exists only on the `gh-pages` branch: the marketing bot puts the current clip there so Instagram can fetch it.
 
 Edit `main`; the `publish site` workflow rebuilds `gh-pages`.
+
+## Recipes (`recipes/`, 9 languages)
+Built from the game's recipe book: `node tools/recipes.js <layer-cafe>` (pages, `sitemap-recipes.xml`) and
+`node tools/recipes-img.js <layer-cafe>` (pictures, Pinterest pins). Don't edit the pages by hand. Play links carry
+`utm_source=recipes`; pins use `recipes/pins/<slug>.jpg` and link to the recipe page.
