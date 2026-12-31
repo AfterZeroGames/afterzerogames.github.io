@@ -73,7 +73,7 @@ const DICT = {}; for (const c of LANGS) if (c !== 'en') DICT[c] = JSON.parse(rd(
 // ---- pages ----
 const dir = c => c === 'en' ? '/recipes/' : `/recipes/${c}/`;
 const url = (c, s) => SITE + dir(c) + (s ? s + '.html' : '');
-const play = (c, s) => `https://play.google.com/store/apps/details?id=com.afterzero.layercafe&hl=${c === 'pt' ? 'pt_BR' : c}&utm_source=recipes&utm_medium=site&utm_campaign=${s || 'index'}-${c}`;
+const play = (c, s) => `https://play.google.com/store/apps/details?id=com.afterzero.layercafe&hl=${c === 'pt' ? 'pt_BR' : c}&referrer=${encodeURIComponent(`utm_source=recipes&utm_medium=site&utm_campaign=${s || 'index'}-${c}`)}`;
 const head = (c, s, title, desc, img, ld) => `<!doctype html>
 <html lang="${c}">
 <head>
