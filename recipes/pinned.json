@@ -1,0 +1,37 @@
+[
+ {
+  "slug": "hot-chocolate",
+  "date": "2027-01-01",
+  "postId": "6b3792f74ded4d9c91e9199a"
+ },
+ {
+  "slug": "iced-matcha-latte",
+  "date": "2027-01-02",
+  "postId": "6b37930c5871fb99d5620229"
+ },
+ {
+  "slug": "virgin-moscow-mule",
+  "date": "2027-01-03",
+  "postId": "6b37930c392b2fb2d3a94c87"
+ },
+ {
+  "slug": "chai-latte",
+  "date": "2027-01-04",
+  "postId": "6b37930d392b2fb2d3a94c88"
+ },
+ {
+  "slug": "tiramisu",
+  "date": "2027-01-05",
+  "postId": "6b37930d5491fab3501c04c0"
+ },
+ {
+  "slug": "sparkling-pomegranate",
+  "date": "2027-01-06",
+  "postId": "6b37930d85d68a419c2b5c1f"
+ },
+ {
+  "slug": "golden-milk",
+  "date": "2027-01-07",
+  "postId": "6b37930e5491fab3501c04c1"
+ }
+]
