@@ -1,0 +1,2114 @@
+[
+ {
+  "slug": "latte-macchiato",
+  "cat": "drink",
+  "name": {
+   "en": "Latte Macchiato",
+   "ro": "Latte Macchiato",
+   "es": "Latte Macchiato",
+   "pt": "Latte Macchiato",
+   "de": "Latte Macchiato",
+   "fr": "Latte Macchiato",
+   "it": "Latte Macchiato",
+   "tr": "Latte Macchiato",
+   "pl": "Latte Macchiato"
+  },
+  "fact": "\"Macchiato\" means \"stained\" in Italian: the espresso stains the milk."
+ },
+ {
+  "slug": "iced-matcha-latte",
+  "cat": "drink",
+  "name": {
+   "en": "Iced Matcha Latte",
+   "ro": "Matcha Latte cu gheață",
+   "es": "Matcha Latte con hielo",
+   "pt": "Matcha Latte gelado",
+   "de": "Iced Matcha Latte",
+   "fr": "Matcha latte glacé",
+   "it": "Matcha Latte freddo",
+   "tr": "Buzlu Matcha Latte",
+   "pl": "Matcha Latte z lodem"
+  },
+  "fact": "Matcha is whole green tea leaves ground to powder, so you drink the leaf itself, not just an infusion."
+ },
+ {
+  "slug": "sunrise-mocktail",
+  "cat": "drink",
+  "name": {
+   "en": "Sunrise Mocktail",
+   "ro": "Mocktail răsărit",
+   "es": "Mocktail amanecer",
+   "pt": "Mocktail nascer do sol",
+   "de": "Sunrise-Mocktail",
+   "fr": "Mocktail lever de soleil",
+   "it": "Mocktail all'alba",
+   "tr": "Gün doğumu mocktaili",
+   "pl": "Mocktail o wschodzie słońca"
+  },
+  "fact": "The syrup sinks because sugar makes it denser than juice: the same rule as in Layer Café."
+ },
+ {
+  "slug": "strawberry-milk",
+  "cat": "drink",
+  "name": {
+   "en": "Strawberry Milk",
+   "ro": "Lapte cu căpșuni",
+   "es": "Leche de fresa",
+   "pt": "Leite de morango",
+   "de": "Erdbeermilch",
+   "fr": "Lait à la fraise",
+   "it": "Latte alla fragola",
+   "tr": "Çilekli süt",
+   "pl": "Mleko truskawkowe"
+  },
+  "fact": "Fresh \"strawberry latte\" (no coffee in it) is a winter favourite in Korean cafés."
+ },
+ {
+  "slug": "blue-butterfly-lemonade",
+  "cat": "drink",
+  "name": {
+   "en": "Blue Butterfly Lemonade",
+   "ro": "Limonadă albastră cu clitoria",
+   "es": "Limonada azul de mariposa",
+   "pt": "Limonada azul de flor-borboleta",
+   "de": "Blaue Schmetterlingslimonade",
+   "fr": "Limonade bleue au pois papillon",
+   "it": "Limonata blu alla clitoria",
+   "tr": "Mavi kelebek limonatası",
+   "pl": "Niebieska lemoniada z klitorii"
+  },
+  "fact": "Butterfly pea flowers change from blue to purple when acid, like lemon, is added."
+ },
+ {
+  "slug": "virgin-mojito",
+  "cat": "drink",
+  "name": {
+   "en": "Virgin Mojito",
+   "ro": "Mojito fără alcool",
+   "es": "Mojito sin alcohol",
+   "pt": "Mojito sem álcool",
+   "de": "Alkoholfreier Mojito",
+   "fr": "Mojito sans alcool",
+   "it": "Mojito analcolico",
+   "tr": "Alkolsüz Mojito",
+   "pl": "Bezalkoholowe Mojito"
+  },
+  "fact": "The mojito comes from Havana, Cuba. Pressing mint gently keeps it from turning bitter."
+ },
+ {
+  "slug": "iced-caramel-macchiato",
+  "cat": "drink",
+  "name": {
+   "en": "Iced Caramel Macchiato",
+   "ro": "Caramel Macchiato cu gheață",
+   "es": "Caramel Macchiato con hielo",
+   "pt": "Caramel Macchiato gelado",
+   "de": "Iced Caramel Macchiato",
+   "fr": "Caramel macchiato glacé",
+   "it": "Caramel Macchiato freddo",
+   "tr": "Buzlu Caramel Macchiato",
+   "pl": "Caramel Macchiato z lodem"
+  },
+  "fact": "It is built upside down compared to a latte: the espresso goes in last, so you see it float."
+ },
+ {
+  "slug": "mango-lassi",
+  "cat": "drink",
+  "name": {
+   "en": "Mango Lassi",
+   "ro": "Lassi cu mango",
+   "es": "Lassi de mango",
+   "pt": "Lassi de manga",
+   "de": "Mango-Lassi",
+   "fr": "Lassi à la mangue",
+   "it": "Lassi al mango",
+   "tr": "Mangolu lassi",
+   "pl": "Lassi z mango"
+  },
+  "fact": "Lassi is a yogurt drink from the Punjab region; the salty version is just as popular as the sweet one."
+ },
+ {
+  "slug": "cafe-bombon",
+  "cat": "drink",
+  "name": {
+   "en": "Café Bombón",
+   "ro": "Café Bombón",
+   "es": "Café Bombón",
+   "pt": "Café Bombón",
+   "de": "Café Bombón",
+   "fr": "Café Bombón",
+   "it": "Café Bombón",
+   "tr": "Café Bombón",
+   "pl": "Café Bombón"
+  },
+  "fact": "It is served in a glass on purpose, so you can see the two layers before you mix them."
+ },
+ {
+  "slug": "lavender-lemonade",
+  "cat": "drink",
+  "name": {
+   "en": "Lavender Lemonade",
+   "ro": "Limonadă cu lavandă",
+   "es": "Limonada de lavanda",
+   "pt": "Limonada de lavanda",
+   "de": "Lavendel-Limonade",
+   "fr": "Limonade à la lavande",
+   "it": "Limonata alla lavanda",
+   "tr": "Lavantalı limonata",
+   "pl": "Lemoniada lawendowa"
+  },
+  "fact": "Use culinary lavender: English lavender is the sweetest and least soapy in drinks."
+ },
+ {
+  "slug": "dalgona-coffee",
+  "cat": "drink",
+  "name": {
+   "en": "Dalgona Coffee",
+   "ro": "Cafea Dalgona",
+   "es": "Café Dalgona",
+   "pt": "Café Dalgona",
+   "de": "Dalgona-Kaffee",
+   "fr": "Café dalgona",
+   "it": "Caffè Dalgona",
+   "tr": "Dalgona kahve",
+   "pl": "Kawa dalgona"
+  },
+  "fact": "It is named after dalgona, a Korean honeycomb candy with a similar colour."
+ },
+ {
+  "slug": "vietnamese-iced-coffee",
+  "cat": "drink",
+  "name": {
+   "en": "Vietnamese Iced Coffee",
+   "ro": "Cafea vietnameză cu gheață",
+   "es": "Café vietnamita helado",
+   "pt": "Café vietnamita gelado",
+   "de": "Vietnamesischer Eiskaffee",
+   "fr": "Café glacé vietnamien",
+   "it": "Caffè vietnamita freddo",
+   "tr": "Vietnam usulü buzlu kahve",
+   "pl": "Wietnamska kawa mrożona"
+  },
+  "fact": "Cà phê sữa đá is traditionally brewed in a small metal drip filter called a phin."
+ },
+ {
+  "slug": "chai-latte",
+  "cat": "drink",
+  "name": {
+   "en": "Chai Latte",
+   "ro": "Chai Latte",
+   "es": "Chai Latte",
+   "pt": "Chai Latte",
+   "de": "Chai Latte",
+   "fr": "Chai latte",
+   "it": "Chai Latte",
+   "tr": "Chai Latte",
+   "pl": "Chai Latte"
+  },
+  "fact": "\"Chai\" simply means \"tea\" in Hindi, so \"chai tea\" says tea twice."
+ },
+ {
+  "slug": "espresso-tonic",
+  "cat": "drink",
+  "name": {
+   "en": "Espresso Tonic",
+   "ro": "Espresso tonic",
+   "es": "Espresso tonic",
+   "pt": "Espresso tônica",
+   "de": "Espresso Tonic",
+   "fr": "Espresso tonic",
+   "it": "Espresso tonic",
+   "tr": "Espresso tonik",
+   "pl": "Espresso tonic"
+  },
+  "fact": "The espresso floats because cold, sugary tonic water is denser than coffee."
+ },
+ {
+  "slug": "brown-sugar-boba-milk",
+  "cat": "drink",
+  "name": {
+   "en": "Brown Sugar Boba Milk",
+   "ro": "Lapte cu boba și zahăr brun",
+   "es": "Leche con boba de azúcar moreno",
+   "pt": "Leite com boba de açúcar mascavo",
+   "de": "Brown-Sugar-Boba-Milch",
+   "fr": "Lait boba au sucre brun",
+   "it": "Latte con boba allo zucchero di canna",
+   "tr": "Esmer şekerli boba süt",
+   "pl": "Mleko z bobą i brązowym cukrem"
+  },
+  "fact": "Bubble tea was born in Taiwan in the 1980s; the \"bubbles\" were first the foam from shaking, not the pearls."
+ },
+ {
+  "slug": "thai-iced-tea",
+  "cat": "drink",
+  "name": {
+   "en": "Thai Iced Tea",
+   "ro": "Ceai thailandez cu gheață",
+   "es": "Té tailandés helado",
+   "pt": "Chá tailandês gelado",
+   "de": "Thai-Eistee",
+   "fr": "Thé glacé thaï",
+   "it": "Tè freddo thailandese",
+   "tr": "Tay usulü buzlu çay",
+   "pl": "Tajska mrożona herbata"
+  },
+  "fact": "The bright orange colour of many Thai tea mixes comes from added food colouring."
+ },
+ {
+  "slug": "horchata",
+  "cat": "drink",
+  "name": {
+   "en": "Horchata",
+   "ro": "Horchata",
+   "es": "Horchata",
+   "pt": "Horchata",
+   "de": "Horchata",
+   "fr": "Horchata",
+   "it": "Horchata",
+   "tr": "Horchata",
+   "pl": "Horchata"
+  },
+  "fact": "Mexican horchata is made with rice; the original Spanish version uses tiger nuts."
+ },
+ {
+  "slug": "matcha-strawberry-latte",
+  "cat": "drink",
+  "name": {
+   "en": "Matcha Strawberry Latte",
+   "ro": "Matcha Latte cu căpșuni",
+   "es": "Matcha Latte con fresa",
+   "pt": "Matcha Latte com morango",
+   "de": "Erdbeer-Matcha-Latte",
+   "fr": "Matcha Latte à la fraise",
+   "it": "Matcha Latte alla fragola",
+   "tr": "Çilekli Matcha Latte",
+   "pl": "Truskawkowe Matcha Latte"
+  },
+  "fact": "Three layers stay apart because each one is a little less sweet, and so lighter, than the one below."
+ },
+ {
+  "slug": "cherry-fizz",
+  "cat": "drink",
+  "name": {
+   "en": "Cherry Fizz",
+   "ro": "Spumos cu cireșe",
+   "es": "Burbujas de cereza",
+   "pt": "Fizz de cereja",
+   "de": "Kirsch-Fizz",
+   "fr": "Pétillant cerise",
+   "it": "Frizzante alla ciliegia",
+   "tr": "Kirazlı fizz",
+   "pl": "Wiśniowy fizz"
+  },
+  "fact": "With ginger ale and grenadine this is the \"Shirley Temple\", one of the oldest mocktails."
+ },
+ {
+  "slug": "cold-brew",
+  "cat": "drink",
+  "name": {
+   "en": "Cold Brew",
+   "ro": "Cold Brew",
+   "es": "Cold Brew",
+   "pt": "Cold Brew",
+   "de": "Cold Brew",
+   "fr": "Cold brew",
+   "it": "Cold Brew",
+   "tr": "Cold Brew",
+   "pl": "Cold Brew"
+  },
+  "fact": "Brewing cold extracts less acid, so cold brew tastes smoother than iced hot coffee."
+ },
+ {
+  "slug": "affogato",
+  "cat": "drink",
+  "name": {
+   "en": "Affogato",
+   "ro": "Affogato",
+   "es": "Affogato",
+   "pt": "Affogato",
+   "de": "Affogato",
+   "fr": "Affogato",
+   "it": "Affogato",
+   "tr": "Affogato",
+   "pl": "Affogato"
+  },
+  "fact": "\"Affogato\" means \"drowned\" in Italian: the ice cream is drowned in coffee."
+ },
+ {
+  "slug": "pink-lemonade",
+  "cat": "drink",
+  "name": {
+   "en": "Pink Lemonade",
+   "ro": "Limonadă roz",
+   "es": "Limonada rosa",
+   "pt": "Limonada rosa",
+   "de": "Pinke Limonade",
+   "fr": "Limonade rose",
+   "it": "Limonata rosa",
+   "tr": "Pembe limonata",
+   "pl": "Różowa lemoniada"
+  },
+  "fact": "The pink comes from the berries, so it tastes fruitier than plain lemonade."
+ },
+ {
+  "slug": "iced-lemon-mint-tea",
+  "cat": "drink",
+  "name": {
+   "en": "Iced Lemon Mint Tea",
+   "ro": "Ceai rece cu lămâie și mentă",
+   "es": "Té helado de limón y menta",
+   "pt": "Chá gelado de limão e hortelã",
+   "de": "Eistee mit Zitrone und Minze",
+   "fr": "Thé glacé citron-menthe",
+   "it": "Tè freddo limone e menta",
+   "tr": "Limonlu naneli buzlu çay",
+   "pl": "Mrożona herbata cytrynowo-miętowa"
+  },
+  "fact": "Adding honey while the tea is warm helps it dissolve; cold tea won't take it in easily."
+ },
+ {
+  "slug": "layer-cafe-special",
+  "cat": "drink",
+  "name": {
+   "en": "Layer Café Special",
+   "ro": "Specialitatea Layer Café",
+   "es": "Especial Layer Café",
+   "pt": "Especial Layer Café",
+   "de": "Layer Café Spezial",
+   "fr": "Spécial Layer Café",
+   "it": "Speciale Layer Café",
+   "tr": "Layer Café spesiyali",
+   "pl": "Specjał Layer Café"
+  },
+  "fact": "Every layered drink follows one rule: the more sugar, the denser the liquid, the lower it sits."
+ },
+ {
+  "slug": "tiramisu",
+  "cat": "sweet",
+  "name": {
+   "en": "Tiramisu",
+   "ro": "Tiramisu",
+   "es": "Tiramisú",
+   "pt": "Tiramisù",
+   "de": "Tiramisu",
+   "fr": "Tiramisu",
+   "it": "Tiramisù",
+   "tr": "Tiramisu",
+   "pl": "Tiramisu"
+  },
+  "fact": "\"Tiramisù\" means \"pick me up\" in Italian, thanks to the coffee and the sugar."
+ },
+ {
+  "slug": "virgin-pina-colada",
+  "cat": "mocktail",
+  "name": {
+   "en": "Virgin Piña Colada",
+   "ro": "Piña Colada fără alcool",
+   "es": "Piña Colada sin alcohol",
+   "pt": "Piña Colada sem álcool",
+   "de": "Alkoholfreie Piña Colada",
+   "fr": "Piña Colada sans alcool",
+   "it": "Piña Colada analcolica",
+   "tr": "Alkolsüz Piña Colada",
+   "pl": "Bezalkoholowa Piña Colada"
+  },
+  "fact": "The piña colada was named Puerto Rico's national drink in 1978. \"Piña colada\" means \"strained pineapple\"."
+ },
+ {
+  "slug": "cappuccino",
+  "cat": "drink",
+  "name": {
+   "en": "Cappuccino",
+   "ro": "Cappuccino",
+   "es": "Capuchino",
+   "pt": "Cappuccino",
+   "de": "Cappuccino",
+   "fr": "Cappuccino",
+   "it": "Cappuccino",
+   "tr": "Cappuccino",
+   "pl": "Cappuccino"
+  },
+  "fact": "The name comes from the Capuchin friars, whose brown robes matched the color of the drink."
+ },
+ {
+  "slug": "tres-leches-cake",
+  "cat": "sweet",
+  "name": {
+   "en": "Tres Leches Cake",
+   "ro": "Tort Tres Leches",
+   "es": "Pastel Tres Leches",
+   "pt": "Bolo Tres Leches",
+   "de": "Tres-Leches-Kuchen",
+   "fr": "Gâteau Tres Leches",
+   "it": "Torta Tres Leches",
+   "tr": "Tres Leches pastası",
+   "pl": "Ciasto Tres Leches"
+  },
+  "fact": "The sponge soaks up three milks and still keeps its shape: a soaked sponge, just like in the Cake Studio."
+ },
+ {
+  "slug": "shirley-temple",
+  "cat": "mocktail",
+  "name": {
+   "en": "Shirley Temple",
+   "ro": "Shirley Temple",
+   "es": "Shirley Temple",
+   "pt": "Shirley Temple",
+   "de": "Shirley Temple",
+   "fr": "Shirley Temple",
+   "it": "Shirley Temple",
+   "tr": "Shirley Temple",
+   "pl": "Shirley Temple"
+  },
+  "fact": "Named after the child film star of the 1930s, who said she always found it too sweet."
+ },
+ {
+  "slug": "flat-white",
+  "cat": "drink",
+  "name": {
+   "en": "Flat White",
+   "ro": "Flat White",
+   "es": "Flat White",
+   "pt": "Flat White",
+   "de": "Flat White",
+   "fr": "Flat white",
+   "it": "Flat White",
+   "tr": "Flat White",
+   "pl": "Flat White"
+  },
+  "fact": "Australia and New Zealand both claim to have invented the flat white in the 1980s."
+ },
+ {
+  "slug": "black-forest-cake",
+  "cat": "sweet",
+  "name": {
+   "en": "Black Forest Cake",
+   "ro": "Tort Pădurea Neagră",
+   "es": "Tarta Selva Negra",
+   "pt": "Bolo Floresta Negra",
+   "de": "Schwarzwälder Kirschtorte",
+   "fr": "Gâteau Forêt-Noire",
+   "it": "Torta Foresta Nera",
+   "tr": "Kara Orman pastası",
+   "pl": "Tort szwarcwaldzki"
+  },
+  "fact": "Named \"Schwarzwälder Kirschtorte\" after the Black Forest, a region famous for its cherries."
+ },
+ {
+  "slug": "cinderella",
+  "cat": "mocktail",
+  "name": {
+   "en": "Cinderella",
+   "ro": "Cenușăreasa",
+   "es": "Cenicienta",
+   "pt": "Cinderela",
+   "de": "Cinderella",
+   "fr": "Cendrillon",
+   "it": "Cenerentola",
+   "tr": "Sindirella",
+   "pl": "Kopciuszek"
+  },
+  "fact": "One of the oldest alcohol-free cocktails, served at parties since the 1930s."
+ },
+ {
+  "slug": "cortado",
+  "cat": "drink",
+  "name": {
+   "en": "Cortado",
+   "ro": "Cortado",
+   "es": "Cortado",
+   "pt": "Cortado",
+   "de": "Cortado",
+   "fr": "Cortado",
+   "it": "Cortado",
+   "tr": "Cortado",
+   "pl": "Cortado"
+  },
+  "fact": "\"Cortado\" means \"cut\": the milk cuts the strength of the espresso."
+ },
+ {
+  "slug": "opera-cake",
+  "cat": "sweet",
+  "name": {
+   "en": "Opera Cake",
+   "ro": "Tort Opera",
+   "es": "Tarta Ópera",
+   "pt": "Bolo Ópera",
+   "de": "Opéra-Torte",
+   "fr": "Opéra",
+   "it": "Torta Opéra",
+   "tr": "Opera pastası",
+   "pl": "Tort Opera"
+  },
+  "fact": "Its name is said to honour the Paris Opera; a slice shows up to seven thin, even layers."
+ },
+ {
+  "slug": "arnold-palmer",
+  "cat": "mocktail",
+  "name": {
+   "en": "Arnold Palmer",
+   "ro": "Arnold Palmer",
+   "es": "Arnold Palmer",
+   "pt": "Arnold Palmer",
+   "de": "Arnold Palmer",
+   "fr": "Arnold Palmer",
+   "it": "Arnold Palmer",
+   "tr": "Arnold Palmer",
+   "pl": "Arnold Palmer"
+  },
+  "fact": "Named after the golfer Arnold Palmer, who ordered half tea, half lemonade in the 1960s."
+ },
+ {
+  "slug": "cafe-mocha",
+  "cat": "drink",
+  "name": {
+   "en": "Café Mocha",
+   "ro": "Café Mocha",
+   "es": "Café Mocha",
+   "pt": "Café Mocha",
+   "de": "Café Mocha",
+   "fr": "Café Mocha",
+   "it": "Café Mocha",
+   "tr": "Café Mocha",
+   "pl": "Café Mocha"
+  },
+  "fact": "It is named after Mocha, a port in Yemen that was once the centre of the coffee trade."
+ },
+ {
+  "slug": "victoria-sponge",
+  "cat": "sweet",
+  "name": {
+   "en": "Victoria Sponge",
+   "ro": "Victoria Sponge",
+   "es": "Victoria Sponge",
+   "pt": "Victoria Sponge",
+   "de": "Victoria Sponge",
+   "fr": "Victoria Sponge",
+   "it": "Victoria Sponge",
+   "tr": "Victoria Sponge",
+   "pl": "Victoria Sponge"
+  },
+  "fact": "Named after Queen Victoria, who liked a slice with her afternoon tea."
+ },
+ {
+  "slug": "roy-rogers",
+  "cat": "mocktail",
+  "name": {
+   "en": "Roy Rogers",
+   "ro": "Roy Rogers",
+   "es": "Roy Rogers",
+   "pt": "Roy Rogers",
+   "de": "Roy Rogers",
+   "fr": "Roy Rogers",
+   "it": "Roy Rogers",
+   "tr": "Roy Rogers",
+   "pl": "Roy Rogers"
+  },
+  "fact": "The cola version of the Shirley Temple, named after a singing cowboy movie star."
+ },
+ {
+  "slug": "cafe-de-olla",
+  "cat": "drink",
+  "name": {
+   "en": "Café de Olla",
+   "ro": "Café de Olla",
+   "es": "Café de Olla",
+   "pt": "Café de Olla",
+   "de": "Café de Olla",
+   "fr": "Café de Olla",
+   "it": "Café de Olla",
+   "tr": "Café de Olla",
+   "pl": "Café de Olla"
+  },
+  "fact": "It is traditionally brewed in an \"olla\", a clay pot that gives it an earthy taste."
+ },
+ {
+  "slug": "basque-burnt-cheesecake",
+  "cat": "sweet",
+  "name": {
+   "en": "Basque Burnt Cheesecake",
+   "ro": "Cheesecake basc ars",
+   "es": "Tarta de queso vasca",
+   "pt": "Cheesecake basco queimado",
+   "de": "Baskischer Käsekuchen",
+   "fr": "Cheesecake basque brûlé",
+   "it": "Cheesecake basca bruciata",
+   "tr": "Bask yanık cheesecake",
+   "pl": "Baskijski spalony sernik"
+  },
+  "fact": "Its top is burnt on purpose: the dark crust tastes of caramel."
+ },
+ {
+  "slug": "virgin-strawberry-daiquiri",
+  "cat": "mocktail",
+  "name": {
+   "en": "Virgin Strawberry Daiquiri",
+   "ro": "Daiquiri cu căpșuni fără alcool",
+   "es": "Daiquiri de fresa sin alcohol",
+   "pt": "Daiquiri de morango sem álcool",
+   "de": "Alkoholfreier Erdbeer-Daiquiri",
+   "fr": "Daiquiri fraise sans alcool",
+   "it": "Daiquiri alla fragola analcolico",
+   "tr": "Alkolsüz çilekli Daiquiri",
+   "pl": "Bezalkoholowe Daiquiri truskawkowe"
+  },
+  "fact": "The daiquiri is named after a beach near Santiago de Cuba."
+ },
+ {
+  "slug": "turkish-coffee",
+  "cat": "drink",
+  "name": {
+   "en": "Turkish Coffee",
+   "ro": "Cafea turcească",
+   "es": "Café turco",
+   "pt": "Café turco",
+   "de": "Türkischer Kaffee",
+   "fr": "Café turc",
+   "it": "Caffè turco",
+   "tr": "Türk kahvesi",
+   "pl": "Kawa po turecku"
+  },
+  "fact": "Turkish coffee culture is on UNESCO's list of the intangible heritage of humanity."
+ },
+ {
+  "slug": "new-york-cheesecake",
+  "cat": "sweet",
+  "name": {
+   "en": "New York Cheesecake",
+   "ro": "Cheesecake New York",
+   "es": "Tarta de queso de Nueva York",
+   "pt": "Cheesecake de Nova York",
+   "de": "New York Cheesecake",
+   "fr": "Cheesecake new-yorkais",
+   "it": "Cheesecake di New York",
+   "tr": "New York cheesecake",
+   "pl": "Sernik nowojorski"
+  },
+  "fact": "A dense, rich cheesecake made with cream cheese became New York's signature in the 1900s."
+ },
+ {
+  "slug": "virgin-mango-margarita",
+  "cat": "mocktail",
+  "name": {
+   "en": "Virgin Mango Margarita",
+   "ro": "Margarita cu mango fără alcool",
+   "es": "Margarita de mango sin alcohol",
+   "pt": "Margarita de manga sem álcool",
+   "de": "Alkoholfreie Mango-Margarita",
+   "fr": "Margarita mangue sans alcool",
+   "it": "Margarita al mango analcolica",
+   "tr": "Alkolsüz mangolu Margarita",
+   "pl": "Bezalkoholowa Margarita z mango"
+  },
+  "fact": "Chili salt with lime, called \"tajín\" after a popular brand, is a favourite in Mexico on fruit and drinks."
+ },
+ {
+  "slug": "greek-frappe",
+  "cat": "drink",
+  "name": {
+   "en": "Greek Frappé",
+   "ro": "Frappé grecesc",
+   "es": "Frappé griego",
+   "pt": "Frappé grego",
+   "de": "Griechischer Frappé",
+   "fr": "Frappé grec",
+   "it": "Frappé greco",
+   "tr": "Yunan frappé",
+   "pl": "Grecki frappé"
+  },
+  "fact": "It was invented by accident at a trade fair in Thessaloniki in 1957, when there was no hot water."
+ },
+ {
+  "slug": "fudgy-brownies",
+  "cat": "sweet",
+  "name": {
+   "en": "Fudgy Brownies",
+   "ro": "Brownies umede",
+   "es": "Brownies jugosos",
+   "pt": "Brownies molhadinhos",
+   "de": "Saftige Brownies",
+   "fr": "Brownies fondants",
+   "it": "Brownies morbidi",
+   "tr": "Islak brownie",
+   "pl": "Wilgotne brownie"
+  },
+  "fact": "Chocolate brownies first appeared in American cookbooks in the early 1900s."
+ },
+ {
+  "slug": "blue-lagoon-mocktail",
+  "cat": "mocktail",
+  "name": {
+   "en": "Blue Lagoon Mocktail",
+   "ro": "Mocktail Blue Lagoon",
+   "es": "Mocktail Blue Lagoon",
+   "pt": "Mocktail Blue Lagoon",
+   "de": "Blue-Lagoon-Mocktail",
+   "fr": "Mocktail Blue Lagoon",
+   "it": "Mocktail Blue Lagoon",
+   "tr": "Blue Lagoon mocktail",
+   "pl": "Mocktail Blue Lagoon"
+  },
+  "fact": "Curaçao is an island in the Caribbean; the orange peel flavour is blue only because of added coloring."
+ },
+ {
+  "slug": "einspanner",
+  "cat": "drink",
+  "name": {
+   "en": "Einspänner",
+   "ro": "Einspänner",
+   "es": "Einspänner",
+   "pt": "Einspänner",
+   "de": "Einspänner",
+   "fr": "Einspänner",
+   "it": "Einspänner",
+   "tr": "Einspänner",
+   "pl": "Einspänner"
+  },
+  "fact": "Coachmen in Vienna drank it with one hand on the reins: \"Einspänner\" means a one-horse carriage."
+ },
+ {
+  "slug": "chocolate-chip-cookies",
+  "cat": "sweet",
+  "name": {
+   "en": "Chocolate Chip Cookies",
+   "ro": "Fursecuri cu bucăți de ciocolată",
+   "es": "Galletas con pepitas de chocolate",
+   "pt": "Cookies com gotas de chocolate",
+   "de": "Chocolate-Chip-Cookies",
+   "fr": "Cookies aux pépites de chocolat",
+   "it": "Biscotti con gocce di cioccolato",
+   "tr": "Damla çikolatalı kurabiye",
+   "pl": "Ciasteczka z kawałkami czekolady"
+  },
+  "fact": "They were invented at the Toll House Inn in the 1930s and became the most famous cookie in America."
+ },
+ {
+  "slug": "watermelon-cooler",
+  "cat": "mocktail",
+  "name": {
+   "en": "Watermelon Cooler",
+   "ro": "Răcoritor cu pepene",
+   "es": "Refresco de sandía",
+   "pt": "Refresco de melancia",
+   "de": "Wassermelonen-Kühler",
+   "fr": "Rafraîchissement à la pastèque",
+   "it": "Rinfrescante all'anguria",
+   "tr": "Karpuzlu serinletici",
+   "pl": "Orzeźwienie arbuzowe"
+  },
+  "fact": "Watermelon is about 92% water, which is why it makes juice without adding any."
+ },
+ {
+  "slug": "cafe-cubano",
+  "cat": "drink",
+  "name": {
+   "en": "Café Cubano",
+   "ro": "Café Cubano",
+   "es": "Café Cubano",
+   "pt": "Café Cubano",
+   "de": "Café Cubano",
+   "fr": "Café Cubano",
+   "it": "Café Cubano",
+   "tr": "Café Cubano",
+   "pl": "Café Cubano"
+  },
+  "fact": "The sugar is beaten with the first drops of coffee, which gives the cup a sweet foam on top."
+ },
+ {
+  "slug": "biscotti",
+  "cat": "sweet",
+  "name": {
+   "en": "Biscotti",
+   "ro": "Biscotti",
+   "es": "Biscotti",
+   "pt": "Biscotti",
+   "de": "Biscotti",
+   "fr": "Biscotti",
+   "it": "Biscotti",
+   "tr": "Biscotti",
+   "pl": "Biscotti"
+  },
+  "fact": "\"Biscotti\" means \"baked twice\". They are made dry so you dip them in coffee."
+ },
+ {
+  "slug": "cucumber-mint-spritz",
+  "cat": "mocktail",
+  "name": {
+   "en": "Cucumber Mint Spritz",
+   "ro": "Spritz cu castravete și mentă",
+   "es": "Spritz de pepino y menta",
+   "pt": "Spritz de pepino e hortelã",
+   "de": "Gurken-Minz-Spritz",
+   "fr": "Spritz concombre-menthe",
+   "it": "Spritz cetriolo e menta",
+   "tr": "Salatalık ve nane spritz",
+   "pl": "Spritz ogórek-mięta"
+  },
+  "fact": "Cucumber and mint both taste \"cool\" to us: mint's menthol tricks the cold sensors in your mouth."
+ },
+ {
+  "slug": "egg-coffee-ca-phe-trung",
+  "cat": "drink",
+  "name": {
+   "en": "Egg Coffee (Cà Phê Trứng)",
+   "ro": "Cafea cu ou (Cà Phê Trứng)",
+   "es": "Café con huevo (Cà Phê Trứng)",
+   "pt": "Café com ovo (Cà Phê Trứng)",
+   "de": "Eierkaffee (Cà Phê Trứng)",
+   "fr": "Café à l'œuf (Cà Phê Trứng)",
+   "it": "Caffè all'uovo (Cà Phê Trứng)",
+   "tr": "Yumurtalı kahve (Cà Phê Trứng)",
+   "pl": "Kawa z jajkiem (Cà Phê Trứng)"
+  },
+  "fact": "It was invented in 1946 when milk was scarce in Hanoi, so egg was used instead."
+ },
+ {
+  "slug": "madeleines",
+  "cat": "sweet",
+  "name": {
+   "en": "Madeleines",
+   "ro": "Madlene",
+   "es": "Magdalenas francesas",
+   "pt": "Madeleines",
+   "de": "Madeleines",
+   "fr": "Madeleines",
+   "it": "Madeleine",
+   "tr": "Madlen",
+   "pl": "Magdalenki"
+  },
+  "fact": "In Proust's novel, the taste of a madeleine dipped in tea brings back a whole childhood."
+ },
+ {
+  "slug": "passion-fruit-fizz",
+  "cat": "mocktail",
+  "name": {
+   "en": "Passion Fruit Fizz",
+   "ro": "Spumos cu fructul pasiunii",
+   "es": "Burbujas de maracuyá",
+   "pt": "Espumante de maracujá",
+   "de": "Maracuja-Sprudel",
+   "fr": "Pétillant aux fruits de la passion",
+   "it": "Frizzante al frutto della passione",
+   "tr": "Çarkıfelekli köpüklü",
+   "pl": "Musujące marakuja"
+  },
+  "fact": "In Brazil passion fruit is called \"maracujá\" and its juice is a classic way to relax."
+ },
+ {
+  "slug": "cafe-au-lait",
+  "cat": "drink",
+  "name": {
+   "en": "Café au Lait",
+   "ro": "Café au Lait",
+   "es": "Café au Lait",
+   "pt": "Café au Lait",
+   "de": "Café au Lait",
+   "fr": "Café au lait",
+   "it": "Café au Lait",
+   "tr": "Café au Lait",
+   "pl": "Café au Lait"
+  },
+  "fact": "In France it is often drunk from a bowl at breakfast, with bread dipped in it."
+ },
+ {
+  "slug": "banana-bread",
+  "cat": "sweet",
+  "name": {
+   "en": "Banana Bread",
+   "ro": "Chec cu banane",
+   "es": "Pan de plátano",
+   "pt": "Pão de banana",
+   "de": "Bananenbrot",
+   "fr": "Banana bread",
+   "it": "Pane alla banana",
+   "tr": "Muzlu kek",
+   "pl": "Chlebek bananowy"
+  },
+  "fact": "The riper and blacker the bananas, the sweeter the bread."
+ },
+ {
+  "slug": "virgin-moscow-mule",
+  "cat": "mocktail",
+  "name": {
+   "en": "Virgin Moscow Mule",
+   "ro": "Moscow Mule fără alcool",
+   "es": "Moscow Mule sin alcohol",
+   "pt": "Moscow Mule sem álcool",
+   "de": "Alkoholfreier Moscow Mule",
+   "fr": "Moscow Mule sans alcool",
+   "it": "Moscow Mule analcolico",
+   "tr": "Alkolsüz Moscow Mule",
+   "pl": "Bezalkoholowy Moscow Mule"
+  },
+  "fact": "Despite the name, the Moscow mule was invented in the United States in the 1940s."
+ },
+ {
+  "slug": "iced-americano",
+  "cat": "drink",
+  "name": {
+   "en": "Iced Americano",
+   "ro": "Americano cu gheață",
+   "es": "Americano con hielo",
+   "pt": "Americano gelado",
+   "de": "Iced Americano",
+   "fr": "Americano glacé",
+   "it": "Americano freddo",
+   "tr": "Buzlu Americano",
+   "pl": "Americano z lodem"
+  },
+  "fact": "The Americano is said to come from soldiers in Italy who diluted espresso to taste like coffee at home."
+ },
+ {
+  "slug": "carrot-cake",
+  "cat": "sweet",
+  "name": {
+   "en": "Carrot Cake",
+   "ro": "Tort de morcovi",
+   "es": "Tarta de zanahoria",
+   "pt": "Bolo de cenoura",
+   "de": "Karottenkuchen",
+   "fr": "Carrot cake",
+   "it": "Torta di carote",
+   "tr": "Havuçlu kek",
+   "pl": "Ciasto marchewkowe"
+  },
+  "fact": "Carrots were used to sweeten cakes in Britain when sugar was rationed during the Second World War."
+ },
+ {
+  "slug": "virgin-paloma",
+  "cat": "mocktail",
+  "name": {
+   "en": "Virgin Paloma",
+   "ro": "Paloma fără alcool",
+   "es": "Paloma sin alcohol",
+   "pt": "Paloma sem álcool",
+   "de": "Alkoholfreie Paloma",
+   "fr": "Paloma sans alcool",
+   "it": "Paloma analcolica",
+   "tr": "Alkolsüz Paloma",
+   "pl": "Bezalkoholowa Paloma"
+  },
+  "fact": "\"Paloma\" means \"dove\" in Spanish."
+ },
+ {
+  "slug": "pumpkin-spice-latte",
+  "cat": "drink",
+  "name": {
+   "en": "Pumpkin Spice Latte",
+   "ro": "Pumpkin Spice Latte",
+   "es": "Pumpkin Spice Latte",
+   "pt": "Pumpkin Spice Latte",
+   "de": "Pumpkin Spice Latte",
+   "fr": "Pumpkin Spice Latte",
+   "it": "Pumpkin Spice Latte",
+   "tr": "Pumpkin Spice Latte",
+   "pl": "Pumpkin Spice Latte"
+  },
+  "fact": "Pumpkin pie spice usually holds no pumpkin: just cinnamon, ginger, nutmeg and cloves."
+ },
+ {
+  "slug": "lemon-drizzle-cake",
+  "cat": "sweet",
+  "name": {
+   "en": "Lemon Drizzle Cake",
+   "ro": "Chec cu glazură de lămâie",
+   "es": "Bizcocho de limón glaseado",
+   "pt": "Bolo de limão com cobertura",
+   "de": "Zitronenkuchen mit Guss",
+   "fr": "Cake au citron glacé",
+   "it": "Plumcake al limone glassato",
+   "tr": "Limonlu kek",
+   "pl": "Ciasto cytrynowe z lukrem"
+  },
+  "fact": "The drizzle soaks in while the cake is warm and sets into a crunchy sugar top."
+ },
+ {
+  "slug": "peach-iced-tea",
+  "cat": "mocktail",
+  "name": {
+   "en": "Peach Iced Tea",
+   "ro": "Ceai rece de piersici",
+   "es": "Té helado de melocotón",
+   "pt": "Chá gelado de pêssego",
+   "de": "Pfirsich-Eistee",
+   "fr": "Thé glacé à la pêche",
+   "it": "Tè freddo alla pesca",
+   "tr": "Şeftalili soğuk çay",
+   "pl": "Mrożona herbata brzoskwiniowa"
+  },
+  "fact": "Sweet tea is so loved in the American South that some restaurants serve it by default."
+ },
+ {
+  "slug": "honey-lavender-latte",
+  "cat": "drink",
+  "name": {
+   "en": "Honey Lavender Latte",
+   "ro": "Latte cu miere și lavandă",
+   "es": "Latte de miel y lavanda",
+   "pt": "Latte de mel e lavanda",
+   "de": "Honig-Lavendel-Latte",
+   "fr": "Latte miel-lavande",
+   "it": "Latte al miele e lavanda",
+   "tr": "Ballı lavanta latte",
+   "pl": "Latte miodowo-lawendowe"
+  },
+  "fact": "Use culinary lavender: it's grown for flavour and has a softer taste than garden lavender."
+ },
+ {
+  "slug": "pastel-de-nata",
+  "cat": "sweet",
+  "name": {
+   "en": "Pastel de Nata",
+   "ro": "Pastel de Nata",
+   "es": "Pastel de Nata",
+   "pt": "Pastel de Nata",
+   "de": "Pastel de Nata",
+   "fr": "Pastel de Nata",
+   "it": "Pastel de Nata",
+   "tr": "Pastel de Nata",
+   "pl": "Pastel de Nata"
+  },
+  "fact": "Monks at the Jerónimos Monastery in Lisbon made them; the original recipe is still a secret."
+ },
+ {
+  "slug": "lychee-rose-spritz",
+  "cat": "mocktail",
+  "name": {
+   "en": "Lychee Rose Spritz",
+   "ro": "Spritz cu lychee și trandafir",
+   "es": "Spritz de lichi y rosa",
+   "pt": "Spritz de lichia e rosa",
+   "de": "Litschi-Rosen-Spritz",
+   "fr": "Spritz litchi-rose",
+   "it": "Spritz litchi e rosa",
+   "tr": "Liçi ve gül spritz",
+   "pl": "Spritz liczi i róża"
+  },
+  "fact": "A Chinese emperor is said to have had fresh lychees sent by horse relay to his capital."
+ },
+ {
+  "slug": "rose-latte",
+  "cat": "drink",
+  "name": {
+   "en": "Rose Latte",
+   "ro": "Latte cu trandafir",
+   "es": "Latte de rosa",
+   "pt": "Latte de rosa",
+   "de": "Rosen-Latte",
+   "fr": "Latte à la rose",
+   "it": "Latte alla rosa",
+   "tr": "Gül latte",
+   "pl": "Latte różane"
+  },
+  "fact": "Rose has flavoured sweets and drinks in Persian cooking for over a thousand years."
+ },
+ {
+  "slug": "churros-con-chocolate",
+  "cat": "sweet",
+  "name": {
+   "en": "Churros con Chocolate",
+   "ro": "Churros cu ciocolată",
+   "es": "Churros con chocolate",
+   "pt": "Churros com chocolate",
+   "de": "Churros mit Schokolade",
+   "fr": "Churros au chocolat",
+   "it": "Churros con cioccolata",
+   "tr": "Çikolatalı churros",
+   "pl": "Churros z czekoladą"
+  },
+  "fact": "In Spain churros with thick hot chocolate are a classic breakfast, and also a late-night snack."
+ },
+ {
+  "slug": "virgin-sangria",
+  "cat": "mocktail",
+  "name": {
+   "en": "Virgin Sangria",
+   "ro": "Sangria fără alcool",
+   "es": "Sangría sin alcohol",
+   "pt": "Sangria sem álcool",
+   "de": "Alkoholfreie Sangria",
+   "fr": "Sangria sans alcool",
+   "it": "Sangria analcolica",
+   "tr": "Alkolsüz Sangria",
+   "pl": "Bezalkoholowa Sangria"
+  },
+  "fact": "\"Sangria\" comes from \"sangre\", Spanish for blood, because of its deep red color."
+ },
+ {
+  "slug": "london-fog",
+  "cat": "drink",
+  "name": {
+   "en": "London Fog",
+   "ro": "London Fog",
+   "es": "London Fog",
+   "pt": "London Fog",
+   "de": "London Fog",
+   "fr": "London Fog",
+   "it": "London Fog",
+   "tr": "London Fog",
+   "pl": "London Fog"
+  },
+  "fact": "Despite the name, the London Fog was created in Vancouver, Canada."
+ },
+ {
+  "slug": "baklava",
+  "cat": "sweet",
+  "name": {
+   "en": "Baklava",
+   "ro": "Baclava",
+   "es": "Baklava",
+   "pt": "Baklava",
+   "de": "Baklava",
+   "fr": "Baklava",
+   "it": "Baklava",
+   "tr": "Baklava",
+   "pl": "Baklawa"
+  },
+  "fact": "Good baklava can have more than 40 paper-thin layers of pastry."
+ },
+ {
+  "slug": "limonana",
+  "cat": "mocktail",
+  "name": {
+   "en": "Limonana",
+   "ro": "Limonana",
+   "es": "Limonana",
+   "pt": "Limonana",
+   "de": "Limonana",
+   "fr": "Limonana",
+   "it": "Limonana",
+   "tr": "Limonana",
+   "pl": "Limonana"
+  },
+  "fact": "The name joins two words: \"limon\" (lemon) and \"nana\" (mint)."
+ },
+ {
+  "slug": "hojicha-latte",
+  "cat": "drink",
+  "name": {
+   "en": "Hojicha Latte",
+   "ro": "Hojicha Latte",
+   "es": "Hojicha Latte",
+   "pt": "Hojicha Latte",
+   "de": "Hojicha Latte",
+   "fr": "Hojicha latte",
+   "it": "Hojicha Latte",
+   "tr": "Hojicha Latte",
+   "pl": "Hojicha Latte"
+  },
+  "fact": "Hojicha is green tea roasted over charcoal, which makes it brown, nutty and low in caffeine."
+ },
+ {
+  "slug": "kladdkaka",
+  "cat": "sweet",
+  "name": {
+   "en": "Kladdkaka",
+   "ro": "Kladdkaka",
+   "es": "Kladdkaka",
+   "pt": "Kladdkaka",
+   "de": "Kladdkaka",
+   "fr": "Kladdkaka",
+   "it": "Kladdkaka",
+   "tr": "Kladdkaka",
+   "pl": "Kladdkaka"
+  },
+  "fact": "\"Kladdkaka\" means \"sticky cake\"; Swedes even give it its own day, 7 November."
+ },
+ {
+  "slug": "agua-de-jamaica",
+  "cat": "mocktail",
+  "name": {
+   "en": "Agua de Jamaica",
+   "ro": "Agua de Jamaica",
+   "es": "Agua de Jamaica",
+   "pt": "Água de Jamaica",
+   "de": "Agua de Jamaica",
+   "fr": "Agua de Jamaica",
+   "it": "Agua de Jamaica",
+   "tr": "Agua de Jamaica",
+   "pl": "Agua de Jamaica"
+  },
+  "fact": "Hibiscus tea is also loved in West Africa, where it is called \"bissap\"."
+ },
+ {
+  "slug": "golden-milk",
+  "cat": "drink",
+  "name": {
+   "en": "Golden Milk",
+   "ro": "Lapte auriu",
+   "es": "Leche dorada",
+   "pt": "Leite dourado",
+   "de": "Goldene Milch",
+   "fr": "Lait doré",
+   "it": "Latte dorato",
+   "tr": "Altın süt",
+   "pl": "Złote mleko"
+  },
+  "fact": "In India it is called \"haldi doodh\" and is a classic remedy for a cold."
+ },
+ {
+  "slug": "kanelbullar",
+  "cat": "sweet",
+  "name": {
+   "en": "Kanelbullar",
+   "ro": "Kanelbullar",
+   "es": "Kanelbullar",
+   "pt": "Kanelbullar",
+   "de": "Kanelbullar",
+   "fr": "Kanelbullar",
+   "it": "Kanelbullar",
+   "tr": "Kanelbullar",
+   "pl": "Kanelbullar"
+  },
+  "fact": "Sweden celebrates Cinnamon Bun Day on 4 October, and \"fika\", the coffee break, goes with them."
+ },
+ {
+  "slug": "tamarind-agua-fresca",
+  "cat": "mocktail",
+  "name": {
+   "en": "Tamarind Agua Fresca",
+   "ro": "Agua fresca cu tamarind",
+   "es": "Agua fresca de tamarindo",
+   "pt": "Agua fresca de tamarindo",
+   "de": "Tamarinden-Agua-Fresca",
+   "fr": "Agua fresca au tamarin",
+   "it": "Agua fresca al tamarindo",
+   "tr": "Demirhindili agua fresca",
+   "pl": "Agua fresca z tamaryndowca"
+  },
+  "fact": "\"Agua fresca\" means \"fresh water\": fruit, water and a little sugar, sold everywhere in Mexico."
+ },
+ {
+  "slug": "teh-tarik",
+  "cat": "drink",
+  "name": {
+   "en": "Teh Tarik",
+   "ro": "Teh Tarik",
+   "es": "Teh Tarik",
+   "pt": "Teh Tarik",
+   "de": "Teh Tarik",
+   "fr": "Teh Tarik",
+   "it": "Teh Tarik",
+   "tr": "Teh Tarik",
+   "pl": "Teh Tarik"
+  },
+  "fact": "\"Teh tarik\" means \"pulled tea\": the long pours cool it and make the foam."
+ },
+ {
+  "slug": "panna-cotta",
+  "cat": "sweet",
+  "name": {
+   "en": "Panna Cotta",
+   "ro": "Panna Cotta",
+   "es": "Panna Cotta",
+   "pt": "Panna Cotta",
+   "de": "Panna Cotta",
+   "fr": "Panna Cotta",
+   "it": "Panna Cotta",
+   "tr": "Panna Cotta",
+   "pl": "Panna Cotta"
+  },
+  "fact": "\"Panna cotta\" simply means \"cooked cream\"."
+ },
+ {
+  "slug": "ginger-honey-lemon-fizz",
+  "cat": "mocktail",
+  "name": {
+   "en": "Ginger Honey Lemon Fizz",
+   "ro": "Spumos cu ghimbir, miere și lămâie",
+   "es": "Burbujas de jengibre, miel y limón",
+   "pt": "Fizz de gengibre, mel e limão",
+   "de": "Ingwer-Honig-Zitronen-Fizz",
+   "fr": "Pétillant gingembre, miel et citron",
+   "it": "Frizzante zenzero, miele e limone",
+   "tr": "Zencefil, bal ve limon fizz",
+   "pl": "Musujący imbir, miód i cytryna"
+  },
+  "fact": "Ginger has been used to settle the stomach for over 2,000 years in China and India."
+ },
+ {
+  "slug": "hong-kong-milk-tea",
+  "cat": "drink",
+  "name": {
+   "en": "Hong Kong Milk Tea",
+   "ro": "Ceai cu lapte Hong Kong",
+   "es": "Té con leche de Hong Kong",
+   "pt": "Chá com leite de Hong Kong",
+   "de": "Hongkong-Milchtee",
+   "fr": "Thé au lait de Hong Kong",
+   "it": "Tè al latte di Hong Kong",
+   "tr": "Hong Kong sütlü çayı",
+   "pl": "Herbata z mlekiem po hongkońsku"
+  },
+  "fact": "It is also called \"silk stocking tea\", after the cloth filter that turns brown like a stocking."
+ },
+ {
+  "slug": "creme-brulee",
+  "cat": "sweet",
+  "name": {
+   "en": "Crème Brûlée",
+   "ro": "Crème Brûlée",
+   "es": "Crème Brûlée",
+   "pt": "Crème Brûlée",
+   "de": "Crème brûlée",
+   "fr": "Crème brûlée",
+   "it": "Crème brûlée",
+   "tr": "Crème Brûlée",
+   "pl": "Crème brûlée"
+  },
+  "fact": "The best part is cracking the glassy caramel top with a spoon."
+ },
+ {
+  "slug": "virgin-bellini",
+  "cat": "mocktail",
+  "name": {
+   "en": "Virgin Bellini",
+   "ro": "Bellini fără alcool",
+   "es": "Bellini sin alcohol",
+   "pt": "Bellini sem álcool",
+   "de": "Alkoholfreier Bellini",
+   "fr": "Bellini sans alcool",
+   "it": "Bellini analcolico",
+   "tr": "Alkolsüz Bellini",
+   "pl": "Bezalkoholowe Bellini"
+  },
+  "fact": "The bellini was created at Harry's Bar in Venice and named after the painter Giovanni Bellini."
+ },
+ {
+  "slug": "yuenyeung",
+  "cat": "drink",
+  "name": {
+   "en": "Yuenyeung",
+   "ro": "Yuenyeung",
+   "es": "Yuenyeung",
+   "pt": "Yuenyeung",
+   "de": "Yuenyeung",
+   "fr": "Yuenyeung",
+   "it": "Yuenyeung",
+   "tr": "Yuenyeung",
+   "pl": "Yuenyeung"
+  },
+  "fact": "The name means \"mandarin ducks\", a symbol of a good match: here, coffee and tea."
+ },
+ {
+  "slug": "coffee-jelly",
+  "cat": "sweet",
+  "name": {
+   "en": "Coffee Jelly",
+   "ro": "Jeleu de cafea",
+   "es": "Gelatina de café",
+   "pt": "Gelatina de café",
+   "de": "Kaffeegelee",
+   "fr": "Gelée de café",
+   "it": "Gelatina di caffè",
+   "tr": "Kahve jölesi",
+   "pl": "Galaretka kawowa"
+  },
+  "fact": "Coffee jelly is a café favourite in Japan, served in a glass with cream or in iced coffee drinks."
+ },
+ {
+  "slug": "raspberry-lime-rickey",
+  "cat": "mocktail",
+  "name": {
+   "en": "Raspberry Lime Rickey",
+   "ro": "Raspberry Lime Rickey",
+   "es": "Raspberry Lime Rickey",
+   "pt": "Raspberry Lime Rickey",
+   "de": "Raspberry Lime Rickey",
+   "fr": "Raspberry Lime Rickey",
+   "it": "Raspberry Lime Rickey",
+   "tr": "Raspberry Lime Rickey",
+   "pl": "Raspberry Lime Rickey"
+  },
+  "fact": "The rickey was a summer favourite at American soda fountains for over a century."
+ },
+ {
+  "slug": "taro-milk-tea",
+  "cat": "drink",
+  "name": {
+   "en": "Taro Milk Tea",
+   "ro": "Ceai cu lapte și taro",
+   "es": "Té con leche de taro",
+   "pt": "Chá com leite de taro",
+   "de": "Taro-Milchtee",
+   "fr": "Thé au lait au taro",
+   "it": "Tè al latte al taro",
+   "tr": "Taro sütlü çay",
+   "pl": "Herbata z mlekiem i taro"
+  },
+  "fact": "Taro is a root vegetable; its pale purple color comes naturally."
+ },
+ {
+  "slug": "matcha-swiss-roll",
+  "cat": "sweet",
+  "name": {
+   "en": "Matcha Swiss Roll",
+   "ro": "Ruladă cu matcha",
+   "es": "Brazo de gitano de matcha",
+   "pt": "Rocambole de matcha",
+   "de": "Matcha-Biskuitrolle",
+   "fr": "Roulé au matcha",
+   "it": "Rotolo al matcha",
+   "tr": "Matcha rulo pasta",
+   "pl": "Rolada z matchą"
+  },
+  "fact": "Rolling the sponge while it is warm \"teaches\" it the shape, so it won't crack later."
+ },
+ {
+  "slug": "coconut-lime-cooler",
+  "cat": "mocktail",
+  "name": {
+   "en": "Coconut Lime Cooler",
+   "ro": "Răcoritor cu cocos și lime",
+   "es": "Refresco de coco y lima",
+   "pt": "Refresco de coco e limão",
+   "de": "Kokos-Limetten-Cooler",
+   "fr": "Rafraîchissement coco-citron vert",
+   "it": "Rinfresco cocco e lime",
+   "tr": "Hindistan cevizi ve misket limonu serinletici",
+   "pl": "Orzeźwienie kokos-limonka"
+  },
+  "fact": "Coconut water is the clear liquid of young green coconuts; coconut milk is made from the grated flesh."
+ },
+ {
+  "slug": "ube-latte",
+  "cat": "drink",
+  "name": {
+   "en": "Ube Latte",
+   "ro": "Ube Latte",
+   "es": "Ube Latte",
+   "pt": "Ube Latte",
+   "de": "Ube Latte",
+   "fr": "Ube Latte",
+   "it": "Ube Latte",
+   "tr": "Ube Latte",
+   "pl": "Ube Latte"
+  },
+  "fact": "Ube is a purple yam; in the Philippines it flavours ice cream, cakes and drinks."
+ },
+ {
+  "slug": "dorayaki",
+  "cat": "sweet",
+  "name": {
+   "en": "Dorayaki",
+   "ro": "Dorayaki",
+   "es": "Dorayaki",
+   "pt": "Dorayaki",
+   "de": "Dorayaki",
+   "fr": "Dorayaki",
+   "it": "Dorayaki",
+   "tr": "Dorayaki",
+   "pl": "Dorayaki"
+  },
+  "fact": "Dorayaki is the favourite snack of Doraemon, a famous Japanese cartoon character."
+ },
+ {
+  "slug": "virgin-cosmopolitan",
+  "cat": "mocktail",
+  "name": {
+   "en": "Virgin Cosmopolitan",
+   "ro": "Cosmopolitan fără alcool",
+   "es": "Cosmopolitan sin alcohol",
+   "pt": "Cosmopolitan sem álcool",
+   "de": "Alkoholfreier Cosmopolitan",
+   "fr": "Cosmopolitan sans alcool",
+   "it": "Cosmopolitan analcolico",
+   "tr": "Alkolsüz Cosmopolitan",
+   "pl": "Bezalkoholowy Cosmopolitan"
+  },
+  "fact": "Cranberries bounce when they're fresh, and farmers once sorted them by how well they bounced."
+ },
+ {
+  "slug": "hot-chocolate",
+  "cat": "drink",
+  "name": {
+   "en": "Hot Chocolate",
+   "ro": "Ciocolată caldă",
+   "es": "Chocolate caliente",
+   "pt": "Chocolate quente",
+   "de": "Heiße Schokolade",
+   "fr": "Chocolat chaud",
+   "it": "Cioccolata calda",
+   "tr": "Sıcak çikolata",
+   "pl": "Gorąca czekolada"
+  },
+  "fact": "The Maya and Aztecs drank chocolate thousands of years ago, often with chili and no sugar."
+ },
+ {
+  "slug": "alfajores",
+  "cat": "sweet",
+  "name": {
+   "en": "Alfajores",
+   "ro": "Alfajores",
+   "es": "Alfajores",
+   "pt": "Alfajores",
+   "de": "Alfajores",
+   "fr": "Alfajores",
+   "it": "Alfajores",
+   "tr": "Alfajores",
+   "pl": "Alfajores"
+  },
+  "fact": "Argentina eats millions of alfajores every day; the name comes from an old Arabic word."
+ },
+ {
+  "slug": "elderflower-lemonade-socata",
+  "cat": "mocktail",
+  "name": {
+   "en": "Elderflower Lemonade (Socată)",
+   "ro": "Socată",
+   "es": "Limonada de flor de saúco (Socată)",
+   "pt": "Limonada de flor de sabugueiro (Socată)",
+   "de": "Holunderblütenlimonade (Socată)",
+   "fr": "Limonade à la fleur de sureau (Socată)",
+   "it": "Limonata ai fiori di sambuco (Socată)",
+   "tr": "Mürver çiçeği limonatası (Socată)",
+   "pl": "Lemoniada z kwiatów czarnego bzu (Socată)"
+  },
+  "fact": "In Romania \"socată\" is made in early summer from elderflowers, lemon and sugar. This quick version skips the fermenting."
+ },
+ {
+  "slug": "champurrado",
+  "cat": "drink",
+  "name": {
+   "en": "Champurrado",
+   "ro": "Champurrado",
+   "es": "Champurrado",
+   "pt": "Champurrado",
+   "de": "Champurrado",
+   "fr": "Champurrado",
+   "it": "Champurrado",
+   "tr": "Champurrado",
+   "pl": "Champurrado"
+  },
+  "fact": "It is a classic drink on the Day of the Dead and at Christmas, often with tamales."
+ },
+ {
+  "slug": "brigadeiros",
+  "cat": "sweet",
+  "name": {
+   "en": "Brigadeiros",
+   "ro": "Brigadeiros",
+   "es": "Brigadeiros",
+   "pt": "Brigadeiros",
+   "de": "Brigadeiros",
+   "fr": "Brigadeiros",
+   "it": "Brigadeiros",
+   "tr": "Brigadeiros",
+   "pl": "Brigadeiros"
+  },
+  "fact": "Named after Brigadier Eduardo Gomes, whose supporters sold them in the 1940s."
+ },
+ {
+  "slug": "blackberry-sage-smash",
+  "cat": "mocktail",
+  "name": {
+   "en": "Blackberry Sage Smash",
+   "ro": "Smash cu mure și salvie",
+   "es": "Smash de mora y salvia",
+   "pt": "Smash de amora e sálvia",
+   "de": "Brombeer-Salbei-Smash",
+   "fr": "Smash mûre et sauge",
+   "it": "Smash di more e salvia",
+   "tr": "Böğürtlen ve adaçayı smash",
+   "pl": "Smash z jeżyną i szałwią"
+  },
+  "fact": "Sage gets its name from the Latin \"salvere\", \"to be well\"."
+ },
+ {
+  "slug": "shakerato",
+  "cat": "drink",
+  "name": {
+   "en": "Shakerato",
+   "ro": "Shakerato",
+   "es": "Shakerato",
+   "pt": "Shakerato",
+   "de": "Shakerato",
+   "fr": "Shakerato",
+   "it": "Shakerato",
+   "tr": "Shakerato",
+   "pl": "Shakerato"
+  },
+  "fact": "Shaking with ice chills coffee in seconds and whips air into it."
+ },
+ {
+  "slug": "cozonac",
+  "cat": "sweet",
+  "name": {
+   "en": "Cozonac",
+   "ro": "Cozonac",
+   "es": "Cozonac",
+   "pt": "Cozonac",
+   "de": "Cozonac",
+   "fr": "Cozonac",
+   "it": "Cozonac",
+   "tr": "Cozonac",
+   "pl": "Cozonac"
+  },
+  "fact": "Romanian families bake cozonac for Christmas and Easter; a good one shows a swirl in every slice."
+ },
+ {
+  "slug": "apple-cider-fizz",
+  "cat": "mocktail",
+  "name": {
+   "en": "Apple Cider Fizz",
+   "ro": "Spumos cu cidru de mere",
+   "es": "Burbujas de sidra de manzana",
+   "pt": "Fizz de sidra de maçã",
+   "de": "Apfelcidre-Fizz",
+   "fr": "Pétillant au cidre de pomme",
+   "it": "Frizzante al sidro di mele",
+   "tr": "Elma şırası fizz",
+   "pl": "Musujący cydr jabłkowy"
+  },
+  "fact": "There are more than 7,500 apple varieties grown around the world."
+ },
+ {
+  "slug": "dirty-matcha",
+  "cat": "drink",
+  "name": {
+   "en": "Dirty Matcha",
+   "ro": "Dirty Matcha",
+   "es": "Dirty Matcha",
+   "pt": "Dirty Matcha",
+   "de": "Dirty Matcha",
+   "fr": "Dirty Matcha",
+   "it": "Dirty Matcha",
+   "tr": "Dirty Matcha",
+   "pl": "Dirty Matcha"
+  },
+  "fact": "\"Dirty\" is café slang for a shot of espresso added to a drink."
+ },
+ {
+  "slug": "papanasi",
+  "cat": "sweet",
+  "name": {
+   "en": "Papanași",
+   "ro": "Papanași",
+   "es": "Papanași",
+   "pt": "Papanași",
+   "de": "Papanași",
+   "fr": "Papanași",
+   "it": "Papanași",
+   "tr": "Papanași",
+   "pl": "Papanași"
+  },
+  "fact": "One of Romania's most loved desserts: the little ball always sits on top, like a hat."
+ },
+ {
+  "slug": "pineapple-ginger-punch",
+  "cat": "mocktail",
+  "name": {
+   "en": "Pineapple Ginger Punch",
+   "ro": "Punch cu ananas și ghimbir",
+   "es": "Ponche de piña y jengibre",
+   "pt": "Ponche de abacaxi e gengibre",
+   "de": "Ananas-Ingwer-Punsch",
+   "fr": "Punch ananas-gingembre",
+   "it": "Punch ananas e zenzero",
+   "tr": "Ananaslı zencefilli punch",
+   "pl": "Poncz ananasowo-imbirowy"
+  },
+  "fact": "\"Punch\" probably comes from the Hindi \"panch\", five, for its five original ingredients."
+ },
+ {
+  "slug": "coconut-cold-brew",
+  "cat": "drink",
+  "name": {
+   "en": "Coconut Cold Brew",
+   "ro": "Cold brew cu cocos",
+   "es": "Cold brew de coco",
+   "pt": "Cold brew de coco",
+   "de": "Kokos-Cold-Brew",
+   "fr": "Cold brew coco",
+   "it": "Cold brew al cocco",
+   "tr": "Hindistan cevizli cold brew",
+   "pl": "Kokosowe cold brew"
+  },
+  "fact": "Cold brew steeps 12–24 hours in cold water, which makes it smoother and less bitter."
+ },
+ {
+  "slug": "lemon-bars",
+  "cat": "sweet",
+  "name": {
+   "en": "Lemon Bars",
+   "ro": "Batoane cu lămâie",
+   "es": "Barritas de limón",
+   "pt": "Barrinhas de limão",
+   "de": "Zitronenschnitten",
+   "fr": "Carrés au citron",
+   "it": "Barrette al limone",
+   "tr": "Limonlu bar",
+   "pl": "Batoniki cytrynowe"
+  },
+  "fact": "A shortbread base with a set lemon custard: two textures in one bite."
+ },
+ {
+  "slug": "rose-lemonade",
+  "cat": "mocktail",
+  "name": {
+   "en": "Rose Lemonade",
+   "ro": "Limonadă cu trandafir",
+   "es": "Limonada de rosa",
+   "pt": "Limonada de rosa",
+   "de": "Rosen-Limonade",
+   "fr": "Limonade à la rose",
+   "it": "Limonata alla rosa",
+   "tr": "Gül limonata",
+   "pl": "Lemoniada różana"
+  },
+  "fact": "Rose water is made by steaming rose petals; the city of Kashan in Iran is famous for it."
+ },
+ {
+  "slug": "mint-mocha",
+  "cat": "drink",
+  "name": {
+   "en": "Mint Mocha",
+   "ro": "Mocha cu mentă",
+   "es": "Mocha de menta",
+   "pt": "Mocha de menta",
+   "de": "Minz-Mocha",
+   "fr": "Mocha à la menthe",
+   "it": "Mocha alla menta",
+   "tr": "Naneli mocha",
+   "pl": "Miętowa mocha"
+  },
+  "fact": "Peppermint and chocolate became a winter classic in America thanks to candy canes."
+ },
+ {
+  "slug": "mille-feuille",
+  "cat": "sweet",
+  "name": {
+   "en": "Mille-feuille",
+   "ro": "Mille-feuille",
+   "es": "Milhojas",
+   "pt": "Mil-folhas",
+   "de": "Mille-feuille",
+   "fr": "Mille-feuille",
+   "it": "Millefoglie",
+   "tr": "Milföy pasta",
+   "pl": "Millefeuille"
+  },
+  "fact": "\"Mille-feuille\" means \"a thousand leaves\", for the many layers of the pastry."
+ },
+ {
+  "slug": "rainbow-party-mocktail",
+  "cat": "mocktail",
+  "name": {
+   "en": "Rainbow Party Mocktail",
+   "ro": "Mocktail curcubeu de petrecere",
+   "es": "Mocktail arcoíris de fiesta",
+   "pt": "Mocktail arco-íris de festa",
+   "de": "Regenbogen-Party-Mocktail",
+   "fr": "Mocktail arc-en-ciel de fête",
+   "it": "Mocktail arcobaleno da festa",
+   "tr": "Gökkuşağı parti mocktaili",
+   "pl": "Tęczowy imprezowy mocktail"
+  },
+  "fact": "The more sugar a layer has, the lower it sits. Grenadine is the sweetest, so it goes first."
+ },
+ {
+  "slug": "karak-chai",
+  "cat": "drink",
+  "name": {
+   "en": "Karak Chai",
+   "ro": "Karak Chai",
+   "es": "Karak Chai",
+   "pt": "Karak Chai",
+   "de": "Karak Chai",
+   "fr": "Karak Chai",
+   "it": "Karak Chai",
+   "tr": "Karak Chai",
+   "pl": "Karak Chai"
+  },
+  "fact": "\"Karak\" means \"strong\": it is cooked longer than most chai."
+ },
+ {
+  "slug": "sachertorte",
+  "cat": "sweet",
+  "name": {
+   "en": "Sachertorte",
+   "ro": "Sachertorte",
+   "es": "Sachertorte",
+   "pt": "Sachertorte",
+   "de": "Sachertorte",
+   "fr": "Sachertorte",
+   "it": "Sachertorte",
+   "tr": "Sachertorte",
+   "pl": "Sachertorte"
+  },
+  "fact": "Created in 1832 by 16-year-old Franz Sacher; a Viennese court once settled who could call theirs \"the original\"."
+ },
+ {
+  "slug": "mango-chili-lassi-cooler",
+  "cat": "mocktail",
+  "name": {
+   "en": "Mango Chili Lassi Cooler",
+   "ro": "Lassi răcoritor cu mango și chili",
+   "es": "Refresco lassi de mango y chile",
+   "pt": "Refresco lassi de manga e pimenta",
+   "de": "Mango-Chili-Lassi-Kühler",
+   "fr": "Rafraîchissement lassi mangue-piment",
+   "it": "Rinfrescante lassi mango e peperoncino",
+   "tr": "Mangolu acı biberli lassi serinletici",
+   "pl": "Orzeźwiające lassi z mango i chili"
+  },
+  "fact": "India grows about half of all the mangoes in the world."
+ },
+ {
+  "slug": "moroccan-mint-tea",
+  "cat": "drink",
+  "name": {
+   "en": "Moroccan Mint Tea",
+   "ro": "Ceai marocan cu mentă",
+   "es": "Té marroquí con menta",
+   "pt": "Chá marroquino de hortelã",
+   "de": "Marokkanischer Minztee",
+   "fr": "Thé marocain à la menthe",
+   "it": "Tè marocchino alla menta",
+   "tr": "Fas usulü naneli çay",
+   "pl": "Marokańska herbata miętowa"
+  },
+  "fact": "Pouring from a height is a sign of welcome, and it gives each glass a little foam on top."
+ },
+ {
+  "slug": "mochi",
+  "cat": "sweet",
+  "name": {
+   "en": "Mochi",
+   "ro": "Mochi",
+   "es": "Mochi",
+   "pt": "Mochi",
+   "de": "Mochi",
+   "fr": "Mochi",
+   "it": "Mochi",
+   "tr": "Mochi",
+   "pl": "Mochi"
+  },
+  "fact": "In Japan, families pound rice into mochi together for the New Year."
+ },
+ {
+  "slug": "sparkling-pomegranate",
+  "cat": "mocktail",
+  "name": {
+   "en": "Sparkling Pomegranate",
+   "ro": "Rodie spumoasă",
+   "es": "Granada con burbujas",
+   "pt": "Romã com gás",
+   "de": "Prickelnder Granatapfel",
+   "fr": "Grenade pétillante",
+   "it": "Melagrana frizzante",
+   "tr": "Köpüklü nar",
+   "pl": "Musujący granat"
+  },
+  "fact": "One pomegranate can hold more than 600 seeds."
+ },
+ {
+  "slug": "spanish-latte",
+  "cat": "drink",
+  "name": {
+   "en": "Spanish Latte",
+   "ro": "Latte spaniol",
+   "es": "Latte español",
+   "pt": "Latte espanhol",
+   "de": "Spanischer Latte",
+   "fr": "Latte espagnol",
+   "it": "Latte spagnolo",
+   "tr": "İspanyol latte",
+   "pl": "Latte po hiszpańsku"
+  },
+  "fact": "Condensed milk was invented in the 1850s so milk could keep for months without a fridge."
+ },
+ {
+  "slug": "iced-brown-sugar-oat-shaken-espresso",
+  "cat": "drink",
+  "name": {
+   "en": "Iced Brown Sugar Oat Shaken Espresso",
+   "ro": "Espresso shaken cu zahăr brun și ovăz",
+   "es": "Espresso agitado con azúcar moreno y avena",
+   "pt": "Espresso batido com açúcar mascavo e aveia",
+   "de": "Geschüttelter Espresso mit braunem Zucker und Hafer",
+   "fr": "Espresso secoué au sucre brun et à l'avoine",
+   "it": "Espresso shakerato con zucchero di canna e avena",
+   "tr": "Esmer şekerli yulaflı çalkalanmış espresso",
+   "pl": "Wstrząśnięte espresso z brązowym cukrem i owsem"
+  },
+  "fact": "Shaking hot espresso with ice cools it in seconds and gives it a light foam."
+ },
+ {
+  "slug": "mazagran",
+  "cat": "drink",
+  "name": {
+   "en": "Mazagran",
+   "ro": "Mazagran",
+   "es": "Mazagrán",
+   "pt": "Mazagran",
+   "de": "Mazagran",
+   "fr": "Mazagran",
+   "it": "Mazagran",
+   "tr": "Mazagran",
+   "pl": "Mazagran"
+  },
+  "fact": "It is named after a fort in Algeria, where French soldiers drank coffee with cold water in the 1840s."
+ },
+ {
+  "slug": "bicerin",
+  "cat": "drink",
+  "name": {
+   "en": "Bicerin",
+   "ro": "Bicerin",
+   "es": "Bicerin",
+   "pt": "Bicerin",
+   "de": "Bicerin",
+   "fr": "Bicerin",
+   "it": "Bicerin",
+   "tr": "Bicerin",
+   "pl": "Bicerin"
+  },
+  "fact": "Bicerin means “small glass” in the Piedmont dialect; it has been served in the same Turin café since 1763."
+ },
+ {
+  "slug": "salted-caramel-latte",
+  "cat": "drink",
+  "name": {
+   "en": "Salted Caramel Latte",
+   "ro": "Latte cu caramel sărat",
+   "es": "Latte de caramelo salado",
+   "pt": "Latte de caramelo salgado",
+   "de": "Salted Caramel Latte",
+   "fr": "Latte au caramel salé",
+   "it": "Latte al caramello salato",
+   "tr": "Tuzlu karamelli latte",
+   "pl": "Latte ze słonym karmelem"
+  },
+  "fact": "A little salt makes caramel taste sweeter and rounder: it calms the bitter notes of the burnt sugar."
+ },
+ {
+  "slug": "cherry-limeade",
+  "cat": "mocktail",
+  "name": {
+   "en": "Cherry Limeade",
+   "ro": "Limonadă de lime cu cireșe",
+   "es": "Limonada de lima con cereza",
+   "pt": "Limonada de limão com cereja",
+   "de": "Kirsch-Limettenlimonade",
+   "fr": "Limonade citron vert-cerise",
+   "it": "Limonata al lime e ciliegia",
+   "tr": "Vişneli misket limonatası",
+   "pl": "Wiśniowa lemoniada z limonką"
+  },
+  "fact": "Cherry limeade became famous at American drive-in diners, where it was mixed fresh at the window."
+ },
+ {
+  "slug": "blueberry-lemonade",
+  "cat": "mocktail",
+  "name": {
+   "en": "Blueberry Lemonade",
+   "ro": "Limonadă cu afine",
+   "es": "Limonada de arándanos",
+   "pt": "Limonada de mirtilo",
+   "de": "Heidelbeer-Limonade",
+   "fr": "Limonade aux myrtilles",
+   "it": "Limonata ai mirtilli",
+   "tr": "Yaban mersinli limonata",
+   "pl": "Lemoniada borówkowa"
+  },
+  "fact": "Blueberries get their colour from anthocyanins, the same pigments that turn butterfly pea tea purple."
+ },
+ {
+  "slug": "ayran",
+  "cat": "drink",
+  "name": {
+   "en": "Ayran",
+   "ro": "Ayran",
+   "es": "Ayran",
+   "pt": "Ayran",
+   "de": "Ayran",
+   "fr": "Ayran",
+   "it": "Ayran",
+   "tr": "Ayran",
+   "pl": "Ayran"
+  },
+  "fact": "Ayran is so popular in Turkey that it is often called the national drink; the froth on top is a sign of a good one."
+ },
+ {
+  "slug": "chicha-morada",
+  "cat": "mocktail",
+  "name": {
+   "en": "Chicha Morada",
+   "ro": "Chicha morada",
+   "es": "Chicha morada",
+   "pt": "Chicha morada",
+   "de": "Chicha morada",
+   "fr": "Chicha morada",
+   "it": "Chicha morada",
+   "tr": "Chicha morada",
+   "pl": "Chicha morada"
+  },
+  "fact": "The deep purple comes from the corn itself; Peruvians have made this drink since long before the Spanish arrived."
+ },
+ {
+  "slug": "amandine",
+  "cat": "sweet",
+  "name": {
+   "en": "Amandine",
+   "ro": "Amandine",
+   "es": "Amandine",
+   "pt": "Amandine",
+   "de": "Amandine",
+   "fr": "Amandine",
+   "it": "Amandine",
+   "tr": "Amandine",
+   "pl": "Amandine"
+  },
+  "fact": "Amandine is a favourite of every Romanian pastry shop; the glaze is often finished with a small rosette of cream."
+ },
+ {
+  "slug": "savarina",
+  "cat": "sweet",
+  "name": {
+   "en": "Savarină",
+   "ro": "Savarină",
+   "es": "Savarina",
+   "pt": "Savarina",
+   "de": "Savarina",
+   "fr": "Savarina",
+   "it": "Savarina",
+   "tr": "Savarina",
+   "pl": "Savarina"
+  },
+  "fact": "It comes from the French savarin, named after the gastronome Brillat-Savarin; Romanians made it their own with lots of cream."
+ },
+ {
+  "slug": "paczki",
+  "cat": "sweet",
+  "name": {
+   "en": "Pączki",
+   "ro": "Pączki",
+   "es": "Pączki",
+   "pt": "Pączki",
+   "de": "Pączki",
+   "fr": "Pączki",
+   "it": "Pączki",
+   "tr": "Pączki",
+   "pl": "Pączki"
+  },
+  "fact": "On Fat Thursday, before Lent, Poles eat millions of pączki in a single day."
+ },
+ {
+  "slug": "pavlova",
+  "cat": "sweet",
+  "name": {
+   "en": "Pavlova",
+   "ro": "Pavlova",
+   "es": "Pavlova",
+   "pt": "Pavlova",
+   "de": "Pavlova",
+   "fr": "Pavlova",
+   "it": "Pavlova",
+   "tr": "Pavlova",
+   "pl": "Pavlova"
+  },
+  "fact": "It is named after the ballerina Anna Pavlova; Australia and New Zealand both say they invented it."
+ }
+]
